@@ -6,8 +6,7 @@ import { Tree } from '../components/christmas/Tree'
 import { Loading, Notice } from '../components/ui'
 import { progressPercent } from '../utils/calendar'
 import { characters } from '../data/characters'
-import { useEffect, useState } from 'react'
-import confetti from 'canvas-confetti'
+import { useState } from 'react'
 import assets from '../data/asset-status.json'
 import { useEconomy } from '../hooks/useEconomy'
 import ChildEconomyNav from '../components/economy/ChildEconomyNav'
@@ -23,24 +22,6 @@ export default function HomePage() {
     parent ? selected || children.data?.[0]?.id : undefined,
   )
   const countdown = useCountdown(state?.next_unlock_at, state?.server_now)
-  useEffect(() => {
-    if (state?.completed !== 31) return
-    const event = state.missions
-      .map((m) => m.completion_event_id)
-      .filter(Boolean)
-      .sort()
-      .join(':')
-    const key = `final-celebration:${event}`
-    if (localStorage.getItem(key)) return
-    localStorage.setItem(key, 'shown')
-    if (state.settings.animations_enabled)
-      void confetti({
-        particleCount: 180,
-        spread: 120,
-        colors: ['#efd393', '#ffffff', '#b9d6d9'],
-        disableForReducedMotion: true,
-      })
-  }, [state])
   if (loading || (user && query.isLoading && !parent)) return <Loading />
   const active = state?.missions.find(
     (m) => state.unlocked_days.includes(m.day) && m.status !== 'completed',

@@ -5,8 +5,9 @@ import { motion, useReducedMotion } from 'motion/react'
 import { Check, LockKeyhole, Hourglass, Star } from 'lucide-react'
 import { characters } from '../../data/characters'
 import {
-  ornamentPositions,
-  decorativePosition,
+  treeOrnamentPositions,
+  retiredTreeSlots,
+  relocatedTreeFrame,
 } from '../../data/ornament-positions'
 import assets from '../../data/asset-status.json'
 import type { AdventureState } from '../../types/domain'
@@ -77,7 +78,31 @@ export function Tree({
               <div className="garland garland-3" />
             </div>
           )}
-          {ornamentPositions.map((p) => {
+          {assets.ready && (
+            <div className="tree-layout-art" aria-hidden="true">
+              {retiredTreeSlots.map((p) => (
+                <img
+                  key={p.day}
+                  className="tree-retired-slot-foliage"
+                  src="/assets/backgrounds/tree-slot-foliage.webp"
+                  alt=""
+                  style={{ left: `${p.x}%`, top: `${p.y}%` }}
+                />
+              ))}
+              <div
+                className="tree-relocated-frame"
+                style={{
+                  left: `${relocatedTreeFrame.x}%`,
+                  top: `${relocatedTreeFrame.y}%`,
+                  width: `${relocatedTreeFrame.width}%`,
+                  height: `${relocatedTreeFrame.height}%`,
+                  backgroundSize: relocatedTreeFrame.backgroundSize,
+                  backgroundPosition: relocatedTreeFrame.backgroundPosition,
+                }}
+              />
+            </div>
+          )}
+          {treeOrnamentPositions.map((p) => {
             const c = characters[p.day - 1],
               mission = state?.missions.find((m) => m.day === p.day)
             const unlocked = !preview && !!state?.unlocked_days.includes(p.day)
@@ -142,19 +167,6 @@ export function Tree({
               </button>
             )
           })}
-          <div
-            className="progress-ornament"
-            style={{
-              left: `${decorativePosition.x}%`,
-              top: `${decorativePosition.y}%`,
-              width: `${decorativePosition.width}%`,
-              height: `${decorativePosition.height}%`,
-            }}
-            aria-label="Собрано звёзд"
-          >
-            <Star size={14} />
-            {state?.completed ?? 0}
-          </div>
         </div>
         <div className="tree-snow-ground" />
         <span className="tree-caption">

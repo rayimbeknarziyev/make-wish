@@ -265,3 +265,42 @@ export const decorativePosition = {
   source_box: [511, 262, 618, 366],
 }
 export const treeCoordinatesVerified = true
+
+// Display-only layout. Keep source coordinates intact for the cinematic artwork.
+// Day 29 joins day 30 in the upper row; days 26–28 form an evenly spaced row.
+export const treeOrnamentPositions = ornamentPositions.map((position) => {
+  if (position.day === 29)
+    return {
+      ...position,
+      x: decorativePosition.x,
+      y: decorativePosition.y,
+      width: decorativePosition.width,
+      height: decorativePosition.height,
+    }
+  if (position.day === 27) return { ...position, x: 50.05208, y: 36.01562 }
+  if (position.day === 28)
+    return {
+      ...position,
+      x: 73.48958,
+      y: 36.05469,
+      width: 10.72917,
+      height: 8.20312,
+    }
+  return position
+})
+
+// These two original frames are baked into the tree image. Hide them with
+// matching needles, then reuse an original frame at the new center position.
+export const retiredTreeSlots = ornamentPositions.filter(
+  (p) => p.day === 27 || p.day === 28,
+)
+const middleSource = ornamentPositions.find((p) => p.day === 27)!
+const [left, top, right, bottom] = middleSource.source_box!
+export const relocatedTreeFrame = {
+  x: 50.05208,
+  y: 36.01562 - (4.5 / 1280) * 100,
+  width: ((right - left + 44) / 960) * 100,
+  height: ((bottom - top + 59) / 1280) * 100,
+  backgroundSize: `${(960 / (right - left + 44)) * 100}% ${(1280 / (bottom - top + 59)) * 100}%`,
+  backgroundPosition: `${((left - 22) / (960 - (right - left + 44))) * 100}% ${((top - 34) / (1280 - (bottom - top + 59))) * 100}%`,
+}

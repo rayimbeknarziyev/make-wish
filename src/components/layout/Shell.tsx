@@ -12,16 +12,26 @@ import { useAuth } from '../../features/auth/AuthProvider'
 import { useEffect, useRef, useState } from 'react'
 import { characters } from '../../data/characters'
 import { unlockAudio } from '../../lib/audio'
+import { ChildStoryGate } from '../../features/story/StoryGate'
+import {
+  audioMuted,
+  saveAudioMuted,
+  resumeAudioWhenAllowed,
+} from '../../lib/audio-autoplay'
 export default function Shell() {
   const { parent, user } = useAuth()
   const { pathname } = useLocation()
   const immersive = /\/room\/\d+$/.test(pathname)
-  const [sound, setSound] = useState(false)
-  const [mutedEffects, setMutedEffects] = useState(
-    () => localStorage.getItem('sound-effects-muted') === 'true',
+  const [sound, setSound] = useState(() => !audioMuted('music-muted'))
+  const [mutedEffects, setMutedEffects] = useState(() =>
+    audioMuted('sound-effects-muted'),
   )
   const audio = useRef<AudioContext | null>(null)
   const notes = useRef<number | null>(null)
+  const storyActive = useRef(false)
+  const playback = useRef<ReturnType<typeof resumeAudioWhenAllowed> | null>(
+    null,
+  )
   const [notification, setNotification] = useState<number | null>(null)
   useEffect(() => {
     const notify = (event: Event) => {
@@ -46,23 +56,35 @@ export default function Shell() {
   useEffect(
     () => () => {
       if (notes.current) clearInterval(notes.current)
-      void audio.current?.close()
+      void audio.current?.close().catch(() => {})
+      audio.current = null
     },
     [],
   )
-  function toggleSound() {
-    if (sound) {
-      if (notes.current) clearInterval(notes.current)
-      void audio.current?.suspend()
-      setSound(false)
+  useEffect(() => {
+    const active = (event: Event) => {
+      const showing = (event as CustomEvent<boolean>).detail
+      storyActive.current = showing
+      if (showing) void audio.current?.suspend().catch(() => {})
+      else if (sound) playback.current?.retry()
+    }
+    window.addEventListener('story-active', active)
+    return () => window.removeEventListener('story-active', active)
+  }, [sound])
+  useEffect(() => {
+    if (!sound) return
+    let context: AudioContext
+    try {
+      context = audio.current ?? new AudioContext()
+    } catch {
       return
     }
-    const context = audio.current ?? new AudioContext()
     audio.current = context
-    void context.resume()
     let step = 0
     const melody = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880, 783.99]
     const play = () => {
+      if (context.state !== 'running' || storyActive.current || document.hidden)
+        return
       const osc = context.createOscillator()
       const gain = context.createGain()
       osc.type = 'sine'
@@ -74,10 +96,44 @@ export default function Shell() {
       gain.connect(context.destination)
       osc.start()
       osc.stop(context.currentTime + 1.3)
+      osc.onended = () => {
+        osc.disconnect()
+        gain.disconnect()
+      }
     }
-    play()
+    playback.current = resumeAudioWhenAllowed(
+      context,
+      () => !storyActive.current,
+      play,
+    )
+    const unlockEffects = () => {
+      if (!audioMuted('sound-effects-muted')) void unlockAudio()
+    }
+    unlockEffects()
+    document.addEventListener('pointerdown', unlockEffects, {
+      capture: true,
+      passive: true,
+    })
+    document.addEventListener('touchend', unlockEffects, {
+      capture: true,
+      passive: true,
+    })
+    document.addEventListener('keydown', unlockEffects, true)
     notes.current = window.setInterval(play, 1400)
-    setSound(true)
+    return () => {
+      playback.current?.dispose()
+      playback.current = null
+      if (notes.current) clearInterval(notes.current)
+      document.removeEventListener('pointerdown', unlockEffects, true)
+      document.removeEventListener('touchend', unlockEffects, true)
+      document.removeEventListener('keydown', unlockEffects, true)
+      if (context.state !== 'closed') void context.suspend().catch(() => {})
+    }
+  }, [sound])
+  function toggleSound() {
+    const next = !sound
+    saveAudioMuted('music-muted', !next)
+    setSound(next)
   }
   return (
     <div className={`app-shell ${immersive ? 'cinema-mode' : ''}`}>
@@ -111,7 +167,7 @@ export default function Shell() {
             onClick={() => {
               const next = !mutedEffects
               setMutedEffects(next)
-              localStorage.setItem('sound-effects-muted', String(next))
+              saveAudioMuted('sound-effects-muted', next)
               if (!next) void unlockAudio()
             }}
           >
@@ -136,6 +192,7 @@ export default function Shell() {
         </nav>
       </header>
       <Outlet />
+      <ChildStoryGate />
       {notification !== null && (
         <div className="magic-notification" role="status">
           <Star className="gold" />

@@ -1911,6 +1911,7 @@ hr {
   .certificate p {
     font-size: 0.9rem;
   }
+  .story-replay-controls,
   .print-controls {
     flex-direction: column;
     gap: 15px;
@@ -1954,6 +1955,7 @@ hr {
   footer,
   .sky-stars,
   .snow,
+  .story-replay-controls,
   .print-controls {
     display: none !important;
   }
@@ -2034,6 +2036,26 @@ hr {
 }
 .tree-caption {
   padding-top: 18px;
+}
+.tree-layout-art {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.tree-retired-slot-foliage {
+  position: absolute;
+  width: 16.6%;
+  height: 12.5%;
+  transform: translate(-50%, -50%);
+  object-fit: fill;
+  pointer-events: none;
+}
+.tree-relocated-frame {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background-image: url('/assets/backgrounds/christmas-tree.webp');
+  background-repeat: no-repeat;
+  mask-image: radial-gradient(ellipse, #000 65%, transparent 100%);
 }
 .room-art {
   aspect-ratio: 1;

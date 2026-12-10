@@ -6,6 +6,8 @@ import { useAuth } from '../features/auth/AuthProvider'
 import { Loading } from '../components/ui'
 import assets from '../data/asset-status.json'
 import { characters } from '../data/characters'
+import { useQuery } from '@tanstack/react-query'
+import { rpc } from '../services/adventure'
 export default function CertificatePage() {
   const [params] = useSearchParams()
   const { parent } = useAuth()
@@ -13,8 +15,16 @@ export default function CertificatePage() {
   const query = useAdventure(
     parent ? params.get('child') || children.data?.[0]?.id : undefined,
   )
-  if (query.isLoading || children.isLoading) return <Loading />
-  if (!query.data || query.data.completed !== 31)
+  const childId = query.data?.child.id
+  const achievements = useQuery({
+    queryKey: ['certificate-achievements', childId, query.data?.server_now],
+    queryFn: () => rpc('story_state', { p_child: childId! }),
+    enabled: !!childId,
+    retry: false,
+  })
+  if (query.isLoading || children.isLoading || achievements.isLoading)
+    return <Loading />
+  if (!query.data || !achievements.data?.complete)
     return (
       <main className="narrow panel">
         <h1>Диплом ещё ждёт своего героя</h1>
@@ -35,17 +45,19 @@ export default function CertificatePage() {
         <h1>
           Диплом
           <br />
-          <em>маленького волшебника</em>
+          <em>Хранителя новогоднего волшебства</em>
         </h1>
         <p>Награждается</p>
         <h2>{state.child.name}</h2>
         <p>
-          Ты помог всем героям, собрал 31 волшебную звезду
+          Ты помог всем героям, собрал {achievements.data.stars} волшебную
+          звезду
           <br />и вернул потерявшуюся звезду желаний!
         </p>
         <div className="certificate-score">
           <Star fill="currentColor" />
-          31 доброе дело
+          {achievements.data.deeds} доброе дело · {achievements.data.rooms}{' '}
+          комнаты восстановлены
         </div>
         {assets.ready && (
           <div className="certificate-portraits">

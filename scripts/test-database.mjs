@@ -366,6 +366,122 @@ await check('trigger helpers are not executable by clients', async () => {
     assert.equal(r.rows[0].ok, false)
   }
 })
+// Cinematics must never become an alternate route to completion or rewards.
+const storyChild = await one(
+  'parent',
+  "select public.create_child('?????',current_date-40,'Asia/Tashkent')",
+)
+const storyOther = await one(
+  'parent',
+  "select public.create_child('?????',current_date-40,'Asia/Tashkent')",
+)
+await check(
+  'story: independent persisted intro state and authorized access',
+  async () => {
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyChild]))
+        .intro_seen,
+      false,
+    )
+    await one('parent', "select public.mark_story_seen($1,'intro')", [
+      storyChild,
+    ])
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyChild]))
+        .intro_seen,
+      true,
+    )
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyOther]))
+        .intro_seen,
+      false,
+    )
+    await assert.rejects(() =>
+      one('other', 'select public.story_state($1)', [storyChild]),
+    )
+    await assert.rejects(() =>
+      one('other', "select public.mark_story_seen($1,'intro')", [storyChild]),
+    )
+    await assert.rejects(() =>
+      as(
+        'parent',
+        "update public.child_story_views set finale_seen_signature='fake' where child_id=$1",
+        [storyChild],
+      ),
+    )
+  },
+)
+await check(
+  'story: day 31 calendar and 30 approvals cannot trigger finale',
+  async () => {
+    await assert.rejects(() =>
+      one('parent', "select public.mark_story_seen($1,'finale')", [storyChild]),
+    )
+    for (let day = 1; day <= 30; day++)
+      await one('parent', 'select public.approve_mission($1,$2)', [
+        storyChild,
+        day,
+      ])
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyChild]))
+        .complete,
+      false,
+    )
+    await assert.rejects(() =>
+      one('parent', "select public.mark_story_seen($1,'finale')", [storyChild]),
+    )
+  },
+)
+await check(
+  'story: 31 approvals unlock finale; views and repeated marking grant no rewards',
+  async () => {
+    await one('parent', 'select public.approve_mission($1,31)', [storyChild])
+    const state = await one('parent', 'select public.story_state($1)', [
+      storyChild,
+    ])
+    assert.equal(state.complete, true)
+    assert.equal(state.deeds, 31)
+    assert.equal(state.rooms, 93)
+    assert.equal(state.stars, 31)
+    const before = await one('parent', 'select public.shop_state($1)', [
+      storyChild,
+    ])
+    for (let i = 0; i < 3; i++)
+      await one('parent', "select public.mark_story_seen($1,'finale')", [
+        storyChild,
+      ])
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyChild]))
+        .finale_seen,
+      true,
+    )
+    const after = await one('parent', 'select public.shop_state($1)', [
+      storyChild,
+    ])
+    assert.deepEqual(after.wallet, before.wallet)
+    assert.deepEqual(after.transactions, before.transactions)
+  },
+)
+await check(
+  'story: reversed and reapproved adventure has a new finale signature',
+  async () => {
+    const before = await one('parent', 'select public.story_state($1)', [
+      storyChild,
+    ])
+    await one('parent', 'select public.reverse_approval($1,31)', [storyChild])
+    assert.equal(
+      (await one('parent', 'select public.story_state($1)', [storyChild]))
+        .complete,
+      false,
+    )
+    await one('parent', 'select public.approve_mission($1,31)', [storyChild])
+    const after = await one('parent', 'select public.story_state($1)', [
+      storyChild,
+    ])
+    assert.notEqual(after.completion_signature, before.completion_signature)
+    assert.equal(after.finale_seen, false)
+  },
+)
 mkdirSync('artifacts', { recursive: true })
 writeFileSync(
   'artifacts/database-tests.json',

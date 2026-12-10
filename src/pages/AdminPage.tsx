@@ -1,4 +1,5 @@
 import EnhancedImage from '../components/EnhancedImage'
+import StoryGate from '../features/story/StoryGate'
 import { useEconomy } from '../hooks/useEconomy'
 import { economyError } from '../services/economy'
 import { useState } from 'react'
@@ -258,6 +259,7 @@ export default function AdminPage() {
       )}
       {state && (
         <>
+          <StoryGate key={state.child.id} state={state} preview />
           {tab === 'children' ? (
             <section className="panel">
               <h2>{state.child.name}</h2>

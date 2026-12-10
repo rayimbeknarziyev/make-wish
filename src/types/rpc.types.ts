@@ -1,5 +1,6 @@
 // Schema contract authored from migrations. Regenerate against the linked project before release.
 import type { AdventureState, Child, Device } from './domain'
+import type { StoryState, StoryKind } from '../features/story/story'
 import type {
   ShopState,
   GiftDraft,
@@ -15,6 +16,8 @@ export interface RpcContract {
     Enums: Record<string, never>
     CompositeTypes: Record<string, never>
     Functions: {
+      story_state: Fn<{ p_child: string }, StoryState>
+      mark_story_seen: Fn<{ p_child: string; p_kind: StoryKind }, undefined>
       shop_state: Fn<{ p_child?: string }, ShopState>
       save_gift: Fn<
         { p_child: string; p_data: GiftDraft; p_gift?: string },

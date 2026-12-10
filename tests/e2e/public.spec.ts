@@ -7,6 +7,26 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1440]) {
       'звезда желаний',
     )
     await expect(page.locator('.ornament')).toHaveCount(31)
+    await expect(page.locator('.progress-ornament')).toHaveCount(0)
+    // The two upper rows contain actual heroes, not a decorative empty slot.
+    const layout = await page
+      .locator('.ornament')
+      .evaluateAll((ornaments) =>
+        ornaments.map((el) => ({
+          x: parseFloat((el as HTMLElement).style.left),
+          y: parseFloat((el as HTMLElement).style.top),
+        })),
+      )
+    const upper = layout
+      .filter((p) => p.y > 20 && p.y < 29)
+      .sort((a, b) => a.x - b.x)
+    const next = layout
+      .filter((p) => p.y > 30 && p.y < 40)
+      .sort((a, b) => a.x - b.x)
+    expect(upper).toHaveLength(2)
+    expect(next).toHaveLength(3)
+    expect((upper[0].x + upper[1].x) / 2).toBeCloseTo(49.0625, 1)
+    expect(next[1].x - next[0].x).toBeCloseTo(next[2].x - next[1].x, 1)
     await expect
       .poll(() =>
         page
@@ -70,6 +90,18 @@ test('locked ornament opens an accessible dialog', async ({ page }) => {
     .getByRole('button', { name: 'День 1. Тилли. Закрыто', exact: true })
     .click()
   await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+})
+
+test('promoted upper-right hero retains its locked interaction', async ({ page }) => {
+  await page.goto('/')
+  const promoted = page.getByRole('button', { name: /^День 29\./ })
+  const name = await promoted.locator('.ornament-tooltip').textContent()
+  await expect(promoted.locator('.ornament-status svg')).toBeVisible()
+  await promoted.click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(page.getByRole('dialog').getByRole('heading')).toHaveText(name!)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
