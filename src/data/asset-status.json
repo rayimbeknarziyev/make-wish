@@ -1,0 +1,14 @@
+{
+  "ready": true,
+  "characterCount": 31,
+  "roomCount": 93,
+  "treeVerified": true,
+  "missing": [],
+  "enhancement": {
+    "ready": true,
+    "originals": 125,
+    "responsiveVariants": 438,
+    "manifest": "docs/enhancement-manifest.json",
+    "offlineOnly": true
+  }
+}

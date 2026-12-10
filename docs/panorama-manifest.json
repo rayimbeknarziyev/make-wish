@@ -1,0 +1,4818 @@
+[
+  {
+    "id": "01-1",
+    "characterId": 1,
+    "roomNumber": 1,
+    "title": "Гостиная чудес",
+    "originalImage": "/assets/rooms/01/room-1.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/01/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-1-2048.webp",
+        "bytes": 753076,
+        "sha256": "0027568551fe43a513549b53e01fcb6bc266e7f66fdf39655099bee21546d19c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-1-4096.webp",
+        "bytes": 1639670,
+        "sha256": "2d0a51f9abd6180a3edf0c30ce03dfa6bb4bd4c0ca53a4627c558727e86ceeb4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "fireplace",
+        "kind": "fireplace",
+        "yaw": 58,
+        "pitch": -10,
+        "width": 100,
+        "height": 120
+      },
+      {
+        "id": "window",
+        "kind": "snow",
+        "yaw": 0,
+        "pitch": 18,
+        "width": 180,
+        "height": 210
+      },
+      {
+        "id": "star",
+        "kind": "star",
+        "yaw": 3,
+        "pitch": -28,
+        "width": 65,
+        "height": 65
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "fireplace",
+        "label": "Согреть камин",
+        "kind": "warmth",
+        "yaw": 58,
+        "pitch": -10
+      },
+      {
+        "id": "star",
+        "label": "Зажечь звёздочку",
+        "kind": "stars",
+        "yaw": 3,
+        "pitch": -28
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5003d6b8c818c36d82a53db140f8182d7d90bbc03a1d70a1279431bc0ad6dd46",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "01-2",
+    "characterId": 1,
+    "roomNumber": 2,
+    "title": "Комната звёздных снов",
+    "originalImage": "/assets/rooms/01/room-2.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/01/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-2-2048.webp",
+        "bytes": 724306,
+        "sha256": "a138c8cc87f3e5a8df2c357f45a6aa297946b296c7493342cf1cb3cb0e6613b5"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-2-4096.webp",
+        "bytes": 1600096,
+        "sha256": "77796554dceb11296b195791c56a976bc7e14d779225d98a5f31750038565fc8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "dream",
+        "kind": "star",
+        "yaw": 18,
+        "pitch": 5,
+        "width": 95,
+        "height": 95
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "dream",
+        "label": "Разбудить добрый сон",
+        "kind": "stars",
+        "yaw": 18,
+        "pitch": 5
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "4d6d3cdc8f157f3f08fd25fc12358a35c2084821221814bd2e9958cb03936a50",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "01-3",
+    "characterId": 1,
+    "roomNumber": 3,
+    "title": "Звёздная обсерватория",
+    "originalImage": "/assets/rooms/01/room-3.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/01/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-3-2048.webp",
+        "bytes": 781760,
+        "sha256": "3d7e30d0cc072c2c9d94f5a40d599fcd8ff6435b3b5a6dd4863d88f40bed0625"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-3-4096.webp",
+        "bytes": 1766362,
+        "sha256": "0aa13067c204412a282e01b4f3cbb8d65f89b07cd69eaae02e9f336e63f8ed66"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "sky",
+        "kind": "star",
+        "yaw": 0,
+        "pitch": 30,
+        "width": 170,
+        "height": 170
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "telescope",
+        "label": "Посмотреть на звёзды",
+        "kind": "constellation",
+        "yaw": 0,
+        "pitch": -10
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "23ad14f733bf635f266358e8fb6de9b8e83afc189ce9e85276d21d455b954b0c",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "02-1",
+    "characterId": 2,
+    "roomNumber": 1,
+    "title": "Облачная гостиная",
+    "originalImage": "/assets/rooms/02/room-1.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/02/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-1-2048.webp",
+        "bytes": 495252,
+        "sha256": "ff09b49c5ef4bd83d73186c725f6895f198d4f50a4b7403870c5ddc2e8cdfaaa"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/02/room-1-4096.webp",
+        "bytes": 1166318,
+        "sha256": "56d342e458839cf070343e10e8d5e7d45683d3506e0d7d43635cb16f286a331b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created artistic panorama candidate. Unseen architecture is invented; spherical projection and seam require visual review.",
+    "generatedSource": "source-assets\\panoramas\\02-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c147061b2288a849d651c562a824be896f928aab052e0190a944dcca616d7340",
+    "localEnhancement": "Lanczos resampling; no neural enhancement claimed"
+  },
+  {
+    "id": "02-2",
+    "characterId": 2,
+    "roomNumber": 2,
+    "title": "Уголок мягких объятий",
+    "originalImage": "/assets/rooms/02/room-2.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/02/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-2-2048.webp",
+        "bytes": 744888,
+        "sha256": "d9170547e8d444e40851063b3be22f12dc678cd0a1b008dc89940dc5b8c78321"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/02/room-2-4096.webp",
+        "bytes": 1739538,
+        "sha256": "ee4875f8e024fca12550fc08affec2a97004732f630f47418b7ac15f5b1d1d3d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/02-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "9559497d30e29393786b46649dc38640373fce00bf43066900d81ff960ed5b59",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "02-3",
+    "characterId": 2,
+    "roomNumber": 3,
+    "title": "Кухня пушистых облаков",
+    "originalImage": "/assets/rooms/02/room-3.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/02/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-3-2048.webp",
+        "bytes": 836730,
+        "sha256": "1a6620bf7ab981069139fb965adcf70928683f4f16ac06c3155d9c0c3b22117d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/02/room-3-4096.webp",
+        "bytes": 1897328,
+        "sha256": "db43a5efbe08890c0dcdc4cda29b6fe6b6cdb588cce5b453f172342bbd5e6f48"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/02-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "9dbb0c49ea579c7d20fbf08997e9578c035a19cf3e8b6bdac01b9b62ded5e852",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "03-1",
+    "characterId": 3,
+    "roomNumber": 1,
+    "title": "Гостиная звонких мелодий",
+    "originalImage": "/assets/rooms/03/room-1.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/03/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-1-2048.webp",
+        "bytes": 766230,
+        "sha256": "9b9c1935663b25ac6ee6aea38d019ab611048fe0850d5cb9073f69b6ac57c180"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/03/room-1-4096.webp",
+        "bytes": 1704412,
+        "sha256": "9c2615008348d2913eb583b78a74e855b6ec56a1d734da40f029a01e3b71654d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/03-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "8fbeb53afc70feff441c6f788cc3f397eec5b174ebb941a6062b85af67741257",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "03-2",
+    "characterId": 3,
+    "roomNumber": 2,
+    "title": "Зал волшебных колокольчиков",
+    "originalImage": "/assets/rooms/03/room-2.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/03/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-2-2048.webp",
+        "bytes": 779464,
+        "sha256": "4d15babae6dba0afc995bde39dbae563473a3246cb46d8667ebd1fdec80ec320"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/03/room-2-4096.webp",
+        "bytes": 1747216,
+        "sha256": "dc92c84a0f22244ee0d824e28f796f45f716901d576268a38b2ea6eb9a9a147b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/03-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "259a015d094b800183a30494f8633538729940d8f30fb60c592c482b895f8f93",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "03-3",
+    "characterId": 3,
+    "roomNumber": 3,
+    "title": "Мастерская серебряного звона",
+    "originalImage": "/assets/rooms/03/room-3.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/03/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-3-2048.webp",
+        "bytes": 914966,
+        "sha256": "c1d50399f38967e144c1e9ade46fb363b0054f6fd78eb5938a8384ab48d81350"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/03/room-3-4096.webp",
+        "bytes": 2118560,
+        "sha256": "10d3007ad832360d2dc00066452a0aba97e30b34886513d3a76123d6f872a013"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/03-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "78683bb5849e9ddb068fdf9693e70850cd69a07bf31371a58b89cda4835092f5",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "04-1",
+    "characterId": 4,
+    "roomNumber": 1,
+    "title": "Мшистая лесная гостиная",
+    "originalImage": "/assets/rooms/04/room-1.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/04/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-1-2048.webp",
+        "bytes": 961032,
+        "sha256": "9a8b5b2a2f07ab8e04a1a231d7192529a365ed95668cfde193cb31a057a02f07"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/04/room-1-4096.webp",
+        "bytes": 2304622,
+        "sha256": "a28a8ba0da40d875b45bada8f890ba496ffbbb070504328a1c01c70e85074388"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/04-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "97887611459b1a233ed4ee8d5e90e5709a3a6a4e8bdc8aee3fcb528d630f1a67",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "04-2",
+    "characterId": 4,
+    "roomNumber": 2,
+    "title": "Зал цветочного фонаря",
+    "originalImage": "/assets/rooms/04/room-2.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/04/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-2-2048.webp",
+        "bytes": 917642,
+        "sha256": "e66813a749d8d84be1a9d141360a426162f665556deec6d83599cc7562cccd2f"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/04/room-2-4096.webp",
+        "bytes": 2131272,
+        "sha256": "b3f476a429b78e62044b91a284c0f9d7e88b2f15371bddf94d23e3e470d6c0c9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/04-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "84d25141a147335264767c06fee3c12a1cf1315e78062818e36f8d3b7d161dc0",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "04-3",
+    "characterId": 4,
+    "roomNumber": 3,
+    "title": "Грибная оранжерея",
+    "originalImage": "/assets/rooms/04/room-3.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/04/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-3-2048.webp",
+        "bytes": 849808,
+        "sha256": "e9dec0cff47daf9a0f54f4fb5dcd7cdd0cd072d946c14bbb539d8f985cc096c0"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/04/room-3-4096.webp",
+        "bytes": 1884014,
+        "sha256": "ad89fa5beca62895a5b96f5784c89af1f14ad04cf18a84a12e82ff98574aae4f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/04-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "84af4df75f03ca4b819c3ed44d1d1c0cd17274c0bfcd575bf1e2bdab3cc1c9aa",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "05-1",
+    "characterId": 5,
+    "roomNumber": 1,
+    "title": "Гостиная водяных бликов",
+    "originalImage": "/assets/rooms/05/room-1.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/05/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-1-2048.webp",
+        "bytes": 1034148,
+        "sha256": "ebf13aae089f0886043fee7d1fed5e18c6e324d5dfefea8fd2f0e85e769ee103"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/05/room-1-4096.webp",
+        "bytes": 2366400,
+        "sha256": "44f6deafcdeeb3f8f72f3de451d2c5cc3e1054916dac9b081e4d485449e0f044"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/05-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "e9507b68de85c2cf1c6d35149b7d260174b3ac6785275224bdf89d7412bb7c34",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "05-2",
+    "characterId": 5,
+    "roomNumber": 2,
+    "title": "Жемчужный фонтан",
+    "originalImage": "/assets/rooms/05/room-2.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/05/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-2-2048.webp",
+        "bytes": 860448,
+        "sha256": "1cd38d389f97fb5491fc4b63cacf050d3cc4a90f985a8b4b95eaf5eca6ce8651"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/05/room-2-4096.webp",
+        "bytes": 1938732,
+        "sha256": "2be1eb95e3ed26d56fe75bc461d21c2fdd9a0adf2739e228d8d50286f7b6a66a"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/05-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c80874038e6a385e457c21056e558f085e7c5a3bea9d2bd23a77a9f08cc07295",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "05-3",
+    "characterId": 5,
+    "roomNumber": 3,
+    "title": "Зал водяного органа",
+    "originalImage": "/assets/rooms/05/room-3.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/05/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-3-2048.webp",
+        "bytes": 1014564,
+        "sha256": "dfc48fd1f3fa941fd456cb6cf52a42c97f8ce51af87840579897839c4fe94bbe"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/05/room-3-4096.webp",
+        "bytes": 2319388,
+        "sha256": "867d8a32bfd325a8add592a080af01d8da7533527d22dd4fc03fd459011a1d79"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/05-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "62892b0c0a9dc1599c5858798b5009f6803d3fdb57bc6bc1f3ed8ee88dab6d59",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "06-1",
+    "characterId": 6,
+    "roomNumber": 1,
+    "title": "Солнечная гостиная",
+    "originalImage": "/assets/rooms/06/room-1.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/06/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-1-2048.webp",
+        "bytes": 913158,
+        "sha256": "47bd1e65c63cb98fce8cc9aa1935cbd326b20dfd4542b972b7867d19d4be6e72"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/06/room-1-4096.webp",
+        "bytes": 2133970,
+        "sha256": "b0083d45e2e50c8cd2c559b1fc1ca464b98dafa7e010cd4937349a8ca7ac6b0e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/06-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "a6d22f523cf141f33bb9d997c4754e76de285125669df293d583bc6b3f459f78",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "06-2",
+    "characterId": 6,
+    "roomNumber": 2,
+    "title": "Мастерская световых призм",
+    "originalImage": "/assets/rooms/06/room-2.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/06/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-2-2048.webp",
+        "bytes": 746430,
+        "sha256": "06e886790ec96247eb6085ac7351c35cea8bccf18acbe1f615d048c710334201"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/06/room-2-4096.webp",
+        "bytes": 1688212,
+        "sha256": "9509759cbb859171f673e98d57bd65de09b1d34b12949787369fdb3db3b888ac"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/06-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "f9c943b3248c671298784b2662bcfe2a3cc69aad4f7b1b1f4ebf5c28b1211ea3",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "06-3",
+    "characterId": 6,
+    "roomNumber": 3,
+    "title": "Лаборатория солнечного луча",
+    "originalImage": "/assets/rooms/06/room-3.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/06/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-3-2048.webp",
+        "bytes": 920588,
+        "sha256": "c073f26be13bbe9dd220d5fda8f3357f324ca78e768ee53691b2dbb67b0279eb"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/06/room-3-4096.webp",
+        "bytes": 2129570,
+        "sha256": "a8608bca08985b7ab667af027eab3697ec6427abed6d0bef145e054e59baf266"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/06-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "a1388f610039a6a8b0ad6491f5d8a9dc48db8e818b696968d5bd00bae63cf3d0",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "07-1",
+    "characterId": 7,
+    "roomNumber": 1,
+    "title": "Гостиная лёгких перьев",
+    "originalImage": "/assets/rooms/07/room-1.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/07/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-1-2048.webp",
+        "bytes": 898114,
+        "sha256": "3c6a30bf93980cf08e6b5288f6b30d4badf102515a0d79e7d1e94fd9ba2349bb"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/07/room-1-4096.webp",
+        "bytes": 2083282,
+        "sha256": "1edc666ce52084ae7ff7f6b599bb42c8c791990d6ad9767195e13cbccf1b0be5"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/07-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "55f22bfab3c72d7e8a9541042a2c1500b6506f886daf45b308c361f67bfaa603",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "07-2",
+    "characterId": 7,
+    "roomNumber": 2,
+    "title": "Ателье звёздных одеял",
+    "originalImage": "/assets/rooms/07/room-2.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/07/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-2-2048.webp",
+        "bytes": 824320,
+        "sha256": "a070e46dae0018bb43d7bff8dc41fdf46a985ac24909132fa081a22912a71ebe"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/07/room-2-4096.webp",
+        "bytes": 1879888,
+        "sha256": "d2f0d4ca8f52f50a1bb1e9fba0b311850d5df9a488a3d970c50747da7ecb7bb2"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/07-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ec9cc5b33607c6a9999434bd1cd4beb3d16e9806575ab68636dc07685a91550f",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "07-3",
+    "characterId": 7,
+    "roomNumber": 3,
+    "title": "Ткацкая мастерская крыльев",
+    "originalImage": "/assets/rooms/07/room-3.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/07/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-3-2048.webp",
+        "bytes": 902082,
+        "sha256": "d11b4d5f3b0d8b0a15cddeaf74b3c2d3dd9ea9285ac11e5df2b130c6d13cdb11"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/07/room-3-4096.webp",
+        "bytes": 2127808,
+        "sha256": "39bdc986181a7c698e95f9322213ca9fe418013f03e87c68f4db35adbffa9093"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/07-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "a954dadd3956bc99ac27fd3f07650769724bfed76ccde25a6fb2b6e5ca2a24d8",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "08-1",
+    "characterId": 8,
+    "roomNumber": 1,
+    "title": "Гостиная утренней росы",
+    "originalImage": "/assets/rooms/08/room-1.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/08/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-1-2048.webp",
+        "bytes": 963076,
+        "sha256": "c8a394de5d1a5cf4c4bd2e4dfd34bf1117d451933923dbadc5747b94dcd8d31a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/08/room-1-4096.webp",
+        "bytes": 2260418,
+        "sha256": "5b7a24bab2a9d9ab62116469b3ad0ba2d16fe8689bb0db30eace716ea92a7600"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/08-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "cc5b2206a17ce8c6517597dfa2babcaa9c3cd8623759c641b2edaeb0ba4c6752",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "08-2",
+    "characterId": 8,
+    "roomNumber": 2,
+    "title": "Купель в зелёном листочке",
+    "originalImage": "/assets/rooms/08/room-2.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/08/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-2-2048.webp",
+        "bytes": 906110,
+        "sha256": "b6ac042ee5dda02d2e711bad40832b8907d15604ced52e9a9d8ca82ef31c708d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/08/room-2-4096.webp",
+        "bytes": 2083906,
+        "sha256": "4f54ca5d76dfebf5a3f1f96f6f5c1fbc03440065dc0b6cd18d26d057acbdb4f8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/08-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "48d73cebef7d43df14fccf6f6718140c33529f33ea213b55e0ebb194be6e052f",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "08-3",
+    "characterId": 8,
+    "roomNumber": 3,
+    "title": "Лаборатория капелек",
+    "originalImage": "/assets/rooms/08/room-3.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/08/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-3-2048.webp",
+        "bytes": 904416,
+        "sha256": "d5ff99ed9b56bcec309b3efcee2c1367a7cfc3f79888a28bc126bce0b5b60edc"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/08/room-3-4096.webp",
+        "bytes": 2110838,
+        "sha256": "92bad1436e0f255b3abcb843160265f2c2b81d24f9d241814a26bb53878d7b47"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/08-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "9f4a94333e2954f06a8babbf3d4042a556a9831df9896615fa81ee75d1516dc0",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "09-1",
+    "characterId": 9,
+    "roomNumber": 1,
+    "title": "Шёлковая гостиная",
+    "originalImage": "/assets/rooms/09/room-1.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/09/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-1-2048.webp",
+        "bytes": 833314,
+        "sha256": "8987ee9b0624255cf4d82a17c83fe186fe2dab232e75f9b4ce69a744e5161548"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/09/room-1-4096.webp",
+        "bytes": 1906804,
+        "sha256": "e79d0e3ef4777459f972ae1d2a87d905b64042096993a968122c3bce5c6445e0"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/09-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "d22471dadf02b55f60fab5e5148b18d9c5a56b3dc54bdb3fa9d52224a6104814",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "09-2",
+    "characterId": 9,
+    "roomNumber": 2,
+    "title": "Зал танцующих лент",
+    "originalImage": "/assets/rooms/09/room-2.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/09/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-2-2048.webp",
+        "bytes": 808768,
+        "sha256": "3ca9b39f6fd423299e77febf36ad3a1725dc9f6711e85d7e05eba819626e549c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/09/room-2-4096.webp",
+        "bytes": 1835960,
+        "sha256": "1a5d31f6dd3743e2362e3e8ba37ddb976689bb4d74466c32fd2a1a350e6630a6"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/09-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "3b99485b0c771b40576a65165f9258b5a1da9364a69696961e2ccf699ff97c67",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "09-3",
+    "characterId": 9,
+    "roomNumber": 3,
+    "title": "Мастерская нежного шёлка",
+    "originalImage": "/assets/rooms/09/room-3.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/09/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-3-2048.webp",
+        "bytes": 850156,
+        "sha256": "f886d20205c2fe9a1b5b20c099114893a88ed31aa320ba7bec1506a978f752d5"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/09/room-3-4096.webp",
+        "bytes": 1965366,
+        "sha256": "c4efd0144a9ca205d86801031e1c9b4d39b801d4352194ba499bad7dfaf68b89"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/09-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "4d5fbc3e873938c8df3ba6f79d56dbe3c7d213940408e9bf3402494a85b08e0b",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "10-1",
+    "characterId": 10,
+    "roomNumber": 1,
+    "title": "Каменная гостиная",
+    "originalImage": "/assets/rooms/10/room-1.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/10/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-1-2048.webp",
+        "bytes": 863602,
+        "sha256": "e83eac1f62e9fbae712264e5e5592eaba7375b88930bfcfe0fde8e3b785831fc"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/10/room-1-4096.webp",
+        "bytes": 2009592,
+        "sha256": "95578a118d3de30d703378e585214c7a1c9292f4ffd3aab9addfa756a7fbd6f9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/10-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "1692be0c382084bc49f320186452937ce63be2621c4c5310b32eed908934b5b3",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "10-2",
+    "characterId": 10,
+    "roomNumber": 2,
+    "title": "Уголок цветущих кристаллов",
+    "originalImage": "/assets/rooms/10/room-2.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/10/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-2-2048.webp",
+        "bytes": 897788,
+        "sha256": "fbdb842927ca140602df0ec5c9dfbe81d230036c1ff077136c262765c7406e6e"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/10/room-2-4096.webp",
+        "bytes": 2066068,
+        "sha256": "3cf41d1dce451cc04d0ab7d90f73107cd2ec9b75478aae5cae3c66f0298fa641"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/10-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "903751f5ba7af11858507da30ebc4cf98f88f22a600f2f342dc92e17fbbd037a",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "10-3",
+    "characterId": 10,
+    "roomNumber": 3,
+    "title": "Мастерская драгоценных камней",
+    "originalImage": "/assets/rooms/10/room-3.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/10/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-3-2048.webp",
+        "bytes": 912160,
+        "sha256": "db536aa592179c0ff32d3d6117817ef19203e0ce6076465fc20d9b7e21d8a5bb"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/10/room-3-4096.webp",
+        "bytes": 2091850,
+        "sha256": "17ab02f746c7b1b85d9c50d0cc85e786bf885ee6c0dd79c2a0ffbf6fd82bc27b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/10-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "491bf32526e1b334988e5524597f3f03776b98d862a414d1a837e2603c4543ea",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "11-1",
+    "characterId": 11,
+    "roomNumber": 1,
+    "title": "Снежная гостиная",
+    "originalImage": "/assets/rooms/11/room-1.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/11/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-1-2048.webp",
+        "bytes": 907630,
+        "sha256": "f696d68d5bc5a4bfbc931752e3ce4f089e8a69b63843a11fffef3018c0ac9446"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/11/room-1-4096.webp",
+        "bytes": 2064118,
+        "sha256": "74a16e43dda34719a6f0dd3313b81540e703bd875f11e774a0f00e36ba1e47cf"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/11-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "44dbff55f09703523942f2d7e4a1c1e3d34a924257e1090c069358a6da4607b9",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "11-2",
+    "characterId": 11,
+    "roomNumber": 2,
+    "title": "Мастерская зимних пейзажей",
+    "originalImage": "/assets/rooms/11/room-2.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/11/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-2-2048.webp",
+        "bytes": 957598,
+        "sha256": "b26f10553d24c08898afc1ce1b2ec3824a956503e78b92856fd8e36292b8af05"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/11/room-2-4096.webp",
+        "bytes": 2290424,
+        "sha256": "615fb2aff1ddd8e2af08cddede0a8774b7e401444629974d92a57b54779ef545"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/11-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "79a8aa94f15b8ced0d5317b08949ae1e3d49ff71d519f056a8f6d49703ff3c72",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "11-3",
+    "characterId": 11,
+    "roomNumber": 3,
+    "title": "Студия снежных скульптур",
+    "originalImage": "/assets/rooms/11/room-3.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/11/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-3-2048.webp",
+        "bytes": 892894,
+        "sha256": "2cfdb94efb208f259fae426c1a2ba6e7c09c467e6512d611b295bde32809c1d4"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/11/room-3-4096.webp",
+        "bytes": 2074194,
+        "sha256": "e4a02f5f0df123e219804cdf9df28edef7a62a30d1ec8b76f82b5e1a4c88f5a0"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/11-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "caa40bafb921d8e34d660fa9f7f1855cf43af554f1be6c6e821574ac51716881",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "12-1",
+    "characterId": 12,
+    "roomNumber": 1,
+    "title": "Гостиная кристального эха",
+    "originalImage": "/assets/rooms/12/room-1.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/12/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-1-2048.webp",
+        "bytes": 896558,
+        "sha256": "9a248e07441879246c6d80ad71f47aad3b055147c017be1481396c276f643083"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/12/room-1-4096.webp",
+        "bytes": 2075332,
+        "sha256": "a64ad5dad29d2fed049e04658ff6f5866af31da142c21c329baf5895bc14bc40"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/12-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "43de36994ad61a43d375ec7654a0626d9027d89270720cd9f941cfb46be03229",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "12-2",
+    "characterId": 12,
+    "roomNumber": 2,
+    "title": "Зал волшебного граммофона",
+    "originalImage": "/assets/rooms/12/room-2.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/12/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-2-2048.webp",
+        "bytes": 886406,
+        "sha256": "23b1e19da4f28857866ae96240dad43303d4d18634bcdfab493fcedd56da5805"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/12/room-2-4096.webp",
+        "bytes": 2052458,
+        "sha256": "2d0a49f9eb8a86472eae9b57bbd9d617aad80b7521485d6ca6e2b78fd6341fc6"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/12-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ce1f2af12afb89203daecb3f4512b1ebcabe380302725191157845979112917a",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "12-3",
+    "characterId": 12,
+    "roomNumber": 3,
+    "title": "Кристальный музыкальный зал",
+    "originalImage": "/assets/rooms/12/room-3.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/12/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-3-2048.webp",
+        "bytes": 887554,
+        "sha256": "3b7dd03af0267b12b6d6f79644a545fb25f5058ee099e877475158fc36059b12"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/12/room-3-4096.webp",
+        "bytes": 2042410,
+        "sha256": "a31ad2a2af44a05670c5144a06410085031ff9a12d31328d95fbb583b9e8ee55"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/12-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "b0c7ae8039c8a5d1be4281533c3263775497377975e42cf59bbb31bfc6407b80",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "13-1",
+    "characterId": 13,
+    "roomNumber": 1,
+    "title": "Гостиная ночных огоньков",
+    "originalImage": "/assets/rooms/13/room-1.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/13/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-1-2048.webp",
+        "bytes": 959250,
+        "sha256": "5543691bec32787c3638ea8c1e7c098567ce44cdd9088dadd27fd194f5eebd8c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/13/room-1-4096.webp",
+        "bytes": 2224840,
+        "sha256": "a112732e3a5d6b52fe2e3557e81eff76d2b9c2f9e38b21e1769863515c67f0b7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/13-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5534b8073524e6625f80e8478fe7cc833b8eef151476d4d3db9a014714777b99",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "13-2",
+    "characterId": 13,
+    "roomNumber": 2,
+    "title": "Зал звёздных фонарей",
+    "originalImage": "/assets/rooms/13/room-2.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/13/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-2-2048.webp",
+        "bytes": 956984,
+        "sha256": "f422f7ba8939c61c703e8eb59fccc9b52325a0b24fe86c5b9e9f8899b7d078d7"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/13/room-2-4096.webp",
+        "bytes": 2183212,
+        "sha256": "cf4538ac2811346e71cb08e972d7aaa62902fc9200acbbf90e2418707447f5df"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/13-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ba11cd5617e8e68f6e0bb63b8d1ed39fa2c4456235810170f8b3339a17d79c40",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "13-3",
+    "characterId": 13,
+    "roomNumber": 3,
+    "title": "Кабинет небесных карт",
+    "originalImage": "/assets/rooms/13/room-3.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/13/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-3-2048.webp",
+        "bytes": 930230,
+        "sha256": "077b57fd0a1eda29ca55bb0fa7c1f7c92afbf173f349b2436d8772d0c7407af1"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/13/room-3-4096.webp",
+        "bytes": 2167044,
+        "sha256": "1cf6385fffe11334cbc2714cdf72bc10a8072158f5bd0b0224692fe34cd4c46b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/13-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "69a605aac528b705fadf8824368b876c091554769cfa198a9d7f0a4c2a017009",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "14-1",
+    "characterId": 14,
+    "roomNumber": 1,
+    "title": "Гостиная тихих историй",
+    "originalImage": "/assets/rooms/14/room-1.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/14/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-1-2048.webp",
+        "bytes": 915916,
+        "sha256": "ba713f00552c7cf69ebb39196b3c78eebb7d675eca5e490a04ac219ce7afe00e"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/14/room-1-4096.webp",
+        "bytes": 2135066,
+        "sha256": "ddbc67c5fc644a30763a62364bade334df4324755eb39eaf9ec619499e3040d0"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/14-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "27ae2d7e1b5bae5d6099e74e0079ab41729d2a3b7b2f3c74d8cf778b3ffff83c",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "14-2",
+    "characterId": 14,
+    "roomNumber": 2,
+    "title": "Кресло добрых сказок",
+    "originalImage": "/assets/rooms/14/room-2.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/14/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-2-2048.webp",
+        "bytes": 928282,
+        "sha256": "4950e77ea6a6ed002e98fa38a946317156dd089f7e20ea55eb4856eeb76b827a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/14/room-2-4096.webp",
+        "bytes": 2194342,
+        "sha256": "8fda1ec8f9721a00411e30cc069fb2c94f2c6db0b17dcad1fb579acdc4906a5e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/14-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "b0e4037e3c2b0789e679dc0779ddf62e6fd4cdd6cf5cc3e80a82cef976ee3024",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "14-3",
+    "characterId": 14,
+    "roomNumber": 3,
+    "title": "Переплётная мастерская",
+    "originalImage": "/assets/rooms/14/room-3.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/14/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-3-2048.webp",
+        "bytes": 881610,
+        "sha256": "e95d7c36895b974aa9649f856014ec6264f58594d2bbdb97044d48df56bd084d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/14/room-3-4096.webp",
+        "bytes": 2052326,
+        "sha256": "e3cc2efc925fdba900133f58ba998524ea255f218884835dca7bdd9c2ee9fac7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/14-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "b148064d30dffd2de2c8cdc6e167fab027fc5ab52d9a8bbc5ec05bfd26b82445",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "15-1",
+    "characterId": 15,
+    "roomNumber": 1,
+    "title": "Гостиная песочных часов",
+    "originalImage": "/assets/rooms/15/room-1.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/15/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-1-2048.webp",
+        "bytes": 865030,
+        "sha256": "fba63ef3fb59e09cf2e4514217142da383f7e6e441f57bec4b06bcd07accef0d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/15/room-1-4096.webp",
+        "bytes": 1997778,
+        "sha256": "f9fc1be65d28ed91e50ce1588d4ad7add1a76d96941d55d52d071e816e2f0bb4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/15-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "81809977cc947b87767103695d716d96590a5e1096123c6a77bf249702d85dce",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "15-2",
+    "characterId": 15,
+    "roomNumber": 2,
+    "title": "Зал золотого времени",
+    "originalImage": "/assets/rooms/15/room-2.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/15/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-2-2048.webp",
+        "bytes": 838804,
+        "sha256": "c6a16dae5939546264b33231d6ea1dd22cd1fb812f585a317c1d22742b334b78"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/15/room-2-4096.webp",
+        "bytes": 1952096,
+        "sha256": "bc9bf86c7e1d4f3069bbd8fed1dfbe7ae294a13560152a1cdfa0961d4e0a111b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/15-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "053546f00a4c6ea13a70013ce67623f93c8ba5a7ea58ae576b96fd8690f23cd8",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "15-3",
+    "characterId": 15,
+    "roomNumber": 3,
+    "title": "Лаборатория волшебного песка",
+    "originalImage": "/assets/rooms/15/room-3.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/15/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-3-2048.webp",
+        "bytes": 836814,
+        "sha256": "31cf8c102755461c193c72250e4bee2f5f11a332aeaec2be961b989e7e71ab9f"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/15/room-3-4096.webp",
+        "bytes": 1934254,
+        "sha256": "a258864fd43169ec6d1c52b25badc1aef585f1c7849faf14ad08c02a99714824"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/15-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5b39d8d126b4c5966b5979ae76bed7f87dfdd0efd01e009087c656c1b3e73372",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "16-1",
+    "characterId": 16,
+    "roomNumber": 1,
+    "title": "Цветущая гостиная",
+    "originalImage": "/assets/rooms/16/room-1.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/16/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-1-2048.webp",
+        "bytes": 930434,
+        "sha256": "ca79cc60c5f101fa7723c25716bd34fade958f5cde2df0ab54c16733550acd20"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/16/room-1-4096.webp",
+        "bytes": 2208802,
+        "sha256": "df57187af857404e6b09990a21ca76ffc4120005633e1ee4b024487a0272f05b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/16-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ccf63c2149e014abfa4a5c455313d7a1e20021d2dc307acf9bb08e93228d9b69",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "16-2",
+    "characterId": 16,
+    "roomNumber": 2,
+    "title": "Мастерская цветочных венков",
+    "originalImage": "/assets/rooms/16/room-2.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/16/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-2-2048.webp",
+        "bytes": 910660,
+        "sha256": "68dd4f01bc8b0f87923ca1f4771fe7c29f25418ef4c671faeedc83f0fd6f9f93"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/16/room-2-4096.webp",
+        "bytes": 2110962,
+        "sha256": "b9014ad8c78db2ab013b4ee0375e9f5b839c57107cfaafdfd33d8dc8cb6ae50f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/16-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5023ed7a6253ef9a03c7c664623ee61889a9dbd130c594e63407c92e635d0967",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "16-3",
+    "characterId": 16,
+    "roomNumber": 3,
+    "title": "Ателье душистых букетов",
+    "originalImage": "/assets/rooms/16/room-3.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/16/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-3-2048.webp",
+        "bytes": 918530,
+        "sha256": "a2ca290b6311184d9c4411edf11d35f8c3fefe5a42c72f3094b6e888feff295f"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/16/room-3-4096.webp",
+        "bytes": 2157044,
+        "sha256": "c8151ceeeb508d664097954e9283789249421262bd460679b8bf7a9efbe5a8d2"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/16-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "84b69af350d59d4796bc18a837d890dfedb9235cb7313ae5b2412dcad5d36ac1",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "17-1",
+    "characterId": 17,
+    "roomNumber": 1,
+    "title": "Лавандовая гостиная",
+    "originalImage": "/assets/rooms/17/room-1.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/17/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-1-2048.webp",
+        "bytes": 885274,
+        "sha256": "2344b0744d943eb1a53875ddffba789a0609acd357f2cec2c752b553b035118d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/17/room-1-4096.webp",
+        "bytes": 2059374,
+        "sha256": "6acc157c1105f2e176f2bf078959824fad56fd32ae6e3dac9f348c8ab8bf46ce"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/17-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "36aaf15762300bce42047020a2438a8c78e669d081e616c717a2508e9c85846f",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "17-2",
+    "characterId": 17,
+    "roomNumber": 2,
+    "title": "Уголок тёплого пледа",
+    "originalImage": "/assets/rooms/17/room-2.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/17/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-2-2048.webp",
+        "bytes": 896298,
+        "sha256": "6b61c22760d18cb399412fb8d6a0464149f0a3e5e17bb345805b6bc04d13d6aa"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/17/room-2-4096.webp",
+        "bytes": 2093676,
+        "sha256": "748f6f83e343787818fc2d050a46195c54539dc051c68c8ec3c0f66b312056f0"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/17-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "e2c41170e2bcb7ba5e7f70f5eae30cee87aee6b24c2b3dc9d716ca3519d203d5",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "17-3",
+    "characterId": 17,
+    "roomNumber": 3,
+    "title": "Кухня уютных вечеров",
+    "originalImage": "/assets/rooms/17/room-3.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/17/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-3-2048.webp",
+        "bytes": 906092,
+        "sha256": "17d11a11f8558d7ca96f26916c5d902e62957efa3c9bbbceff9b168d883d5576"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/17/room-3-4096.webp",
+        "bytes": 2110142,
+        "sha256": "5aa824bae1a9a6d4d54a84700163f2a4100f446fe3696b7e907b5c341ec34a51"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/17-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c2e6c3f33c74a986554c133e354663aecc42eecc433046d389481baf4371db90",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "18-1",
+    "characterId": 18,
+    "roomNumber": 1,
+    "title": "Гостиная добрых искр",
+    "originalImage": "/assets/rooms/18/room-1.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/18/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-1-2048.webp",
+        "bytes": 839178,
+        "sha256": "4cac2f02d42b5307f64cb875fe9b25c011659de5c8ffdf08df93516e7156561a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/18/room-1-4096.webp",
+        "bytes": 1973082,
+        "sha256": "b51e2187e617c9dd3eb83fd7323f0fca0df8959fffa731ab6eb352afbd54902e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/18-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "6fa74a74e3cd54d47f27a2d896924a790321ff23d933eada92517b12ffdb587a",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "18-2",
+    "characterId": 18,
+    "roomNumber": 2,
+    "title": "Кузница тёплых фонарей",
+    "originalImage": "/assets/rooms/18/room-2.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/18/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-2-2048.webp",
+        "bytes": 759894,
+        "sha256": "c533aa196af018dff03e30adeabcc971702217b8d5fd7d7aa653f100df11d818"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/18/room-2-4096.webp",
+        "bytes": 1726622,
+        "sha256": "8623a19c012d926517ddf76c89e8cb0f785cad78aeda7340e24b93b27333bee3"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/18-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "81d665bc5f15ba8b504148db043baa9d5fa3c9d541d0f2c7b0b3d511517eb6d4",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "18-3",
+    "characterId": 18,
+    "roomNumber": 3,
+    "title": "Янтарная мастерская",
+    "originalImage": "/assets/rooms/18/room-3.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/18/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-3-2048.webp",
+        "bytes": 863800,
+        "sha256": "aa7d72ff69ebf0af1485bbcdfa8624cb9f57c56f0a20b88ed251ed4e7247015e"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/18/room-3-4096.webp",
+        "bytes": 2030380,
+        "sha256": "eb032d4b5a893dbce8ee07ce8d90b4d420c9a1e536a272e282bc5cff7bdf5f07"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/18-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "61ac0695937c42b9460a12e5bdb3b2e2e68f321d46d97346ed6e941c72a4e70b",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "19-1",
+    "characterId": 19,
+    "roomNumber": 1,
+    "title": "Гостиная у ручья",
+    "originalImage": "/assets/rooms/19/room-1.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/19/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-1-2048.webp",
+        "bytes": 895610,
+        "sha256": "aadd6241535c45f6dd693fa49703af0f1690fcc5217c06c1a2355173998d1364"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/19/room-1-4096.webp",
+        "bytes": 2014692,
+        "sha256": "a6ecb9b2fb9f156d1df9165a010dff253afec0337e3c5cab8dfa7d4edd5ed3b9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/19-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "005aafa4227cced6673907a2d6acc962d7c72d9caab1918bc6978097f493291b",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "19-2",
+    "characterId": 19,
+    "roomNumber": 2,
+    "title": "Мастерская парусников",
+    "originalImage": "/assets/rooms/19/room-2.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/19/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-2-2048.webp",
+        "bytes": 869354,
+        "sha256": "5124096a365083bc195dd41c3993107660b7f1b60ce8f64c258414798077337b"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/19/room-2-4096.webp",
+        "bytes": 2013648,
+        "sha256": "dc955867c34aece30beee6a533bfffc4e8d7a0f185fa404fe75e9e16fed7b979"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/19-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "78519ae5ae9d73fc121b138727385ba58cfa43a184c44c7c58977b9320ca0b71",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "19-3",
+    "characterId": 19,
+    "roomNumber": 3,
+    "title": "Лодочная мастерская",
+    "originalImage": "/assets/rooms/19/room-3.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/19/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-3-2048.webp",
+        "bytes": 882096,
+        "sha256": "332c271c7e79d066c8b27d9a8ce9e761f7c39b7a635a4bb1ef99c81671540cd4"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/19/room-3-4096.webp",
+        "bytes": 2027958,
+        "sha256": "07f65f250cf36e73d0c03445837387b4bf6d03bd3ffbb03b3750cc59cf1b7242"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/19-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ca548c98d26f294baad84c7996c1bc6b63b575287ab700a36906d60ec8a63d52",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "20-1",
+    "characterId": 20,
+    "roomNumber": 1,
+    "title": "Ягодная гостиная",
+    "originalImage": "/assets/rooms/20/room-1.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/20/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-1-2048.webp",
+        "bytes": 858426,
+        "sha256": "017ffaf1e130b3256f1cc309d149e02c34d037d2440cf911e9d9e391155f2e8a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/20/room-1-4096.webp",
+        "bytes": 1992356,
+        "sha256": "43f393db0bc883d39d39a8b6b7274378946fd8ebabae226b2c4a30802a5f6783"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/20-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "1452df9b12868e9029c09b3eba3e73bd3e00b2bf03fd53d8bfc9a77e26bc52f5",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "20-2",
+    "characterId": 20,
+    "roomNumber": 2,
+    "title": "Стол сладких угощений",
+    "originalImage": "/assets/rooms/20/room-2.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/20/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-2-2048.webp",
+        "bytes": 868908,
+        "sha256": "bc4bdc6c73bed05fc18f4b1a4b6d469be5f21f140c9b50f0ff73792e9edd9a62"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/20/room-2-4096.webp",
+        "bytes": 2041526,
+        "sha256": "2efb16539c7f52eb93d5677aee870c9ded9116d86c80a3d4a2b1794cffdeffdb"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/20-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "4d3b12ad827191b3bc72444c9a9163c3c20d5f39ca1de4bebc96d35481ea43d8",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "20-3",
+    "characterId": 20,
+    "roomNumber": 3,
+    "title": "Клубничная кондитерская",
+    "originalImage": "/assets/rooms/20/room-3.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/20/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-3-2048.webp",
+        "bytes": 765924,
+        "sha256": "6fc39e4856b81372f14762d9c0189ee62fdc9d8f19f2f8294008831158bbcb89"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/20/room-3-4096.webp",
+        "bytes": 1775512,
+        "sha256": "6e4b50bbe29fef8b40531d9f8fe05def7d4b27af17d4b811296066d4da7b1998"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/20-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "13f5322bb5d69483eb29216b036f03de4575a4d3954fc7808d588df9757a8ed2",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "21-1",
+    "characterId": 21,
+    "roomNumber": 1,
+    "title": "Гостиная туманного водопада",
+    "originalImage": "/assets/rooms/21/room-1.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/21/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-1-2048.webp",
+        "bytes": 746498,
+        "sha256": "0f2c8a42d939a7a1b9c4c129b1c7384354a9659e0a6eef1e669e2bc0b3c02697"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/21/room-1-4096.webp",
+        "bytes": 1679926,
+        "sha256": "619119df207ac40b7c563bd02d0029a78d6ca35f5d06d4109b6a7e98035ac256"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/21-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "a2d6ac85d8fbe918f0b275759e8811cb60a2a2ac276772af743facbdb226449f",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "21-2",
+    "characterId": 21,
+    "roomNumber": 2,
+    "title": "Спальня за облачной вуалью",
+    "originalImage": "/assets/rooms/21/room-2.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/21/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-2-2048.webp",
+        "bytes": 894454,
+        "sha256": "c9f262c501f73960ac9a2e25d618bdcd196fbcd1aa23c584f5a405b1471181d6"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/21/room-2-4096.webp",
+        "bytes": 2067096,
+        "sha256": "9f7eab0c294c93a70d76fa714783120c7d03e6782b148a63a9b5fe7efa8c3aff"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/21-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "6bcba71a98db8144370ce829b77f55327d9951e39cbed2a9b958f572f38bc297",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "21-3",
+    "characterId": 21,
+    "roomNumber": 3,
+    "title": "Купальня облачных струй",
+    "originalImage": "/assets/rooms/21/room-3.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/21/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-3-2048.webp",
+        "bytes": 853458,
+        "sha256": "cf91481f5255d77f450bf5ea00b592f9482c5a9b029517b36ac7bc1a53e19487"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/21/room-3-4096.webp",
+        "bytes": 1912388,
+        "sha256": "4ee6d48c8eeb5bd7e8f6365d0ddd43a83fd3f6c84b9583fd04b8a3091a4f3024"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/21-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "b8d449a344bcc64dbdc04f3951568efa990f4720c7373c1789226c8465bd825e",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "22-1",
+    "characterId": 22,
+    "roomNumber": 1,
+    "title": "Гостиная мягких клубочков",
+    "originalImage": "/assets/rooms/22/room-1.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/22/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-1-2048.webp",
+        "bytes": 879334,
+        "sha256": "0d18da45a619bfde8a8a8a28e13d4f779dbfb89aff4473b98143fa8a59227839"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/22/room-1-4096.webp",
+        "bytes": 1960150,
+        "sha256": "c77428977f94c8b1447c0de0432de3a5cc64d424ba9d42bed03e3bbf3fe728b7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/22-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "766b8e9669e740017868d9b79be6e7053162b7d4f283775043f66f72e0dff628",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "22-2",
+    "characterId": 22,
+    "roomNumber": 2,
+    "title": "Комната волшебной прялки",
+    "originalImage": "/assets/rooms/22/room-2.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/22/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-2-2048.webp",
+        "bytes": 868526,
+        "sha256": "70d63d8221537aba62b5856812dbf9c93581a8e909654541d30f5d2e7719d037"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/22/room-2-4096.webp",
+        "bytes": 2003162,
+        "sha256": "b0ce26d1b1e823b2078f6f037c43e071d2c74a30fb99b92bb0662deacbd7f204"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/22-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "89f6098ee7f422d8b1c5c2cd6dd3a697df0a7ea780248bd71138a0a963dcffea",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "22-3",
+    "characterId": 22,
+    "roomNumber": 3,
+    "title": "Мастерская разноцветной пряжи",
+    "originalImage": "/assets/rooms/22/room-3.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/22/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-3-2048.webp",
+        "bytes": 861278,
+        "sha256": "d9423fe84e7ae47d6e5ae0824f21e5fde8f8b2f84e0761b5af3d3fd5871172f0"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/22/room-3-4096.webp",
+        "bytes": 1953334,
+        "sha256": "022fb6729a869ded8abae809017492a2bd4f281d93cec3a746d0e33751412c71"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/22-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ec61665fc9d0324a88eed3e9bba904e43553ea873d6dcaecf633c922f95bc32b",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "23-1",
+    "characterId": 23,
+    "roomNumber": 1,
+    "title": "Осенняя гостиная",
+    "originalImage": "/assets/rooms/23/room-1.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/23/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-1-2048.webp",
+        "bytes": 925922,
+        "sha256": "f9df0fc0cd8b6bf4ddd276448d55c484079619d076089ace859f9b64233d85db"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/23/room-1-4096.webp",
+        "bytes": 2151286,
+        "sha256": "c2b4bd81af88ab3b1eb4dd5f7fc275f796b9241afc2ddea2483eca913d0292f5"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/23-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ac666f90cede39a651fe3b180c7442654f2d0e3b3c583d1c6b3517bdf8d33be6",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "23-2",
+    "characterId": 23,
+    "roomNumber": 2,
+    "title": "Зал бумажных самолётиков",
+    "originalImage": "/assets/rooms/23/room-2.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/23/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-2-2048.webp",
+        "bytes": 868498,
+        "sha256": "b753dd2feba81168d0f12494d1a5f89b0219ebf710b64ec3e8cf3e22bf56024c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/23/room-2-4096.webp",
+        "bytes": 2003610,
+        "sha256": "6f2c5c41cfffa64d71655637ee95fcc98919489df00eb425c48e21dd4005b58f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/23-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "8c2db3272d25968b80b5b3809efec042e15473d404dfd560c11800d09291aa1d",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "23-3",
+    "characterId": 23,
+    "roomNumber": 3,
+    "title": "Мастерская крылатых листьев",
+    "originalImage": "/assets/rooms/23/room-3.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/23/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-3-2048.webp",
+        "bytes": 854866,
+        "sha256": "ca1973ff29fcfa676f30c5dd52f95d4b2c0a66c5436aa33eb5ab69c596b1d468"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/23/room-3-4096.webp",
+        "bytes": 2011812,
+        "sha256": "2544a0c7b1cb953280c773b511bfa51596eb243a672f7bc88eb176041f6bbc8d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/23-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "221a03ea73132a08f6a978ed7a359e013abdfb1cf073b012360e966776c81840",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "24-1",
+    "characterId": 24,
+    "roomNumber": 1,
+    "title": "Гостиная ледяного дворца",
+    "originalImage": "/assets/rooms/24/room-1.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/24/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-1-2048.webp",
+        "bytes": 959800,
+        "sha256": "58b1ea52e53f5ede2bedefe813718bac55f6ce80b74daa0a5316b6f75064128a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/24/room-1-4096.webp",
+        "bytes": 2224078,
+        "sha256": "d212b9a8660d4969a910f88f6125daa68ef803133cf6b8a28f7745f373845f81"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/24-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "39a7881eb48484bd073532b2ad9aa2c176319271a6fba3faa02faa7d486bf212",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "24-2",
+    "characterId": 24,
+    "roomNumber": 2,
+    "title": "Зал хрустального ключа",
+    "originalImage": "/assets/rooms/24/room-2.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/24/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-2-2048.webp",
+        "bytes": 886080,
+        "sha256": "d72a50dbdfc8b4f1b7b84e4892942a4bcb042effe9f2de4771c28bef8b02e1d3"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/24/room-2-4096.webp",
+        "bytes": 2073760,
+        "sha256": "ff5172be7fd9d711bbd1a8f8f2d201976ecafe87a119753e63f96ead20076bf7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/24-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "302f836dd8720e374477c625e2393a05d9212d16fd7262edfc8a18d4eb212287",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "24-3",
+    "characterId": 24,
+    "roomNumber": 3,
+    "title": "Мастерская морозных замков",
+    "originalImage": "/assets/rooms/24/room-3.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/24/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-3-2048.webp",
+        "bytes": 1017258,
+        "sha256": "40cdcc89b3828eaacd9481f2ba61926b6d209d50545167071d560e3e552541b2"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/24/room-3-4096.webp",
+        "bytes": 2341876,
+        "sha256": "18e04c79af02badb26cdb0b7d91bd59a88358d023c6c13d05a07927583a377bd"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/24-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "81aa93d23a3af95dd537dc04b99fcca4afd9466948f5679d63a5aad0198fab8d",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "25-1",
+    "characterId": 25,
+    "roomNumber": 1,
+    "title": "Радужная гостиная",
+    "originalImage": "/assets/rooms/25/room-1.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/25/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-1-2048.webp",
+        "bytes": 871962,
+        "sha256": "26201b2b8b163deb6526469a37da4ad7da33f1630d775b65922c9210a987f004"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/25/room-1-4096.webp",
+        "bytes": 2040440,
+        "sha256": "8bbe662c1874fd63be6c76b3767e0cd99a9a48cc839e3a7717ff68f9069031e5"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/25-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ac270e5f3f4012af177718c09350c40ae84cfc004f58e5af530901539fcc0779",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "25-2",
+    "characterId": 25,
+    "roomNumber": 2,
+    "title": "Зал волшебной палитры",
+    "originalImage": "/assets/rooms/25/room-2.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/25/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-2-2048.webp",
+        "bytes": 882976,
+        "sha256": "c4ebceabce5b8e000a98cca091a0ce5a60e179fde0101c04ed7c947010ae65b5"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/25/room-2-4096.webp",
+        "bytes": 2022088,
+        "sha256": "afa259e5909741ed46c3273e7d5aaafd6665578f0fcf1fa7ec63570c028f5ea9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/25-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "884f6dd9a5118ae07726e0b3708687508fde8490815b6f79d5d4497e30625e18",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "25-3",
+    "characterId": 25,
+    "roomNumber": 3,
+    "title": "Лаборатория семи цветов",
+    "originalImage": "/assets/rooms/25/room-3.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/25/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-3-2048.webp",
+        "bytes": 893302,
+        "sha256": "763d4047e56bfe2d0454827bb34688cdc1a1eb496b4d99bbcae1fbe66439f09c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/25/room-3-4096.webp",
+        "bytes": 2076976,
+        "sha256": "f59cc9278ac51f8d38e20c5a638f0c7490f2e982ec9d77f6b486f2c4ad87a2d1"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/25-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "8e6c3ad6db691d6c17dd3637149b2b138e13094c27f23b59e9772f64325eed01",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "26-1",
+    "characterId": 26,
+    "roomNumber": 1,
+    "title": "Гостиная нежной музыки",
+    "originalImage": "/assets/rooms/26/room-1.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/26/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-1-2048.webp",
+        "bytes": 885926,
+        "sha256": "8fdfcee30aa6112d162e8220e4f100903fe3a29f3810569533e1abab81d055c4"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/26/room-1-4096.webp",
+        "bytes": 2078162,
+        "sha256": "df1c4b57af36a3968cf6412493d24045accb0af1b42a11dabcf019261e1a447d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/26-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "31c65e5bf10b5eea13bf9db71250de6196e1b16ad9bfc4fef1237a57e913c2ae",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "26-2",
+    "characterId": 26,
+    "roomNumber": 2,
+    "title": "Комната колыбельных",
+    "originalImage": "/assets/rooms/26/room-2.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/26/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-2-2048.webp",
+        "bytes": 797246,
+        "sha256": "da94edcdb2c3b64ac8699a4ad46d2a97fad2b9ed98abd8588dded7fdd38ae6ee"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/26/room-2-4096.webp",
+        "bytes": 1868368,
+        "sha256": "1df606d763769a28be666a10a8f5ad232ce0cdd8da9f3ad93ad4f72fe59536d9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/26-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "ede8f0da1917e474fcb7426c61d2d0573f824e7eff72d9b7644c751f896b52ba",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "26-3",
+    "characterId": 26,
+    "roomNumber": 3,
+    "title": "Мастерская музыкальных шкатулок",
+    "originalImage": "/assets/rooms/26/room-3.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/26/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-3-2048.webp",
+        "bytes": 839832,
+        "sha256": "9feae1ced5c574f01a3909a604163f7151171689aaca37652306521db5c91f25"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/26/room-3-4096.webp",
+        "bytes": 1894532,
+        "sha256": "893f2b7d8e39565c59ae1b35ba034d190670e028082d442254aa6857f1da6cf2"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/26-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "2a17a94c10dc6f55143dacb223e3a4a127cfb21b55943e8fd0d360301bd3b0c7",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "27-1",
+    "characterId": 27,
+    "roomNumber": 1,
+    "title": "Гостиная путешественников",
+    "originalImage": "/assets/rooms/27/room-1.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/27/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-1-2048.webp",
+        "bytes": 939812,
+        "sha256": "ebea1f370e37e6e3869048d2dee81b56f48e449e09243c82c13d79d82d2c2894"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/27/room-1-4096.webp",
+        "bytes": 2220776,
+        "sha256": "046f552c459798d5cac2928e8de0e321a2006e352acdf96c87e2ccd896fc9652"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/27-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "f2602b428c38ac92fd6c08cc5998c123ec5d6fb30df33c71a98939502c50658d",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "27-2",
+    "characterId": 27,
+    "roomNumber": 2,
+    "title": "Зал волшебного компаса",
+    "originalImage": "/assets/rooms/27/room-2.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/27/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-2-2048.webp",
+        "bytes": 922498,
+        "sha256": "c4bfa80a1e9f25d507347effbd1d2ebdd551c615b44558d59497dce6b026d386"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/27/room-2-4096.webp",
+        "bytes": 2167796,
+        "sha256": "6d44a305016a749e8a3af5626743d7ad35bc7d4b4b6b9df937e11cb38695e6bc"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/27-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5203e71d13c558f4d6e04ee1307718c393114288ada775c78ef7d6b8fdd9f7b6",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "27-3",
+    "characterId": 27,
+    "roomNumber": 3,
+    "title": "Кабинет открытий и карт",
+    "originalImage": "/assets/rooms/27/room-3.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/27/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-3-2048.webp",
+        "bytes": 924854,
+        "sha256": "a97288c501e4259abebab84e40b1fee347ed3086f3b0d587a51032fd38660756"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/27/room-3-4096.webp",
+        "bytes": 2183676,
+        "sha256": "8a615638db35142746fd3b5d4042526da79c1a9c9f31ff1bbd826a1f99ed7051"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/27-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "66f0823b2f598f5ac98c834f7fb6caec5574003fb24c3794022c49988856e1b9",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "28-1",
+    "characterId": 28,
+    "roomNumber": 1,
+    "title": "Гостиная оживших снов",
+    "originalImage": "/assets/rooms/28/room-1.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/28/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-1-2048.webp",
+        "bytes": 831010,
+        "sha256": "40e7bed8929e62a3f33fcb1681e5dde6cf64cc0aff71d926dd812b2eeb66d92f"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/28/room-1-4096.webp",
+        "bytes": 1910508,
+        "sha256": "0efe2cd4ce1d4756d7c9512cdde3cdbaec7201438cb134baafddc31719dfdb48"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/28-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "09fe00f51ac91aa18324b49342299fad75e33bcd220ea77329c929957f4fc435",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "28-2",
+    "characterId": 28,
+    "roomNumber": 2,
+    "title": "Комната волшебного проектора",
+    "originalImage": "/assets/rooms/28/room-2.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/28/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-2-2048.webp",
+        "bytes": 812352,
+        "sha256": "d1c73a3853e72e675f2b52b749f13110831f943ac3a10543346c340bba1e53b7"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/28/room-2-4096.webp",
+        "bytes": 1873608,
+        "sha256": "b478491d44d676b6276320b82c74b35bb2dfe0a4a981d88b611e7b1eb4a29415"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/28-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c08c2070bac6102ff7250a07dace169cef59eaacb35c8d5cc9a082e4f2390f14",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "28-3",
+    "characterId": 28,
+    "roomNumber": 3,
+    "title": "Кинотеатр добрых грёз",
+    "originalImage": "/assets/rooms/28/room-3.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/28/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-3-2048.webp",
+        "bytes": 829792,
+        "sha256": "b4ab4fb40f9a8f2e399deff9f4fb695de82b09f00ce7591165f7b2385b0a4ab2"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/28/room-3-4096.webp",
+        "bytes": 1931156,
+        "sha256": "3069de8589a091cc3313da676775fd546d3ddf388609926f7ad5743be8852dbc"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/28-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "301217f8878d1b94528ab62c2f3a721f9d628cf1a6a664efdbc8db251895fd7a",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "29-1",
+    "characterId": 29,
+    "roomNumber": 1,
+    "title": "Гостиная заботы",
+    "originalImage": "/assets/rooms/29/room-1.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/29/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-1-2048.webp",
+        "bytes": 934108,
+        "sha256": "0af8945a98cecae540e4835b0f21475495cdd13751d39dc918feedc0e020eba9"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/29/room-1-4096.webp",
+        "bytes": 2206078,
+        "sha256": "c2ef6e440556b068593539150ea3bc3caa26e6da65e7f7adc4a24d2243f77e37"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/29-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "fcec516828bbaa06caebb4c6be446945d2a28b8eb05cc1679064067cf2c63d64",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "29-2",
+    "characterId": 29,
+    "roomNumber": 2,
+    "title": "Комната бережных подарков",
+    "originalImage": "/assets/rooms/29/room-2.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/29/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-2-2048.webp",
+        "bytes": 985206,
+        "sha256": "c1351aa7809f0fdf9a97fdc1b93af0720ae59e44ca85cb8e1b3d652ebf9b935a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/29/room-2-4096.webp",
+        "bytes": 2338966,
+        "sha256": "bd89073fc0cb810ca3298a6d32dedf3ec8be7cc9d745b9d904063d798317dade"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/29-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "05f45996bf5f086c3e2b9875106e301b3e799e54533275f02f262061db703437",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "29-3",
+    "characterId": 29,
+    "roomNumber": 3,
+    "title": "Мастерская семейных сюрпризов",
+    "originalImage": "/assets/rooms/29/room-3.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/29/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-3-2048.webp",
+        "bytes": 928948,
+        "sha256": "f1a58c800a62f3d0dad82f2a37446ef184254c258ffe22e780013ce2aacc187e"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/29/room-3-4096.webp",
+        "bytes": 2187486,
+        "sha256": "9e75c531707e542b9b4b8f8714fa7dca5b53ad5c9b2838452c0d50438ca99c5b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/29-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "45ac70224c53042de2d4e68df51b932844515ad8492d4c2ae7e0fdcb7e2cf5a0",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "30-1",
+    "characterId": 30,
+    "roomNumber": 1,
+    "title": "Гостиная розового рассвета",
+    "originalImage": "/assets/rooms/30/room-1.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/30/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-1-2048.webp",
+        "bytes": 850028,
+        "sha256": "a203797d42e048f88e0c17d8d6fff54f7a9ed46e437dfe5a38638eee9876b174"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/30/room-1-4096.webp",
+        "bytes": 2000594,
+        "sha256": "cb6df8999060ea87454943693cb4ef9dbf96d4f4285c4182c0735bd421995cd7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/30-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c3f72e86bbf2f9097d6917115fa553d7544d2740d9562a198652ba80bb9e4778",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "30-2",
+    "characterId": 30,
+    "roomNumber": 2,
+    "title": "Балкон золотого фонаря",
+    "originalImage": "/assets/rooms/30/room-2.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/30/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-2-2048.webp",
+        "bytes": 847058,
+        "sha256": "6e293d50ac7f98d3dad0b8234af81c6dbba9a1dc9aaa8835abc041b1a372b13d"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/30/room-2-4096.webp",
+        "bytes": 1973386,
+        "sha256": "842e3c457c177beac5a7a4593e20d6a08a364c636bfd4b9c8bbde87b9ac02578"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/30-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "4f7ff04d56eb93243c7ae0d1bfb67dd2660dd3b8508a27d2e4ecd5372bebe696",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "30-3",
+    "characterId": 30,
+    "roomNumber": 3,
+    "title": "Мастерская рассветных витражей",
+    "originalImage": "/assets/rooms/30/room-3.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/30/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-3-2048.webp",
+        "bytes": 915682,
+        "sha256": "615ce8460fdfd1450a871d33d4d15bde690207ce9089774034bafcc64385d0c6"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/30/room-3-4096.webp",
+        "bytes": 2130872,
+        "sha256": "2800ce883c1e9b5526bb4e12f83182f918a8f63db8bb32854fcf361341aa08de"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/30-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c29a0ec6a7e4d5ef6f054f7a94a4cb40e6d38653bbf4900e9cb3f568b2c016e3",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "31-1",
+    "characterId": 31,
+    "roomNumber": 1,
+    "title": "Новогодняя гостиная",
+    "originalImage": "/assets/rooms/31/room-1.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/31/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-1-2048.webp",
+        "bytes": 982192,
+        "sha256": "e82c1bc14faa6ea67acf81d5b32712c1d49472f195b23aef144fbf0e139ef92b"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/31/room-1-4096.webp",
+        "bytes": 2307734,
+        "sha256": "17ccf608d9a9df480fa404c5a398d926f33085bd707ee0365d5a46f09d145174"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/31-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "63528264bfa8bfb2518d65ae00502b7be3fb728e4a786010091662939ad8c79c",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "31-2",
+    "characterId": 31,
+    "roomNumber": 2,
+    "title": "Зал волшебного мешка",
+    "originalImage": "/assets/rooms/31/room-2.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/31/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-2-2048.webp",
+        "bytes": 909676,
+        "sha256": "8d583817ec53304bd0327046ac2ac7a2af9aec054a27da53467e08bf3adad5ff"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/31/room-2-4096.webp",
+        "bytes": 2163254,
+        "sha256": "ca34a4e3a27ba70bfde39d542f543070d0407abc1ccf8d537885f9d2d341b04c"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/31-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "9a898b81921f31b6c38aa29876bfe94a5035ff69451453a8d7c167b3da421c02",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  },
+  {
+    "id": "31-3",
+    "characterId": 31,
+    "roomNumber": 3,
+    "title": "Мастерская праздничных игрушек",
+    "originalImage": "/assets/rooms/31/room-3.webp",
+    "sourceFilename": "24.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/31/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-3-2048.webp",
+        "bytes": 978844,
+        "sha256": "5940252d431821bd58eee1f7cd5e7eb9e62f5ec2584192663373a53878a98d1a"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/31/room-3-4096.webp",
+        "bytes": 2326292,
+        "sha256": "5ff80315018dcf9f9dd4b70802be4ccb9a178451f3f37c1376eabeb5580f389d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created spherical room expansion using the original illustration as visual reference. Unseen architecture is newly generated. Spherical seam and pole review pending.",
+    "generatedSource": "source-assets/panoramas/31-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "aac9a6445ee543a78bf31bdb623b26edecdc9b7b8b3812ed6e064c78a540ec82",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend, matching the existing Tilli pipeline; 4096 includes final presentation resampling.",
+    "seamTreatment": "24-pixel wrap band and 12-row pole convergence at neural resolution, matching Tilli; geometric seam review remains pending."
+  }
+]

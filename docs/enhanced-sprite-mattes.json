@@ -1,0 +1,442 @@
+[
+  {
+    "day": 1,
+    "name": "Тилли",
+    "method": "retained-reviewed",
+    "review": "Retain clean original detail mask; BiRefNet introduced a small hole in the star body."
+  },
+  {
+    "day": 2,
+    "name": "Облачун",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 3,
+    "name": "Звенька",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 4,
+    "name": "Мохоша",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 5,
+    "name": "Нори",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 6,
+    "name": "Лучикс",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "preserve_regions": [
+      [
+        0.03,
+        0.54,
+        0.4,
+        1
+      ]
+    ],
+    "preserve_polygons": [
+      [
+        [
+          0.835,
+          0.2
+        ],
+        [
+          0.852,
+          0.2
+        ],
+        [
+          0.852,
+          0.36
+        ],
+        [
+          0.835,
+          0.36
+        ]
+      ],
+      [
+        [
+          0.84,
+          0.35
+        ],
+        [
+          0.99,
+          0.55
+        ],
+        [
+          0.84,
+          0.72
+        ],
+        [
+          0.7,
+          0.55
+        ]
+      ]
+    ]
+  },
+  {
+    "day": 7,
+    "name": "Перинка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "preserve_regions": [
+      [
+        0,
+        0.64,
+        0.28,
+        1
+      ]
+    ]
+  },
+  {
+    "day": 8,
+    "name": "Росинка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 9,
+    "name": "Шелковей",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 10,
+    "name": "Камушка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 11,
+    "name": "Снежик",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 12,
+    "name": "Эхоша",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "limitations": "Small remnants of the original icy setting remain along the left silhouette to avoid clipping the translucent ear and cape."
+  },
+  {
+    "day": 13,
+    "name": "Мерцана",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "preserve_polygons": [
+      [
+        [
+          0.85,
+          0.4
+        ],
+        [
+          0.9,
+          0.4
+        ],
+        [
+          0.97,
+          0.48
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          0.55
+        ],
+        [
+          0.98,
+          0.71
+        ],
+        [
+          0.88,
+          0.79
+        ],
+        [
+          0.86,
+          0.81
+        ],
+        [
+          0.84,
+          0.77
+        ],
+        [
+          0.77,
+          0.73
+        ],
+        [
+          0.75,
+          0.53
+        ],
+        [
+          0.79,
+          0.46
+        ]
+      ]
+    ]
+  },
+  {
+    "day": 14,
+    "name": "Шёпотик",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 15,
+    "name": "Песчинка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "preserve_regions": [
+      [
+        0,
+        0.55,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "day": 16,
+    "name": "Цветуля",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 17,
+    "name": "Уютка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 18,
+    "name": "Искрёнок",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 19,
+    "name": "Ручеёк",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 20,
+    "name": "Вкусинка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 21,
+    "name": "Туманчик",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "keep_main_component": true,
+    "erase_polygons": [
+      [
+        [
+          0.86,
+          0.53
+        ],
+        [
+          1,
+          0.53
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0.63,
+          1
+        ],
+        [
+          0.63,
+          0.78
+        ],
+        [
+          0.68,
+          0.67
+        ],
+        [
+          0.73,
+          0.62
+        ],
+        [
+          0.8,
+          0.6
+        ]
+      ]
+    ]
+  },
+  {
+    "day": 22,
+    "name": "Клубочка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 23,
+    "name": "Листелла",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 24,
+    "name": "Хрусталик",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "blue_key_regions": [
+      [
+        0.64,
+        0.235,
+        0.86,
+        0.47
+      ],
+      [
+        0.72,
+        0.44,
+        0.815,
+        0.7
+      ]
+    ],
+    "erase_regions": [
+      [
+        0.6,
+        0,
+        1,
+        0.22
+      ],
+      [
+        0.9,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "day": 25,
+    "name": "Радужка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories.",
+    "preserve_polygons": [
+      [
+        [
+          0.8,
+          0.27
+        ],
+        [
+          0.8,
+          0.13
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0.1
+        ],
+        [
+          0.96,
+          0.2
+        ],
+        [
+          0.87,
+          0.28
+        ]
+      ],
+      [
+        [
+          0.86,
+          0.55
+        ],
+        [
+          0.94,
+          0.66
+        ],
+        [
+          0.99,
+          0.79
+        ],
+        [
+          0.97,
+          0.89
+        ],
+        [
+          0.91,
+          0.95
+        ],
+        [
+          0.7,
+          0.95
+        ],
+        [
+          0.55,
+          0.91
+        ],
+        [
+          0.75,
+          0.86
+        ],
+        [
+          0.81,
+          0.78
+        ],
+        [
+          0.77,
+          0.7
+        ],
+        [
+          0.68,
+          0.65
+        ]
+      ]
+    ]
+  },
+  {
+    "day": 26,
+    "name": "Ладушка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 27,
+    "name": "Зигзуля",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 28,
+    "name": "Сновидка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 29,
+    "name": "Бережинка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 30,
+    "name": "Заринка",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  },
+  {
+    "day": 31,
+    "name": "Дед Мороз",
+    "method": "birefnet-general-lite",
+    "review": "Compared to original artwork and previous matte; preserve face, clothing and accessories."
+  }
+]

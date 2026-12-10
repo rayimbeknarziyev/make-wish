@@ -1,0 +1,658 @@
+{
+  "total": 93,
+  "generated": 93,
+  "remaining": 0,
+  "rooms": [
+    {
+      "id": "01-1",
+      "originalImage": "/assets/rooms/01/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets\\panoramas\\01-room-1.png",
+      "title": "Гостиная чудес"
+    },
+    {
+      "id": "01-2",
+      "originalImage": "/assets/rooms/01/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets\\panoramas\\01-room-2.png",
+      "title": "Комната звёздных снов"
+    },
+    {
+      "id": "01-3",
+      "originalImage": "/assets/rooms/01/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets\\panoramas\\01-room-3.png",
+      "title": "Звёздная обсерватория"
+    },
+    {
+      "id": "02-1",
+      "originalImage": "/assets/rooms/02/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets\\panoramas\\02-room-1.png",
+      "title": "Облачная гостиная"
+    },
+    {
+      "id": "02-2",
+      "originalImage": "/assets/rooms/02/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/02-room-2.png",
+      "title": "Уголок мягких объятий"
+    },
+    {
+      "id": "02-3",
+      "originalImage": "/assets/rooms/02/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/02-room-3.png",
+      "title": "Кухня пушистых облаков"
+    },
+    {
+      "id": "03-1",
+      "originalImage": "/assets/rooms/03/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/03-room-1.png",
+      "title": "Гостиная звонких мелодий"
+    },
+    {
+      "id": "03-2",
+      "originalImage": "/assets/rooms/03/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/03-room-2.png",
+      "title": "Зал волшебных колокольчиков"
+    },
+    {
+      "id": "03-3",
+      "originalImage": "/assets/rooms/03/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/03-room-3.png",
+      "title": "Мастерская серебряного звона"
+    },
+    {
+      "id": "04-1",
+      "originalImage": "/assets/rooms/04/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/04-room-1.png",
+      "title": "Мшистая лесная гостиная"
+    },
+    {
+      "id": "04-2",
+      "originalImage": "/assets/rooms/04/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/04-room-2.png",
+      "title": "Зал цветочного фонаря"
+    },
+    {
+      "id": "04-3",
+      "originalImage": "/assets/rooms/04/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/04-room-3.png",
+      "title": "Грибная оранжерея"
+    },
+    {
+      "id": "05-1",
+      "originalImage": "/assets/rooms/05/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/05-room-1.png",
+      "title": "Гостиная водяных бликов"
+    },
+    {
+      "id": "05-2",
+      "originalImage": "/assets/rooms/05/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/05-room-2.png",
+      "title": "Жемчужный фонтан"
+    },
+    {
+      "id": "05-3",
+      "originalImage": "/assets/rooms/05/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/05-room-3.png",
+      "title": "Зал водяного органа"
+    },
+    {
+      "id": "06-1",
+      "originalImage": "/assets/rooms/06/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/06-room-1.png",
+      "title": "Солнечная гостиная"
+    },
+    {
+      "id": "06-2",
+      "originalImage": "/assets/rooms/06/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/06-room-2.png",
+      "title": "Мастерская световых призм"
+    },
+    {
+      "id": "06-3",
+      "originalImage": "/assets/rooms/06/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/06-room-3.png",
+      "title": "Лаборатория солнечного луча"
+    },
+    {
+      "id": "07-1",
+      "originalImage": "/assets/rooms/07/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/07-room-1.png",
+      "title": "Гостиная лёгких перьев"
+    },
+    {
+      "id": "07-2",
+      "originalImage": "/assets/rooms/07/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/07-room-2.png",
+      "title": "Ателье звёздных одеял"
+    },
+    {
+      "id": "07-3",
+      "originalImage": "/assets/rooms/07/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/07-room-3.png",
+      "title": "Ткацкая мастерская крыльев"
+    },
+    {
+      "id": "08-1",
+      "originalImage": "/assets/rooms/08/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/08-room-1.png",
+      "title": "Гостиная утренней росы"
+    },
+    {
+      "id": "08-2",
+      "originalImage": "/assets/rooms/08/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/08-room-2.png",
+      "title": "Купель в зелёном листочке"
+    },
+    {
+      "id": "08-3",
+      "originalImage": "/assets/rooms/08/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/08-room-3.png",
+      "title": "Лаборатория капелек"
+    },
+    {
+      "id": "09-1",
+      "originalImage": "/assets/rooms/09/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/09-room-1.png",
+      "title": "Шёлковая гостиная"
+    },
+    {
+      "id": "09-2",
+      "originalImage": "/assets/rooms/09/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/09-room-2.png",
+      "title": "Зал танцующих лент"
+    },
+    {
+      "id": "09-3",
+      "originalImage": "/assets/rooms/09/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/09-room-3.png",
+      "title": "Мастерская нежного шёлка"
+    },
+    {
+      "id": "10-1",
+      "originalImage": "/assets/rooms/10/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/10-room-1.png",
+      "title": "Каменная гостиная"
+    },
+    {
+      "id": "10-2",
+      "originalImage": "/assets/rooms/10/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/10-room-2.png",
+      "title": "Уголок цветущих кристаллов"
+    },
+    {
+      "id": "10-3",
+      "originalImage": "/assets/rooms/10/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/10-room-3.png",
+      "title": "Мастерская драгоценных камней"
+    },
+    {
+      "id": "11-1",
+      "originalImage": "/assets/rooms/11/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/11-room-1.png",
+      "title": "Снежная гостиная"
+    },
+    {
+      "id": "11-2",
+      "originalImage": "/assets/rooms/11/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/11-room-2.png",
+      "title": "Мастерская зимних пейзажей"
+    },
+    {
+      "id": "11-3",
+      "originalImage": "/assets/rooms/11/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/11-room-3.png",
+      "title": "Студия снежных скульптур"
+    },
+    {
+      "id": "12-1",
+      "originalImage": "/assets/rooms/12/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/12-room-1.png",
+      "title": "Гостиная кристального эха"
+    },
+    {
+      "id": "12-2",
+      "originalImage": "/assets/rooms/12/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/12-room-2.png",
+      "title": "Зал волшебного граммофона"
+    },
+    {
+      "id": "12-3",
+      "originalImage": "/assets/rooms/12/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/12-room-3.png",
+      "title": "Кристальный музыкальный зал"
+    },
+    {
+      "id": "13-1",
+      "originalImage": "/assets/rooms/13/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/13-room-1.png",
+      "title": "Гостиная ночных огоньков"
+    },
+    {
+      "id": "13-2",
+      "originalImage": "/assets/rooms/13/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/13-room-2.png",
+      "title": "Зал звёздных фонарей"
+    },
+    {
+      "id": "13-3",
+      "originalImage": "/assets/rooms/13/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/13-room-3.png",
+      "title": "Кабинет небесных карт"
+    },
+    {
+      "id": "14-1",
+      "originalImage": "/assets/rooms/14/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/14-room-1.png",
+      "title": "Гостиная тихих историй"
+    },
+    {
+      "id": "14-2",
+      "originalImage": "/assets/rooms/14/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/14-room-2.png",
+      "title": "Кресло добрых сказок"
+    },
+    {
+      "id": "14-3",
+      "originalImage": "/assets/rooms/14/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/14-room-3.png",
+      "title": "Переплётная мастерская"
+    },
+    {
+      "id": "15-1",
+      "originalImage": "/assets/rooms/15/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/15-room-1.png",
+      "title": "Гостиная песочных часов"
+    },
+    {
+      "id": "15-2",
+      "originalImage": "/assets/rooms/15/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/15-room-2.png",
+      "title": "Зал золотого времени"
+    },
+    {
+      "id": "15-3",
+      "originalImage": "/assets/rooms/15/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/15-room-3.png",
+      "title": "Лаборатория волшебного песка"
+    },
+    {
+      "id": "16-1",
+      "originalImage": "/assets/rooms/16/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/16-room-1.png",
+      "title": "Цветущая гостиная"
+    },
+    {
+      "id": "16-2",
+      "originalImage": "/assets/rooms/16/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/16-room-2.png",
+      "title": "Мастерская цветочных венков"
+    },
+    {
+      "id": "16-3",
+      "originalImage": "/assets/rooms/16/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/16-room-3.png",
+      "title": "Ателье душистых букетов"
+    },
+    {
+      "id": "17-1",
+      "originalImage": "/assets/rooms/17/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/17-room-1.png",
+      "title": "Лавандовая гостиная"
+    },
+    {
+      "id": "17-2",
+      "originalImage": "/assets/rooms/17/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/17-room-2.png",
+      "title": "Уголок тёплого пледа"
+    },
+    {
+      "id": "17-3",
+      "originalImage": "/assets/rooms/17/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/17-room-3.png",
+      "title": "Кухня уютных вечеров"
+    },
+    {
+      "id": "18-1",
+      "originalImage": "/assets/rooms/18/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/18-room-1.png",
+      "title": "Гостиная добрых искр"
+    },
+    {
+      "id": "18-2",
+      "originalImage": "/assets/rooms/18/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/18-room-2.png",
+      "title": "Кузница тёплых фонарей"
+    },
+    {
+      "id": "18-3",
+      "originalImage": "/assets/rooms/18/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/18-room-3.png",
+      "title": "Янтарная мастерская"
+    },
+    {
+      "id": "19-1",
+      "originalImage": "/assets/rooms/19/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/19-room-1.png",
+      "title": "Гостиная у ручья"
+    },
+    {
+      "id": "19-2",
+      "originalImage": "/assets/rooms/19/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/19-room-2.png",
+      "title": "Мастерская парусников"
+    },
+    {
+      "id": "19-3",
+      "originalImage": "/assets/rooms/19/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/19-room-3.png",
+      "title": "Лодочная мастерская"
+    },
+    {
+      "id": "20-1",
+      "originalImage": "/assets/rooms/20/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/20-room-1.png",
+      "title": "Ягодная гостиная"
+    },
+    {
+      "id": "20-2",
+      "originalImage": "/assets/rooms/20/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/20-room-2.png",
+      "title": "Стол сладких угощений"
+    },
+    {
+      "id": "20-3",
+      "originalImage": "/assets/rooms/20/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/20-room-3.png",
+      "title": "Клубничная кондитерская"
+    },
+    {
+      "id": "21-1",
+      "originalImage": "/assets/rooms/21/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/21-room-1.png",
+      "title": "Гостиная туманного водопада"
+    },
+    {
+      "id": "21-2",
+      "originalImage": "/assets/rooms/21/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/21-room-2.png",
+      "title": "Спальня за облачной вуалью"
+    },
+    {
+      "id": "21-3",
+      "originalImage": "/assets/rooms/21/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/21-room-3.png",
+      "title": "Купальня облачных струй"
+    },
+    {
+      "id": "22-1",
+      "originalImage": "/assets/rooms/22/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/22-room-1.png",
+      "title": "Гостиная мягких клубочков"
+    },
+    {
+      "id": "22-2",
+      "originalImage": "/assets/rooms/22/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/22-room-2.png",
+      "title": "Комната волшебной прялки"
+    },
+    {
+      "id": "22-3",
+      "originalImage": "/assets/rooms/22/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/22-room-3.png",
+      "title": "Мастерская разноцветной пряжи"
+    },
+    {
+      "id": "23-1",
+      "originalImage": "/assets/rooms/23/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/23-room-1.png",
+      "title": "Осенняя гостиная"
+    },
+    {
+      "id": "23-2",
+      "originalImage": "/assets/rooms/23/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/23-room-2.png",
+      "title": "Зал бумажных самолётиков"
+    },
+    {
+      "id": "23-3",
+      "originalImage": "/assets/rooms/23/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/23-room-3.png",
+      "title": "Мастерская крылатых листьев"
+    },
+    {
+      "id": "24-1",
+      "originalImage": "/assets/rooms/24/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/24-room-1.png",
+      "title": "Гостиная ледяного дворца"
+    },
+    {
+      "id": "24-2",
+      "originalImage": "/assets/rooms/24/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/24-room-2.png",
+      "title": "Зал хрустального ключа"
+    },
+    {
+      "id": "24-3",
+      "originalImage": "/assets/rooms/24/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/24-room-3.png",
+      "title": "Мастерская морозных замков"
+    },
+    {
+      "id": "25-1",
+      "originalImage": "/assets/rooms/25/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/25-room-1.png",
+      "title": "Радужная гостиная"
+    },
+    {
+      "id": "25-2",
+      "originalImage": "/assets/rooms/25/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/25-room-2.png",
+      "title": "Зал волшебной палитры"
+    },
+    {
+      "id": "25-3",
+      "originalImage": "/assets/rooms/25/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/25-room-3.png",
+      "title": "Лаборатория семи цветов"
+    },
+    {
+      "id": "26-1",
+      "originalImage": "/assets/rooms/26/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/26-room-1.png",
+      "title": "Гостиная нежной музыки"
+    },
+    {
+      "id": "26-2",
+      "originalImage": "/assets/rooms/26/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/26-room-2.png",
+      "title": "Комната колыбельных"
+    },
+    {
+      "id": "26-3",
+      "originalImage": "/assets/rooms/26/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/26-room-3.png",
+      "title": "Мастерская музыкальных шкатулок"
+    },
+    {
+      "id": "27-1",
+      "originalImage": "/assets/rooms/27/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/27-room-1.png",
+      "title": "Гостиная путешественников"
+    },
+    {
+      "id": "27-2",
+      "originalImage": "/assets/rooms/27/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/27-room-2.png",
+      "title": "Зал волшебного компаса"
+    },
+    {
+      "id": "27-3",
+      "originalImage": "/assets/rooms/27/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/27-room-3.png",
+      "title": "Кабинет открытий и карт"
+    },
+    {
+      "id": "28-1",
+      "originalImage": "/assets/rooms/28/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/28-room-1.png",
+      "title": "Гостиная оживших снов"
+    },
+    {
+      "id": "28-2",
+      "originalImage": "/assets/rooms/28/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/28-room-2.png",
+      "title": "Комната волшебного проектора"
+    },
+    {
+      "id": "28-3",
+      "originalImage": "/assets/rooms/28/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/28-room-3.png",
+      "title": "Кинотеатр добрых грёз"
+    },
+    {
+      "id": "29-1",
+      "originalImage": "/assets/rooms/29/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/29-room-1.png",
+      "title": "Гостиная заботы"
+    },
+    {
+      "id": "29-2",
+      "originalImage": "/assets/rooms/29/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/29-room-2.png",
+      "title": "Комната бережных подарков"
+    },
+    {
+      "id": "29-3",
+      "originalImage": "/assets/rooms/29/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/29-room-3.png",
+      "title": "Мастерская семейных сюрпризов"
+    },
+    {
+      "id": "30-1",
+      "originalImage": "/assets/rooms/30/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/30-room-1.png",
+      "title": "Гостиная розового рассвета"
+    },
+    {
+      "id": "30-2",
+      "originalImage": "/assets/rooms/30/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/30-room-2.png",
+      "title": "Балкон золотого фонаря"
+    },
+    {
+      "id": "30-3",
+      "originalImage": "/assets/rooms/30/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/30-room-3.png",
+      "title": "Мастерская рассветных витражей"
+    },
+    {
+      "id": "31-1",
+      "originalImage": "/assets/rooms/31/room-1.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/31-room-1.png",
+      "title": "Новогодняя гостиная"
+    },
+    {
+      "id": "31-2",
+      "originalImage": "/assets/rooms/31/room-2.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/31-room-2.png",
+      "title": "Зал волшебного мешка"
+    },
+    {
+      "id": "31-3",
+      "originalImage": "/assets/rooms/31/room-3.webp",
+      "state": "generated-needs-sphere-review",
+      "generatedSource": "source-assets/panoramas/31-room-3.png",
+      "title": "Мастерская праздничных игрушек"
+    }
+  ]
+}

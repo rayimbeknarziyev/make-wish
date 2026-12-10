@@ -1,0 +1,423 @@
+[
+  {
+    "day": 1,
+    "name": "Тилли",
+    "source": "/assets/characters/01-tilli.webp",
+    "sprite": "/assets/characters/transparent/01-tilli.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      147,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 2,
+    "name": "Облачун",
+    "source": "/assets/characters/02-oblachun.webp",
+    "sprite": "/assets/characters/transparent/02-oblachun.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      134,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 3,
+    "name": "Звенька",
+    "source": "/assets/characters/03-zvenka.webp",
+    "sprite": "/assets/characters/transparent/03-zvenka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      133,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 4,
+    "name": "Мохоша",
+    "source": "/assets/characters/04-mohosha.webp",
+    "sprite": "/assets/characters/transparent/04-mohosha.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      138,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 5,
+    "name": "Нори",
+    "source": "/assets/characters/05-nori.webp",
+    "sprite": "/assets/characters/transparent/05-nori.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      133,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 6,
+    "name": "Лучикс",
+    "source": "/assets/characters/06-luchiks.webp",
+    "sprite": "/assets/characters/transparent/06-luchiks.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      143,
+      142
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 7,
+    "name": "Перинка",
+    "source": "/assets/characters/07-perinka.webp",
+    "sprite": "/assets/characters/transparent/07-perinka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      147,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 8,
+    "name": "Росинка",
+    "source": "/assets/characters/08-rosinka.webp",
+    "sprite": "/assets/characters/transparent/08-rosinka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      134,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 9,
+    "name": "Шелковей",
+    "source": "/assets/characters/09-shelkovey.webp",
+    "sprite": "/assets/characters/transparent/09-shelkovey.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      133,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 10,
+    "name": "Камушка",
+    "source": "/assets/characters/10-kamushka.webp",
+    "sprite": "/assets/characters/transparent/10-kamushka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      138,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 11,
+    "name": "Снежик",
+    "source": "/assets/characters/11-snezhik.webp",
+    "sprite": "/assets/characters/transparent/11-snezhik.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      133,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 12,
+    "name": "Эхоша",
+    "source": "/assets/characters/12-ehosha.webp",
+    "sprite": "/assets/characters/transparent/12-ehosha.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      143,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 13,
+    "name": "Мерцана",
+    "source": "/assets/characters/13-mertsana.webp",
+    "sprite": "/assets/characters/transparent/13-mertsana.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      147,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 14,
+    "name": "Шёпотик",
+    "source": "/assets/characters/14-shepotik.webp",
+    "sprite": "/assets/characters/transparent/14-shepotik.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      134,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 15,
+    "name": "Песчинка",
+    "source": "/assets/characters/15-peschinka.webp",
+    "sprite": "/assets/characters/transparent/15-peschinka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      133,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 16,
+    "name": "Цветуля",
+    "source": "/assets/characters/16-tsvetulya.webp",
+    "sprite": "/assets/characters/transparent/16-tsvetulya.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      138,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 17,
+    "name": "Уютка",
+    "source": "/assets/characters/17-uyutka.webp",
+    "sprite": "/assets/characters/transparent/17-uyutka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      133,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 18,
+    "name": "Искрёнок",
+    "source": "/assets/characters/18-iskrenok.webp",
+    "sprite": "/assets/characters/transparent/18-iskrenok.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      143,
+      148
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 19,
+    "name": "Ручеёк",
+    "source": "/assets/characters/19-rucheek.webp",
+    "sprite": "/assets/characters/transparent/19-rucheek.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      147,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 20,
+    "name": "Вкусинка",
+    "source": "/assets/characters/20-vkusinka.webp",
+    "sprite": "/assets/characters/transparent/20-vkusinka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      134,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 21,
+    "name": "Туманчик",
+    "source": "/assets/characters/21-tumanchik.webp",
+    "sprite": "/assets/characters/transparent/21-tumanchik.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      133,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 22,
+    "name": "Клубочка",
+    "source": "/assets/characters/22-klubochka.webp",
+    "sprite": "/assets/characters/transparent/22-klubochka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      138,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 23,
+    "name": "Листелла",
+    "source": "/assets/characters/23-listella.webp",
+    "sprite": "/assets/characters/transparent/23-listella.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      133,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 24,
+    "name": "Хрусталик",
+    "source": "/assets/characters/24-hrustalik.webp",
+    "sprite": "/assets/characters/transparent/24-hrustalik.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      143,
+      144
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 25,
+    "name": "Радужка",
+    "source": "/assets/characters/25-raduzhka.webp",
+    "sprite": "/assets/characters/transparent/25-raduzhka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      147,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 26,
+    "name": "Ладушка",
+    "source": "/assets/characters/26-ladushka.webp",
+    "sprite": "/assets/characters/transparent/26-ladushka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      134,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 27,
+    "name": "Зигзуля",
+    "source": "/assets/characters/27-zigzulya.webp",
+    "sprite": "/assets/characters/transparent/27-zigzulya.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      133,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 28,
+    "name": "Сновидка",
+    "source": "/assets/characters/28-snovidka.webp",
+    "sprite": "/assets/characters/transparent/28-snovidka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      138,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 29,
+    "name": "Бережинка",
+    "source": "/assets/characters/29-berezhinka.webp",
+    "sprite": "/assets/characters/transparent/29-berezhinka.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      133,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  },
+  {
+    "day": 30,
+    "name": "Заринка",
+    "source": "/assets/characters/30-zarinka.webp",
+    "sprite": "/assets/characters/transparent/30-zarinka.webp",
+    "method": "u2netp-segmentation",
+    "native_size": [
+      143,
+      140
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging"
+  },
+  {
+    "day": 31,
+    "name": "Дед Мороз",
+    "source": "/assets/characters/31-ded-moroz.webp",
+    "sprite": "/assets/characters/transparent/31-ded-moroz.webp",
+    "method": "conservative-edge-background-matte-with-protected-subject-and-feathered-fallback",
+    "native_size": [
+      280,
+      254
+    ],
+    "review": "all-31-contact-sheets-reviewed; rejected-destructive-segmentations-replaced",
+    "parts": "flattened-whole-sprite-no-rigging",
+    "limitations": "Pale interior areas retained to preserve original white/cloud/hair/accessory detail; soft residual halos possible at source resolution."
+  }
+]

@@ -1,0 +1,3443 @@
+[
+  {
+    "day": 1,
+    "number": 1,
+    "title": "Гостиная чудес",
+    "image": "/assets/rooms/01/room-1.webp",
+    "source_filename": "01.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 86,
+        "y": 55,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Тилли приглашает тебя: «Гостиная чудес». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная чудес». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 1,
+    "number": 2,
+    "title": "Комната звёздных снов",
+    "image": "/assets/rooms/01/room-2.webp",
+    "source_filename": "01.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 23,
+      "y": 78,
+      "width": 22,
+      "rotation": -2,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Тилли приглашает тебя: «Комната звёздных снов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Комната звёздных снов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 1,
+    "number": 3,
+    "title": "Звёздная обсерватория",
+    "image": "/assets/rooms/01/room-3.webp",
+    "source_filename": "01.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Тилли приглашает тебя: «Звёздная обсерватория». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Звёздная обсерватория». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 2,
+    "number": 1,
+    "title": "Облачная гостиная",
+    "image": "/assets/rooms/02/room-1.webp",
+    "source_filename": "01.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 81,
+        "y": 55,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Облачун приглашает тебя: «Облачная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Облачная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 2,
+    "number": 2,
+    "title": "Уголок мягких объятий",
+    "image": "/assets/rooms/02/room-2.webp",
+    "source_filename": "02.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Облачун приглашает тебя: «Уголок мягких объятий». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Уголок мягких объятий». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 2,
+    "number": 3,
+    "title": "Кухня пушистых облаков",
+    "image": "/assets/rooms/02/room-3.webp",
+    "source_filename": "02.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Облачун приглашает тебя: «Кухня пушистых облаков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кухня пушистых облаков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 3,
+    "number": 1,
+    "title": "Гостиная звонких мелодий",
+    "image": "/assets/rooms/03/room-1.webp",
+    "source_filename": "02.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 85,
+        "y": 55,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Звенька приглашает тебя: «Гостиная звонких мелодий». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная звонких мелодий». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 3,
+    "number": 2,
+    "title": "Зал волшебных колокольчиков",
+    "image": "/assets/rooms/03/room-2.webp",
+    "source_filename": "02.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Звенька приглашает тебя: «Зал волшебных колокольчиков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал волшебных колокольчиков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 3,
+    "number": 3,
+    "title": "Мастерская серебряного звона",
+    "image": "/assets/rooms/03/room-3.webp",
+    "source_filename": "03.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Звенька приглашает тебя: «Мастерская серебряного звона». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская серебряного звона». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 4,
+    "number": 1,
+    "title": "Мшистая лесная гостиная",
+    "image": "/assets/rooms/04/room-1.webp",
+    "source_filename": "03.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 82,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Мохоша приглашает тебя: «Мшистая лесная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мшистая лесная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 4,
+    "number": 2,
+    "title": "Зал цветочного фонаря",
+    "image": "/assets/rooms/04/room-2.webp",
+    "source_filename": "03.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Мохоша приглашает тебя: «Зал цветочного фонаря». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал цветочного фонаря». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 4,
+    "number": 3,
+    "title": "Грибная оранжерея",
+    "image": "/assets/rooms/04/room-3.webp",
+    "source_filename": "03.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Мохоша приглашает тебя: «Грибная оранжерея». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Грибная оранжерея». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 5,
+    "number": 1,
+    "title": "Гостиная водяных бликов",
+    "image": "/assets/rooms/05/room-1.webp",
+    "source_filename": "04.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 84,
+        "y": 46,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Нори приглашает тебя: «Гостиная водяных бликов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная водяных бликов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 5,
+    "number": 2,
+    "title": "Жемчужный фонтан",
+    "image": "/assets/rooms/05/room-2.webp",
+    "source_filename": "04.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Нори приглашает тебя: «Жемчужный фонтан». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Жемчужный фонтан». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 5,
+    "number": 3,
+    "title": "Зал водяного органа",
+    "image": "/assets/rooms/05/room-3.webp",
+    "source_filename": "04.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Нори приглашает тебя: «Зал водяного органа». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал водяного органа». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 6,
+    "number": 1,
+    "title": "Солнечная гостиная",
+    "image": "/assets/rooms/06/room-1.webp",
+    "source_filename": "04.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 84,
+        "y": 49,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Лучикс приглашает тебя: «Солнечная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Солнечная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 6,
+    "number": 2,
+    "title": "Мастерская световых призм",
+    "image": "/assets/rooms/06/room-2.webp",
+    "source_filename": "05.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Лучикс приглашает тебя: «Мастерская световых призм». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская световых призм». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 6,
+    "number": 3,
+    "title": "Лаборатория солнечного луча",
+    "image": "/assets/rooms/06/room-3.webp",
+    "source_filename": "05.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Лучикс приглашает тебя: «Лаборатория солнечного луча». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лаборатория солнечного луча». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 7,
+    "number": 1,
+    "title": "Гостиная лёгких перьев",
+    "image": "/assets/rooms/07/room-1.webp",
+    "source_filename": "05.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "feathers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 85,
+        "y": 48,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Перинка приглашает тебя: «Гостиная лёгких перьев». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная лёгких перьев». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 7,
+    "number": 2,
+    "title": "Ателье звёздных одеял",
+    "image": "/assets/rooms/07/room-2.webp",
+    "source_filename": "05.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "feathers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Перинка приглашает тебя: «Ателье звёздных одеял». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Ателье звёздных одеял». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 7,
+    "number": 3,
+    "title": "Ткацкая мастерская крыльев",
+    "image": "/assets/rooms/07/room-3.webp",
+    "source_filename": "06.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "feathers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Перинка приглашает тебя: «Ткацкая мастерская крыльев». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Ткацкая мастерская крыльев». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 8,
+    "number": 1,
+    "title": "Гостиная утренней росы",
+    "image": "/assets/rooms/08/room-1.webp",
+    "source_filename": "06.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 82,
+        "y": 45,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Росинка приглашает тебя: «Гостиная утренней росы». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная утренней росы». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 8,
+    "number": 2,
+    "title": "Купель в зелёном листочке",
+    "image": "/assets/rooms/08/room-2.webp",
+    "source_filename": "06.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Росинка приглашает тебя: «Купель в зелёном листочке». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Купель в зелёном листочке». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 8,
+    "number": 3,
+    "title": "Лаборатория капелек",
+    "image": "/assets/rooms/08/room-3.webp",
+    "source_filename": "06.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Росинка приглашает тебя: «Лаборатория капелек». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лаборатория капелек». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 9,
+    "number": 1,
+    "title": "Шёлковая гостиная",
+    "image": "/assets/rooms/09/room-1.webp",
+    "source_filename": "07.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 77,
+        "y": 57,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Шелковей приглашает тебя: «Шёлковая гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Шёлковая гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 9,
+    "number": 2,
+    "title": "Зал танцующих лент",
+    "image": "/assets/rooms/09/room-2.webp",
+    "source_filename": "07.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Шелковей приглашает тебя: «Зал танцующих лент». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал танцующих лент». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 9,
+    "number": 3,
+    "title": "Мастерская нежного шёлка",
+    "image": "/assets/rooms/09/room-3.webp",
+    "source_filename": "07.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Шелковей приглашает тебя: «Мастерская нежного шёлка». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская нежного шёлка». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 10,
+    "number": 1,
+    "title": "Каменная гостиная",
+    "image": "/assets/rooms/10/room-1.webp",
+    "source_filename": "07.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "earth",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 67,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Камушка приглашает тебя: «Каменная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Каменная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 10,
+    "number": 2,
+    "title": "Уголок цветущих кристаллов",
+    "image": "/assets/rooms/10/room-2.webp",
+    "source_filename": "08.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "earth",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Камушка приглашает тебя: «Уголок цветущих кристаллов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Уголок цветущих кристаллов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 10,
+    "number": 3,
+    "title": "Мастерская драгоценных камней",
+    "image": "/assets/rooms/10/room-3.webp",
+    "source_filename": "08.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "earth",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Камушка приглашает тебя: «Мастерская драгоценных камней». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская драгоценных камней». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 11,
+    "number": 1,
+    "title": "Снежная гостиная",
+    "image": "/assets/rooms/11/room-1.webp",
+    "source_filename": "08.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 72,
+        "y": 56,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Снежик приглашает тебя: «Снежная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Снежная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 11,
+    "number": 2,
+    "title": "Мастерская зимних пейзажей",
+    "image": "/assets/rooms/11/room-2.webp",
+    "source_filename": "08.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Снежик приглашает тебя: «Мастерская зимних пейзажей». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская зимних пейзажей». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 11,
+    "number": 3,
+    "title": "Студия снежных скульптур",
+    "image": "/assets/rooms/11/room-3.webp",
+    "source_filename": "09.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Снежик приглашает тебя: «Студия снежных скульптур». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Студия снежных скульптур». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 12,
+    "number": 1,
+    "title": "Гостиная кристального эха",
+    "image": "/assets/rooms/12/room-1.webp",
+    "source_filename": "09.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 83,
+        "y": 59,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Эхоша приглашает тебя: «Гостиная кристального эха». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная кристального эха». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 12,
+    "number": 2,
+    "title": "Зал волшебного граммофона",
+    "image": "/assets/rooms/12/room-2.webp",
+    "source_filename": "09.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Эхоша приглашает тебя: «Зал волшебного граммофона». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал волшебного граммофона». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 12,
+    "number": 3,
+    "title": "Кристальный музыкальный зал",
+    "image": "/assets/rooms/12/room-3.webp",
+    "source_filename": "09.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Эхоша приглашает тебя: «Кристальный музыкальный зал». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кристальный музыкальный зал». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 13,
+    "number": 1,
+    "title": "Гостиная ночных огоньков",
+    "image": "/assets/rooms/13/room-1.webp",
+    "source_filename": "10.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 80,
+        "y": 61,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Мерцана приглашает тебя: «Гостиная ночных огоньков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная ночных огоньков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 13,
+    "number": 2,
+    "title": "Зал звёздных фонарей",
+    "image": "/assets/rooms/13/room-2.webp",
+    "source_filename": "10.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Мерцана приглашает тебя: «Зал звёздных фонарей». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал звёздных фонарей». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 13,
+    "number": 3,
+    "title": "Кабинет небесных карт",
+    "image": "/assets/rooms/13/room-3.webp",
+    "source_filename": "10.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Мерцана приглашает тебя: «Кабинет небесных карт». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кабинет небесных карт». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 14,
+    "number": 1,
+    "title": "Гостиная тихих историй",
+    "image": "/assets/rooms/14/room-1.webp",
+    "source_filename": "10.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 83,
+        "y": 55,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Шёпотик приглашает тебя: «Гостиная тихих историй». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная тихих историй». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 14,
+    "number": 2,
+    "title": "Кресло добрых сказок",
+    "image": "/assets/rooms/14/room-2.webp",
+    "source_filename": "11.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Шёпотик приглашает тебя: «Кресло добрых сказок». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кресло добрых сказок». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 14,
+    "number": 3,
+    "title": "Переплётная мастерская",
+    "image": "/assets/rooms/14/room-3.webp",
+    "source_filename": "11.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Шёпотик приглашает тебя: «Переплётная мастерская». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Переплётная мастерская». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 15,
+    "number": 1,
+    "title": "Гостиная песочных часов",
+    "image": "/assets/rooms/15/room-1.webp",
+    "source_filename": "11.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sand",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 82,
+        "y": 59,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Песчинка приглашает тебя: «Гостиная песочных часов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная песочных часов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 15,
+    "number": 2,
+    "title": "Зал золотого времени",
+    "image": "/assets/rooms/15/room-2.webp",
+    "source_filename": "11.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "sand",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Песчинка приглашает тебя: «Зал золотого времени». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал золотого времени». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 15,
+    "number": 3,
+    "title": "Лаборатория волшебного песка",
+    "image": "/assets/rooms/15/room-3.webp",
+    "source_filename": "12.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sand",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Песчинка приглашает тебя: «Лаборатория волшебного песка». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лаборатория волшебного песка». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 16,
+    "number": 1,
+    "title": "Цветущая гостиная",
+    "image": "/assets/rooms/16/room-1.webp",
+    "source_filename": "12.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 83,
+        "y": 59,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Цветуля приглашает тебя: «Цветущая гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Цветущая гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 16,
+    "number": 2,
+    "title": "Мастерская цветочных венков",
+    "image": "/assets/rooms/16/room-2.webp",
+    "source_filename": "12.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Цветуля приглашает тебя: «Мастерская цветочных венков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская цветочных венков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 16,
+    "number": 3,
+    "title": "Ателье душистых букетов",
+    "image": "/assets/rooms/16/room-3.webp",
+    "source_filename": "12.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Цветуля приглашает тебя: «Ателье душистых букетов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Ателье душистых букетов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 17,
+    "number": 1,
+    "title": "Лавандовая гостиная",
+    "image": "/assets/rooms/17/room-1.webp",
+    "source_filename": "13.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 78,
+        "y": 52,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Уютка приглашает тебя: «Лавандовая гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лавандовая гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 17,
+    "number": 2,
+    "title": "Уголок тёплого пледа",
+    "image": "/assets/rooms/17/room-2.webp",
+    "source_filename": "13.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Уютка приглашает тебя: «Уголок тёплого пледа». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Уголок тёплого пледа». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 17,
+    "number": 3,
+    "title": "Кухня уютных вечеров",
+    "image": "/assets/rooms/17/room-3.webp",
+    "source_filename": "13.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Уютка приглашает тебя: «Кухня уютных вечеров». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кухня уютных вечеров». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 18,
+    "number": 1,
+    "title": "Гостиная добрых искр",
+    "image": "/assets/rooms/18/room-1.webp",
+    "source_filename": "13.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 83,
+        "y": 52,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Искрёнок приглашает тебя: «Гостиная добрых искр». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная добрых искр». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 18,
+    "number": 2,
+    "title": "Кузница тёплых фонарей",
+    "image": "/assets/rooms/18/room-2.webp",
+    "source_filename": "14.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Искрёнок приглашает тебя: «Кузница тёплых фонарей». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кузница тёплых фонарей». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 18,
+    "number": 3,
+    "title": "Янтарная мастерская",
+    "image": "/assets/rooms/18/room-3.webp",
+    "source_filename": "14.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Искрёнок приглашает тебя: «Янтарная мастерская». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Янтарная мастерская». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 19,
+    "number": 1,
+    "title": "Гостиная у ручья",
+    "image": "/assets/rooms/19/room-1.webp",
+    "source_filename": "14.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 85,
+        "y": 49,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Ручеёк приглашает тебя: «Гостиная у ручья». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная у ручья». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 19,
+    "number": 2,
+    "title": "Мастерская парусников",
+    "image": "/assets/rooms/19/room-2.webp",
+    "source_filename": "14.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Ручеёк приглашает тебя: «Мастерская парусников». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская парусников». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 19,
+    "number": 3,
+    "title": "Лодочная мастерская",
+    "image": "/assets/rooms/19/room-3.webp",
+    "source_filename": "15.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "water",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Ручеёк приглашает тебя: «Лодочная мастерская». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лодочная мастерская». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 20,
+    "number": 1,
+    "title": "Ягодная гостиная",
+    "image": "/assets/rooms/20/room-1.webp",
+    "source_filename": "15.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 82,
+        "y": 50,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Вкусинка приглашает тебя: «Ягодная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Ягодная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 20,
+    "number": 2,
+    "title": "Стол сладких угощений",
+    "image": "/assets/rooms/20/room-2.webp",
+    "source_filename": "15.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Вкусинка приглашает тебя: «Стол сладких угощений». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Стол сладких угощений». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 20,
+    "number": 3,
+    "title": "Клубничная кондитерская",
+    "image": "/assets/rooms/20/room-3.webp",
+    "source_filename": "15.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Вкусинка приглашает тебя: «Клубничная кондитерская». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Клубничная кондитерская». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 21,
+    "number": 1,
+    "title": "Гостиная туманного водопада",
+    "image": "/assets/rooms/21/room-1.webp",
+    "source_filename": "16.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 82,
+        "y": 50,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Туманчик приглашает тебя: «Гостиная туманного водопада». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная туманного водопада». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 21,
+    "number": 2,
+    "title": "Спальня за облачной вуалью",
+    "image": "/assets/rooms/21/room-2.webp",
+    "source_filename": "16.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Туманчик приглашает тебя: «Спальня за облачной вуалью». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Спальня за облачной вуалью». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 21,
+    "number": 3,
+    "title": "Купальня облачных струй",
+    "image": "/assets/rooms/21/room-3.webp",
+    "source_filename": "16.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "clouds",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Туманчик приглашает тебя: «Купальня облачных струй». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Купальня облачных струй». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 22,
+    "number": 1,
+    "title": "Гостиная мягких клубочков",
+    "image": "/assets/rooms/22/room-1.webp",
+    "source_filename": "16.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 78,
+        "y": 52,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Клубочка приглашает тебя: «Гостиная мягких клубочков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная мягких клубочков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 22,
+    "number": 2,
+    "title": "Комната волшебной прялки",
+    "image": "/assets/rooms/22/room-2.webp",
+    "source_filename": "17.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Клубочка приглашает тебя: «Комната волшебной прялки». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Комната волшебной прялки». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 22,
+    "number": 3,
+    "title": "Мастерская разноцветной пряжи",
+    "image": "/assets/rooms/22/room-3.webp",
+    "source_filename": "17.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "wind",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Клубочка приглашает тебя: «Мастерская разноцветной пряжи». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская разноцветной пряжи». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 23,
+    "number": 1,
+    "title": "Осенняя гостиная",
+    "image": "/assets/rooms/23/room-1.webp",
+    "source_filename": "17.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 84,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Листелла приглашает тебя: «Осенняя гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Осенняя гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 23,
+    "number": 2,
+    "title": "Зал бумажных самолётиков",
+    "image": "/assets/rooms/23/room-2.webp",
+    "source_filename": "17.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Листелла приглашает тебя: «Зал бумажных самолётиков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал бумажных самолётиков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 23,
+    "number": 3,
+    "title": "Мастерская крылатых листьев",
+    "image": "/assets/rooms/23/room-3.webp",
+    "source_filename": "18.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "leaves",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Листелла приглашает тебя: «Мастерская крылатых листьев». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская крылатых листьев». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 24,
+    "number": 1,
+    "title": "Гостиная ледяного дворца",
+    "image": "/assets/rooms/24/room-1.webp",
+    "source_filename": "18.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 85,
+        "y": 51,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Хрусталик приглашает тебя: «Гостиная ледяного дворца». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная ледяного дворца». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 24,
+    "number": 2,
+    "title": "Зал хрустального ключа",
+    "image": "/assets/rooms/24/room-2.webp",
+    "source_filename": "18.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Хрусталик приглашает тебя: «Зал хрустального ключа». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал хрустального ключа». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 24,
+    "number": 3,
+    "title": "Мастерская морозных замков",
+    "image": "/assets/rooms/24/room-3.webp",
+    "source_filename": "18.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "crystals",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Хрусталик приглашает тебя: «Мастерская морозных замков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская морозных замков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 25,
+    "number": 1,
+    "title": "Радужная гостиная",
+    "image": "/assets/rooms/25/room-1.webp",
+    "source_filename": "19.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "rainbow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 84,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Радужка приглашает тебя: «Радужная гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Радужная гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 25,
+    "number": 2,
+    "title": "Зал волшебной палитры",
+    "image": "/assets/rooms/25/room-2.webp",
+    "source_filename": "19.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "rainbow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Радужка приглашает тебя: «Зал волшебной палитры». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал волшебной палитры». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 25,
+    "number": 3,
+    "title": "Лаборатория семи цветов",
+    "image": "/assets/rooms/25/room-3.webp",
+    "source_filename": "19.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "rainbow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Радужка приглашает тебя: «Лаборатория семи цветов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Лаборатория семи цветов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 26,
+    "number": 1,
+    "title": "Гостиная нежной музыки",
+    "image": "/assets/rooms/26/room-1.webp",
+    "source_filename": "19.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 78,
+        "y": 55,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Ладушка приглашает тебя: «Гостиная нежной музыки». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная нежной музыки». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 26,
+    "number": 2,
+    "title": "Комната колыбельных",
+    "image": "/assets/rooms/26/room-2.webp",
+    "source_filename": "20.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Ладушка приглашает тебя: «Комната колыбельных». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Комната колыбельных». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 26,
+    "number": 3,
+    "title": "Мастерская музыкальных шкатулок",
+    "image": "/assets/rooms/26/room-3.webp",
+    "source_filename": "20.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "bells",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Ладушка приглашает тебя: «Мастерская музыкальных шкатулок». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская музыкальных шкатулок». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 27,
+    "number": 1,
+    "title": "Гостиная путешественников",
+    "image": "/assets/rooms/27/room-1.webp",
+    "source_filename": "20.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 80,
+        "y": 56,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Зигзуля приглашает тебя: «Гостиная путешественников». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная путешественников». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 27,
+    "number": 2,
+    "title": "Зал волшебного компаса",
+    "image": "/assets/rooms/27/room-2.webp",
+    "source_filename": "20.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Зигзуля приглашает тебя: «Зал волшебного компаса». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал волшебного компаса». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 27,
+    "number": 3,
+    "title": "Кабинет открытий и карт",
+    "image": "/assets/rooms/27/room-3.webp",
+    "source_filename": "21.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "sparks",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Зигзуля приглашает тебя: «Кабинет открытий и карт». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кабинет открытий и карт». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 28,
+    "number": 1,
+    "title": "Гостиная оживших снов",
+    "image": "/assets/rooms/28/room-1.webp",
+    "source_filename": "21.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 78,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Сновидка приглашает тебя: «Гостиная оживших снов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная оживших снов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 28,
+    "number": 2,
+    "title": "Комната волшебного проектора",
+    "image": "/assets/rooms/28/room-2.webp",
+    "source_filename": "21.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Сновидка приглашает тебя: «Комната волшебного проектора». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Комната волшебного проектора». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 28,
+    "number": 3,
+    "title": "Кинотеатр добрых грёз",
+    "image": "/assets/rooms/28/room-3.webp",
+    "source_filename": "21.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "stars",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Сновидка приглашает тебя: «Кинотеатр добрых грёз». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Кинотеатр добрых грёз». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 29,
+    "number": 1,
+    "title": "Гостиная заботы",
+    "image": "/assets/rooms/29/room-1.webp",
+    "source_filename": "22.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 80,
+        "y": 54,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Бережинка приглашает тебя: «Гостиная заботы». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная заботы». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 29,
+    "number": 2,
+    "title": "Комната бережных подарков",
+    "image": "/assets/rooms/29/room-2.webp",
+    "source_filename": "22.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Бережинка приглашает тебя: «Комната бережных подарков». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Комната бережных подарков». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 29,
+    "number": 3,
+    "title": "Мастерская семейных сюрпризов",
+    "image": "/assets/rooms/29/room-3.webp",
+    "source_filename": "22.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "flowers",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Бережинка приглашает тебя: «Мастерская семейных сюрпризов». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская семейных сюрпризов». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 30,
+    "number": 1,
+    "title": "Гостиная розового рассвета",
+    "image": "/assets/rooms/30/room-1.webp",
+    "source_filename": "22.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 77,
+        "y": 57,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Заринка приглашает тебя: «Гостиная розового рассвета». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Гостиная розового рассвета». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 30,
+    "number": 2,
+    "title": "Балкон золотого фонаря",
+    "image": "/assets/rooms/30/room-2.webp",
+    "source_filename": "23.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Заринка приглашает тебя: «Балкон золотого фонаря». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Балкон золотого фонаря». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 30,
+    "number": 3,
+    "title": "Мастерская рассветных витражей",
+    "image": "/assets/rooms/30/room-3.webp",
+    "source_filename": "23.jpg",
+    "source_position": "top-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 23,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "light",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Заринка приглашает тебя: «Мастерская рассветных витражей». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская рассветных витражей». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 31,
+    "number": 1,
+    "title": "Новогодняя гостиная",
+    "image": "/assets/rooms/31/room-1.webp",
+    "source_filename": "23.jpg",
+    "source_position": "bottom-left",
+    "character": {
+      "x": 25,
+      "y": 76,
+      "width": 25,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ],
+      "fireplace": {
+        "x": 76,
+        "y": 50,
+        "width": 14,
+        "height": 19
+      }
+    },
+    "dialogue": "Дед Мороз приглашает тебя: «Новогодняя гостиная». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Новогодняя гостиная». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 31,
+    "number": 2,
+    "title": "Зал волшебного мешка",
+    "image": "/assets/rooms/31/room-2.webp",
+    "source_filename": "23.jpg",
+    "source_position": "bottom-right",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 25,
+      "rotation": 0,
+      "entrance": "mist"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Дед Мороз приглашает тебя: «Зал волшебного мешка». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Зал волшебного мешка». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  },
+  {
+    "day": 31,
+    "number": 3,
+    "title": "Мастерская праздничных игрушек",
+    "image": "/assets/rooms/31/room-3.webp",
+    "source_filename": "24.jpg",
+    "source_position": "top-left",
+    "character": {
+      "x": 22,
+      "y": 76,
+      "width": 25,
+      "rotation": 0,
+      "entrance": "left"
+    },
+    "environment": {
+      "kind": "snow",
+      "window": {
+        "x": 48,
+        "y": 23,
+        "width": 32,
+        "height": 32
+      },
+      "glows": [
+        {
+          "x": 50,
+          "y": 48,
+          "size": 24
+        }
+      ]
+    },
+    "dialogue": "Дед Мороз приглашает тебя: «Мастерская праздничных игрушек». Осмотримся вместе?",
+    "restored_dialogue": "Спасибо, {name}! Посмотри, как сияет «Мастерская праздничных игрушек». Твоё доброе дело вернуло сюда свет!",
+    "review": "original-source-and-printed-assignment-reviewed",
+    "technique": "single-artwork-with-procedural-light-and-foreground-parallax"
+  }
+]

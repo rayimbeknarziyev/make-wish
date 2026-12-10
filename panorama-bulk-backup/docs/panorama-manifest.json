@@ -1,0 +1,3483 @@
+[
+  {
+    "id": "01-1",
+    "characterId": 1,
+    "roomNumber": 1,
+    "title": "Гостиная чудес",
+    "originalImage": "/assets/rooms/01/room-1.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/01/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-1-2048.webp",
+        "bytes": 753076,
+        "sha256": "0027568551fe43a513549b53e01fcb6bc266e7f66fdf39655099bee21546d19c"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-1-4096.webp",
+        "bytes": 1639670,
+        "sha256": "2d0a51f9abd6180a3edf0c30ce03dfa6bb4bd4c0ca53a4627c558727e86ceeb4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "fireplace",
+        "kind": "fireplace",
+        "yaw": 58,
+        "pitch": -10,
+        "width": 100,
+        "height": 120
+      },
+      {
+        "id": "window",
+        "kind": "snow",
+        "yaw": 0,
+        "pitch": 18,
+        "width": 180,
+        "height": 210
+      },
+      {
+        "id": "star",
+        "kind": "star",
+        "yaw": 3,
+        "pitch": -28,
+        "width": 65,
+        "height": 65
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "fireplace",
+        "label": "Согреть камин",
+        "kind": "warmth",
+        "yaw": 58,
+        "pitch": -10
+      },
+      {
+        "id": "star",
+        "label": "Зажечь звёздочку",
+        "kind": "stars",
+        "yaw": 3,
+        "pitch": -28
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "5003d6b8c818c36d82a53db140f8182d7d90bbc03a1d70a1279431bc0ad6dd46",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "01-2",
+    "characterId": 1,
+    "roomNumber": 2,
+    "title": "Комната звёздных снов",
+    "originalImage": "/assets/rooms/01/room-2.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/01/room-2-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-2-2048.webp",
+        "bytes": 724306,
+        "sha256": "a138c8cc87f3e5a8df2c357f45a6aa297946b296c7493342cf1cb3cb0e6613b5"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-2-4096.webp",
+        "bytes": 1600096,
+        "sha256": "77796554dceb11296b195791c56a976bc7e14d779225d98a5f31750038565fc8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "dream",
+        "kind": "star",
+        "yaw": 18,
+        "pitch": 5,
+        "width": 95,
+        "height": 95
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "dream",
+        "label": "Разбудить добрый сон",
+        "kind": "stars",
+        "yaw": 18,
+        "pitch": 5
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-2.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "4d6d3cdc8f157f3f08fd25fc12358a35c2084821221814bd2e9958cb03936a50",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "01-3",
+    "characterId": 1,
+    "roomNumber": 3,
+    "title": "Звёздная обсерватория",
+    "originalImage": "/assets/rooms/01/room-3.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/01/room-3-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/01/room-3-2048.webp",
+        "bytes": 781760,
+        "sha256": "3d7e30d0cc072c2c9d94f5a40d599fcd8ff6435b3b5a6dd4863d88f40bed0625"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/01/room-3-4096.webp",
+        "bytes": 1766362,
+        "sha256": "0aa13067c204412a282e01b4f3cbb8d65f89b07cd69eaae02e9f336e63f8ed66"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -28,
+      "pitch": -28,
+      "distance": 2.8,
+      "width": 180,
+      "height": 220
+    },
+    "environment": [
+      {
+        "id": "sky",
+        "kind": "star",
+        "yaw": 0,
+        "pitch": 30,
+        "width": 170,
+        "height": 170
+      }
+    ],
+    "hotspots": [
+      {
+        "id": "telescope",
+        "label": "Посмотреть на звёзды",
+        "kind": "constellation",
+        "yaw": 0,
+        "pitch": -10
+      }
+    ],
+    "provenance": "AI-created spherical reinterpretation based on the original room; unseen architecture is newly created, not original source content.",
+    "generatedSource": "source-assets\\panoramas\\01-room-3.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "23ad14f733bf635f266358e8fb6de9b8e83afc189ce9e85276d21d455b954b0c",
+    "localEnhancement": "Real-ESRGAN animevideov3 2x, 40% source blend; 4096 export includes final presentation resampling",
+    "seamTreatment": "24-pixel symmetric wrap band and 12-row pole convergence at neural resolution"
+  },
+  {
+    "id": "02-1",
+    "characterId": 2,
+    "roomNumber": 1,
+    "title": "Облачная гостиная",
+    "originalImage": "/assets/rooms/02/room-1.webp",
+    "sourceFilename": "01.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/02/room-1-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-1-2048.webp",
+        "bytes": 495256,
+        "sha256": "60be28d6782dc6a4f261962d8ab00286082e8a4c2a55ec52a8a7f9feba0287b6"
+      },
+      {
+        "width": 4096,
+        "height": 2048,
+        "path": "/assets/panoramas/02/room-1-4096.webp",
+        "bytes": 1165580,
+        "sha256": "b2daea28040dc76ea70f364ac24f434397c812f7a516564def4149cb8bda0a80"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": -5,
+      "zoom": 18
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "AI-created artistic panorama candidate based on room theme; unseen areas are invented. Spherical projection and seam require browser review.",
+    "generatedSource": "source-assets\\panoramas\\02-room-1.png",
+    "nativeGenerationSize": [
+      1774,
+      887
+    ],
+    "sourceSha256": "c147061b2288a849d651c562a824be896f928aab052e0190a944dcca616d7340",
+    "localEnhancement": "Lanczos resampling; no neural enhancement claimed"
+  },
+  {
+    "id": "02-2",
+    "characterId": 2,
+    "roomNumber": 2,
+    "title": "Уголок мягких объятий",
+    "originalImage": "/assets/rooms/02/room-2.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/02/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-2-gallery-2048.webp",
+        "bytes": 104144,
+        "sha256": "8aecf3baf1ad4830820d3efddb9f1d5024703d2ac806f54457936b462084d6af"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "02-3",
+    "characterId": 2,
+    "roomNumber": 3,
+    "title": "Кухня пушистых облаков",
+    "originalImage": "/assets/rooms/02/room-3.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/02/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/02/room-3-gallery-2048.webp",
+        "bytes": 100982,
+        "sha256": "57da2bf06e1dded413556b3548239095b4cb694b12661a486132e58df2f0e8c8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "03-1",
+    "characterId": 3,
+    "roomNumber": 1,
+    "title": "Гостиная звонких мелодий",
+    "originalImage": "/assets/rooms/03/room-1.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/03/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-1-gallery-2048.webp",
+        "bytes": 104022,
+        "sha256": "2e7a1814a650dac66427a2b6e6fcfe39ea9b3dc89171c99a05caf4f73c93c7d5"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "03-2",
+    "characterId": 3,
+    "roomNumber": 2,
+    "title": "Зал волшебных колокольчиков",
+    "originalImage": "/assets/rooms/03/room-2.webp",
+    "sourceFilename": "02.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/03/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-2-gallery-2048.webp",
+        "bytes": 106710,
+        "sha256": "47f887df1e930255ec5d0e04202335eb0d09ebe7f8d8e05c792307d4cafa0701"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "03-3",
+    "characterId": 3,
+    "roomNumber": 3,
+    "title": "Мастерская серебряного звона",
+    "originalImage": "/assets/rooms/03/room-3.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/03/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/03/room-3-gallery-2048.webp",
+        "bytes": 103716,
+        "sha256": "fbdd3d7fbdc306abf056224ecbbafa38c62e8473dbec38cfa10ce36b8ad01091"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "04-1",
+    "characterId": 4,
+    "roomNumber": 1,
+    "title": "Мшистая лесная гостиная",
+    "originalImage": "/assets/rooms/04/room-1.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/04/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-1-gallery-2048.webp",
+        "bytes": 106874,
+        "sha256": "09e7c3c5265eb083bd69f2dd67ee27dddc0cff479361bce95c1ea0ebc608b2bf"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "04-2",
+    "characterId": 4,
+    "roomNumber": 2,
+    "title": "Зал цветочного фонаря",
+    "originalImage": "/assets/rooms/04/room-2.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/04/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-2-gallery-2048.webp",
+        "bytes": 107798,
+        "sha256": "3c7da09921a42445ac5ed16b5eff5119a2ee39b82e7344049f4dd83ad018132d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "04-3",
+    "characterId": 4,
+    "roomNumber": 3,
+    "title": "Грибная оранжерея",
+    "originalImage": "/assets/rooms/04/room-3.webp",
+    "sourceFilename": "03.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/04/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/04/room-3-gallery-2048.webp",
+        "bytes": 105922,
+        "sha256": "c7ec52bb945490c0a4f6aabf3beb624a2348bf80681451786a157fb3aec7fc39"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "05-1",
+    "characterId": 5,
+    "roomNumber": 1,
+    "title": "Гостиная водяных бликов",
+    "originalImage": "/assets/rooms/05/room-1.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/05/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-1-gallery-2048.webp",
+        "bytes": 114770,
+        "sha256": "b38aaddc9b5dba802e217032467a2c5d7a38fefc91617bfd19d4ce22d6c5637a"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "05-2",
+    "characterId": 5,
+    "roomNumber": 2,
+    "title": "Жемчужный фонтан",
+    "originalImage": "/assets/rooms/05/room-2.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/05/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-2-gallery-2048.webp",
+        "bytes": 107590,
+        "sha256": "5498faa588511b631d59edcfcadd701f19529da3535eadb84491e3da658e228f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "05-3",
+    "characterId": 5,
+    "roomNumber": 3,
+    "title": "Зал водяного органа",
+    "originalImage": "/assets/rooms/05/room-3.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/05/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/05/room-3-gallery-2048.webp",
+        "bytes": 114668,
+        "sha256": "3bcebd64833dc81443c3f597b22bc191703f97cbc1089b5076663be1dac49074"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "06-1",
+    "characterId": 6,
+    "roomNumber": 1,
+    "title": "Солнечная гостиная",
+    "originalImage": "/assets/rooms/06/room-1.webp",
+    "sourceFilename": "04.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/06/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-1-gallery-2048.webp",
+        "bytes": 107708,
+        "sha256": "2713ad90f6de2945a01761d2b3cbe3aebee19218386b73e2986a15951eaeba43"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "06-2",
+    "characterId": 6,
+    "roomNumber": 2,
+    "title": "Мастерская световых призм",
+    "originalImage": "/assets/rooms/06/room-2.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/06/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-2-gallery-2048.webp",
+        "bytes": 100574,
+        "sha256": "e5eb1fd00e557c5a2777555236676d46655abb1acd13304c135387ba13065362"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "06-3",
+    "characterId": 6,
+    "roomNumber": 3,
+    "title": "Лаборатория солнечного луча",
+    "originalImage": "/assets/rooms/06/room-3.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/06/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/06/room-3-gallery-2048.webp",
+        "bytes": 105384,
+        "sha256": "46c6bfe89777068e71181366221a709913b52cb378b3e1f9881af72ac2e096b1"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "07-1",
+    "characterId": 7,
+    "roomNumber": 1,
+    "title": "Гостиная лёгких перьев",
+    "originalImage": "/assets/rooms/07/room-1.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/07/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-1-gallery-2048.webp",
+        "bytes": 104522,
+        "sha256": "bfb517ccbe856227ef48c2a1a3c6b653e2dd0790ed4cd2a9698aedd9fee19dfe"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "07-2",
+    "characterId": 7,
+    "roomNumber": 2,
+    "title": "Ателье звёздных одеял",
+    "originalImage": "/assets/rooms/07/room-2.webp",
+    "sourceFilename": "05.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/07/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-2-gallery-2048.webp",
+        "bytes": 105402,
+        "sha256": "d85f4daec1d5b4210e56afde588581bd5dc65bb6f66df589f40f856d2c4b18ef"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "07-3",
+    "characterId": 7,
+    "roomNumber": 3,
+    "title": "Ткацкая мастерская крыльев",
+    "originalImage": "/assets/rooms/07/room-3.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/07/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/07/room-3-gallery-2048.webp",
+        "bytes": 104878,
+        "sha256": "8f0232b6c61124af05421cb65dfec1a8015808703f698dbe6378e7f46df64526"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "08-1",
+    "characterId": 8,
+    "roomNumber": 1,
+    "title": "Гостиная утренней росы",
+    "originalImage": "/assets/rooms/08/room-1.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/08/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-1-gallery-2048.webp",
+        "bytes": 107910,
+        "sha256": "d8a4d45c2b46d6b8aaf23348cead4b9313e841c5bc16f4c3bdcfd8ef45a2baaf"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "08-2",
+    "characterId": 8,
+    "roomNumber": 2,
+    "title": "Купель в зелёном листочке",
+    "originalImage": "/assets/rooms/08/room-2.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/08/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-2-gallery-2048.webp",
+        "bytes": 104410,
+        "sha256": "d79573fe5fb59823ffb1050ba91e77f0c807c462e17ab0dae71068551998ea38"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "08-3",
+    "characterId": 8,
+    "roomNumber": 3,
+    "title": "Лаборатория капелек",
+    "originalImage": "/assets/rooms/08/room-3.webp",
+    "sourceFilename": "06.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/08/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/08/room-3-gallery-2048.webp",
+        "bytes": 106940,
+        "sha256": "7a8468259bb7ececf553112918032a003c453504a9e84c028fef40593035cce7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "09-1",
+    "characterId": 9,
+    "roomNumber": 1,
+    "title": "Шёлковая гостиная",
+    "originalImage": "/assets/rooms/09/room-1.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/09/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-1-gallery-2048.webp",
+        "bytes": 102870,
+        "sha256": "3d4e0e80103207eac8bf78d21e38bf8f0dc0cc90ab9bae154f77149dc9641688"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "09-2",
+    "characterId": 9,
+    "roomNumber": 2,
+    "title": "Зал танцующих лент",
+    "originalImage": "/assets/rooms/09/room-2.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/09/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-2-gallery-2048.webp",
+        "bytes": 102674,
+        "sha256": "410f781b0d2a1ad660a584882228d7b5c13222fa5959ee567c0583a0232c9526"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "09-3",
+    "characterId": 9,
+    "roomNumber": 3,
+    "title": "Мастерская нежного шёлка",
+    "originalImage": "/assets/rooms/09/room-3.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/09/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/09/room-3-gallery-2048.webp",
+        "bytes": 102950,
+        "sha256": "0d2dad221cfcb788a039fdb0f8fc7804723c561601418eeafd78de13e4e58681"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "10-1",
+    "characterId": 10,
+    "roomNumber": 1,
+    "title": "Каменная гостиная",
+    "originalImage": "/assets/rooms/10/room-1.webp",
+    "sourceFilename": "07.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/10/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-1-gallery-2048.webp",
+        "bytes": 106874,
+        "sha256": "0797dbeeece56b149094a879a0e4f57f5424dfded86ab0c8003c11326979c1e9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "10-2",
+    "characterId": 10,
+    "roomNumber": 2,
+    "title": "Уголок цветущих кристаллов",
+    "originalImage": "/assets/rooms/10/room-2.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/10/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-2-gallery-2048.webp",
+        "bytes": 108736,
+        "sha256": "6f82211a58e3edf99f4aac5458d98727b5436533403c35ff3db33f4279f334e7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "10-3",
+    "characterId": 10,
+    "roomNumber": 3,
+    "title": "Мастерская драгоценных камней",
+    "originalImage": "/assets/rooms/10/room-3.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/10/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/10/room-3-gallery-2048.webp",
+        "bytes": 106734,
+        "sha256": "edd0458d73c57c2fc0e9c8b10f8a267477d2180ab9923b4c98358bf8bf0bc969"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "11-1",
+    "characterId": 11,
+    "roomNumber": 1,
+    "title": "Снежная гостиная",
+    "originalImage": "/assets/rooms/11/room-1.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/11/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-1-gallery-2048.webp",
+        "bytes": 105796,
+        "sha256": "c8746ccd84d815a980ac12dfddc9cece49f64adf2a8ed045ec9716e13ca93a6d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "11-2",
+    "characterId": 11,
+    "roomNumber": 2,
+    "title": "Мастерская зимних пейзажей",
+    "originalImage": "/assets/rooms/11/room-2.webp",
+    "sourceFilename": "08.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/11/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-2-gallery-2048.webp",
+        "bytes": 109958,
+        "sha256": "5aa8ae573af94da69b8e978eb22c18a85b8405fea955de98be1afdf2812f72b5"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "11-3",
+    "characterId": 11,
+    "roomNumber": 3,
+    "title": "Студия снежных скульптур",
+    "originalImage": "/assets/rooms/11/room-3.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/11/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/11/room-3-gallery-2048.webp",
+        "bytes": 102492,
+        "sha256": "d5f7426f51b76eab2831e1234b46256437f035baa17400dda3628751e2114e78"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "12-1",
+    "characterId": 12,
+    "roomNumber": 1,
+    "title": "Гостиная кристального эха",
+    "originalImage": "/assets/rooms/12/room-1.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/12/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-1-gallery-2048.webp",
+        "bytes": 106828,
+        "sha256": "736736865bf6af2f48fb08f3e4f2c6a04f78ff91734f48487273fd45b1319f28"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "12-2",
+    "characterId": 12,
+    "roomNumber": 2,
+    "title": "Зал волшебного граммофона",
+    "originalImage": "/assets/rooms/12/room-2.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/12/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-2-gallery-2048.webp",
+        "bytes": 110184,
+        "sha256": "06e6c166c0de9f1319e7925c35430aa8e59e0cfab2994be9d121743f7512ec74"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "12-3",
+    "characterId": 12,
+    "roomNumber": 3,
+    "title": "Кристальный музыкальный зал",
+    "originalImage": "/assets/rooms/12/room-3.webp",
+    "sourceFilename": "09.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/12/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/12/room-3-gallery-2048.webp",
+        "bytes": 105272,
+        "sha256": "82dec07dbae9416e7b45dfaedd113aa3e51b2ef79ce5ea6971949d551790740e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "13-1",
+    "characterId": 13,
+    "roomNumber": 1,
+    "title": "Гостиная ночных огоньков",
+    "originalImage": "/assets/rooms/13/room-1.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/13/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-1-gallery-2048.webp",
+        "bytes": 113226,
+        "sha256": "2f473693e36680b9d3e4323a81b59a69ac90c7333282f69079e5e24513d2f544"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "13-2",
+    "characterId": 13,
+    "roomNumber": 2,
+    "title": "Зал звёздных фонарей",
+    "originalImage": "/assets/rooms/13/room-2.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/13/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-2-gallery-2048.webp",
+        "bytes": 113720,
+        "sha256": "1a06ea48986b51909f03b339c2efafb67f9aa1b0575a343b2109fc21b48f62b7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "13-3",
+    "characterId": 13,
+    "roomNumber": 3,
+    "title": "Кабинет небесных карт",
+    "originalImage": "/assets/rooms/13/room-3.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/13/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/13/room-3-gallery-2048.webp",
+        "bytes": 115348,
+        "sha256": "eadc871c55c0d4825bd5a30746e17732a9029776b712e19fd714b703efc6fa32"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "14-1",
+    "characterId": 14,
+    "roomNumber": 1,
+    "title": "Гостиная тихих историй",
+    "originalImage": "/assets/rooms/14/room-1.webp",
+    "sourceFilename": "10.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/14/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-1-gallery-2048.webp",
+        "bytes": 106750,
+        "sha256": "05d0eaa0735311c79a7a7dc0703ff591fe892ef3eb288f95dcbaa1ad2392c19c"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "14-2",
+    "characterId": 14,
+    "roomNumber": 2,
+    "title": "Кресло добрых сказок",
+    "originalImage": "/assets/rooms/14/room-2.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/14/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-2-gallery-2048.webp",
+        "bytes": 110584,
+        "sha256": "3af0fc7a23c41e1eb222cd61f284b3378da02c6497fbcb1363d11f74a349f09b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "14-3",
+    "characterId": 14,
+    "roomNumber": 3,
+    "title": "Переплётная мастерская",
+    "originalImage": "/assets/rooms/14/room-3.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/14/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/14/room-3-gallery-2048.webp",
+        "bytes": 106244,
+        "sha256": "21549a3d29b232908314ff5de7e4c4f97c038f2a55e854f2cb498322e5b55b9e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "15-1",
+    "characterId": 15,
+    "roomNumber": 1,
+    "title": "Гостиная песочных часов",
+    "originalImage": "/assets/rooms/15/room-1.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/15/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-1-gallery-2048.webp",
+        "bytes": 103436,
+        "sha256": "0282e5b7fcfe65c45dc14723c929a76b58f2314c68b91feae945dfb0c3027da8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "15-2",
+    "characterId": 15,
+    "roomNumber": 2,
+    "title": "Зал золотого времени",
+    "originalImage": "/assets/rooms/15/room-2.webp",
+    "sourceFilename": "11.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/15/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-2-gallery-2048.webp",
+        "bytes": 107712,
+        "sha256": "5fe244ea236bbf87e0425f67a4a4c0041633037d56a242fb16933be94e16374a"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "15-3",
+    "characterId": 15,
+    "roomNumber": 3,
+    "title": "Лаборатория волшебного песка",
+    "originalImage": "/assets/rooms/15/room-3.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/15/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/15/room-3-gallery-2048.webp",
+        "bytes": 102758,
+        "sha256": "c485b92349823b665c997181c47d4ee83159f9daf1bbb95ecef2413fe1efca57"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "16-1",
+    "characterId": 16,
+    "roomNumber": 1,
+    "title": "Цветущая гостиная",
+    "originalImage": "/assets/rooms/16/room-1.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/16/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-1-gallery-2048.webp",
+        "bytes": 105802,
+        "sha256": "7f2e70d72f1c54594c97475dc4ea1800b0912ecb71753c042435f0db8e6e6dff"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "16-2",
+    "characterId": 16,
+    "roomNumber": 2,
+    "title": "Мастерская цветочных венков",
+    "originalImage": "/assets/rooms/16/room-2.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/16/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-2-gallery-2048.webp",
+        "bytes": 110150,
+        "sha256": "01b9a5f229f0e62c541c058722f324163960dbaa41cd27188c6a7d986119c629"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "16-3",
+    "characterId": 16,
+    "roomNumber": 3,
+    "title": "Ателье душистых букетов",
+    "originalImage": "/assets/rooms/16/room-3.webp",
+    "sourceFilename": "12.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/16/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/16/room-3-gallery-2048.webp",
+        "bytes": 107192,
+        "sha256": "3ec27919efdb2b549addb4626356e3e9a29e330a8da9065fbf770c05a368c401"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "17-1",
+    "characterId": 17,
+    "roomNumber": 1,
+    "title": "Лавандовая гостиная",
+    "originalImage": "/assets/rooms/17/room-1.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/17/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-1-gallery-2048.webp",
+        "bytes": 106840,
+        "sha256": "42b71c4944890996532c7b244a61809f4086039e562385c6608d1b8059cbe57f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "17-2",
+    "characterId": 17,
+    "roomNumber": 2,
+    "title": "Уголок тёплого пледа",
+    "originalImage": "/assets/rooms/17/room-2.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/17/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-2-gallery-2048.webp",
+        "bytes": 107984,
+        "sha256": "afda682bbb9cc95545bd412b4b44ee0ab5d8c2f5d700264244bc7857637de093"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "17-3",
+    "characterId": 17,
+    "roomNumber": 3,
+    "title": "Кухня уютных вечеров",
+    "originalImage": "/assets/rooms/17/room-3.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/17/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/17/room-3-gallery-2048.webp",
+        "bytes": 106638,
+        "sha256": "7705082fbfb17d9fb9f6b7edea285e11b975e1b6ef6b015bf024e65b64c0366a"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "18-1",
+    "characterId": 18,
+    "roomNumber": 1,
+    "title": "Гостиная добрых искр",
+    "originalImage": "/assets/rooms/18/room-1.webp",
+    "sourceFilename": "13.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/18/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-1-gallery-2048.webp",
+        "bytes": 106510,
+        "sha256": "cb541d3498cc8ea4d9a436aa3c859383986b71ee750e2fe9a9cf0ecb41e73bf4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "18-2",
+    "characterId": 18,
+    "roomNumber": 2,
+    "title": "Кузница тёплых фонарей",
+    "originalImage": "/assets/rooms/18/room-2.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/18/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-2-gallery-2048.webp",
+        "bytes": 105724,
+        "sha256": "91708369cef490cef078ab6f908dac812184bb719940dcf516e1ce76ddfd439d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "18-3",
+    "characterId": 18,
+    "roomNumber": 3,
+    "title": "Янтарная мастерская",
+    "originalImage": "/assets/rooms/18/room-3.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/18/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/18/room-3-gallery-2048.webp",
+        "bytes": 106890,
+        "sha256": "428a478508057b6265d1a4d43ba3f0ba6ed2d5bdb9a371f65c01dc43cbb8808d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "19-1",
+    "characterId": 19,
+    "roomNumber": 1,
+    "title": "Гостиная у ручья",
+    "originalImage": "/assets/rooms/19/room-1.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/19/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-1-gallery-2048.webp",
+        "bytes": 110764,
+        "sha256": "99eb9e533e75892cd40b6219f2ac00f00ebb9e476fdfa5d0bb649ea4069c48a3"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "19-2",
+    "characterId": 19,
+    "roomNumber": 2,
+    "title": "Мастерская парусников",
+    "originalImage": "/assets/rooms/19/room-2.webp",
+    "sourceFilename": "14.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/19/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-2-gallery-2048.webp",
+        "bytes": 109208,
+        "sha256": "b1b4d8bf099e45a1cf04999a97b7348554655c11436d02b0f33801a522941c00"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "19-3",
+    "characterId": 19,
+    "roomNumber": 3,
+    "title": "Лодочная мастерская",
+    "originalImage": "/assets/rooms/19/room-3.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/19/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/19/room-3-gallery-2048.webp",
+        "bytes": 107506,
+        "sha256": "f7ad307b8322917953049a4248b4aeeb1a73524016aa7a143dd2f1fbd84e6d4e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "20-1",
+    "characterId": 20,
+    "roomNumber": 1,
+    "title": "Ягодная гостиная",
+    "originalImage": "/assets/rooms/20/room-1.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/20/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-1-gallery-2048.webp",
+        "bytes": 105774,
+        "sha256": "1061b93b75485736dc50a67ae62ff456f602202e71444d0740bf2d011e26fc5d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "20-2",
+    "characterId": 20,
+    "roomNumber": 2,
+    "title": "Стол сладких угощений",
+    "originalImage": "/assets/rooms/20/room-2.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/20/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-2-gallery-2048.webp",
+        "bytes": 106526,
+        "sha256": "6681ed6a5527628b8cf88693f7e8030a1a8b00430d53dcb92f3e722b83442832"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "20-3",
+    "characterId": 20,
+    "roomNumber": 3,
+    "title": "Клубничная кондитерская",
+    "originalImage": "/assets/rooms/20/room-3.webp",
+    "sourceFilename": "15.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/20/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/20/room-3-gallery-2048.webp",
+        "bytes": 103932,
+        "sha256": "c08e50199a856ec9736ba24d1508fc0d5c34625de594d0f9afd6a287316f5521"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "21-1",
+    "characterId": 21,
+    "roomNumber": 1,
+    "title": "Гостиная туманного водопада",
+    "originalImage": "/assets/rooms/21/room-1.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/21/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-1-gallery-2048.webp",
+        "bytes": 106446,
+        "sha256": "1a802e9038ede608dd4861d7d358c5ef1d122b67f2913ff7280cd212451632f4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "21-2",
+    "characterId": 21,
+    "roomNumber": 2,
+    "title": "Спальня за облачной вуалью",
+    "originalImage": "/assets/rooms/21/room-2.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/21/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-2-gallery-2048.webp",
+        "bytes": 106306,
+        "sha256": "77f7cc613f6ad6ecf5e1d588cc45f2d5483d42b0dec7501afd13c1de9a6cd0ab"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "21-3",
+    "characterId": 21,
+    "roomNumber": 3,
+    "title": "Купальня облачных струй",
+    "originalImage": "/assets/rooms/21/room-3.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/21/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/21/room-3-gallery-2048.webp",
+        "bytes": 105518,
+        "sha256": "502679b9cff18fe1e92c589dcb9c9ede0dc1802b63ae23c90f226cbc4b9fa956"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "22-1",
+    "characterId": 22,
+    "roomNumber": 1,
+    "title": "Гостиная мягких клубочков",
+    "originalImage": "/assets/rooms/22/room-1.webp",
+    "sourceFilename": "16.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/22/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-1-gallery-2048.webp",
+        "bytes": 106070,
+        "sha256": "c5e036e32c149ae001a93be358a0c264e3b6f9420d624b0c360caf3c16c308fa"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "22-2",
+    "characterId": 22,
+    "roomNumber": 2,
+    "title": "Комната волшебной прялки",
+    "originalImage": "/assets/rooms/22/room-2.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/22/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-2-gallery-2048.webp",
+        "bytes": 105580,
+        "sha256": "358ea41660ca28298fe291df4779cad54770aaaa3a7c3fed24424bca76524eed"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "22-3",
+    "characterId": 22,
+    "roomNumber": 3,
+    "title": "Мастерская разноцветной пряжи",
+    "originalImage": "/assets/rooms/22/room-3.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/22/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/22/room-3-gallery-2048.webp",
+        "bytes": 106990,
+        "sha256": "835c01d68aa4f1f2818efd31398d106f838a8f15944a00ee2aa064a6fa2992df"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "23-1",
+    "characterId": 23,
+    "roomNumber": 1,
+    "title": "Осенняя гостиная",
+    "originalImage": "/assets/rooms/23/room-1.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/23/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-1-gallery-2048.webp",
+        "bytes": 107492,
+        "sha256": "5f8df184dba431b359d405f27443c72896033ae4d9262ab7731e4d9be42faabd"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "23-2",
+    "characterId": 23,
+    "roomNumber": 2,
+    "title": "Зал бумажных самолётиков",
+    "originalImage": "/assets/rooms/23/room-2.webp",
+    "sourceFilename": "17.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/23/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-2-gallery-2048.webp",
+        "bytes": 103138,
+        "sha256": "63b0abdebaf3be41a58b7e07010bc5629d2978d39de71837042c72afd164b406"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "23-3",
+    "characterId": 23,
+    "roomNumber": 3,
+    "title": "Мастерская крылатых листьев",
+    "originalImage": "/assets/rooms/23/room-3.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/23/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/23/room-3-gallery-2048.webp",
+        "bytes": 105232,
+        "sha256": "09d24f31c4f6d2a09238bc678d965f22c6554f8b7af9a7087b437e2666faa3de"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "24-1",
+    "characterId": 24,
+    "roomNumber": 1,
+    "title": "Гостиная ледяного дворца",
+    "originalImage": "/assets/rooms/24/room-1.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/24/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-1-gallery-2048.webp",
+        "bytes": 108586,
+        "sha256": "d0e15c4a297d853ab55fac788270dcc5cf99739cb3e75d298b496ac7b1aa9b16"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "24-2",
+    "characterId": 24,
+    "roomNumber": 2,
+    "title": "Зал хрустального ключа",
+    "originalImage": "/assets/rooms/24/room-2.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/24/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-2-gallery-2048.webp",
+        "bytes": 108790,
+        "sha256": "beebfabb67e7072583dad0dc1a4324d57f4fe12bbb756e105b5e3efdc27ce24a"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "24-3",
+    "characterId": 24,
+    "roomNumber": 3,
+    "title": "Мастерская морозных замков",
+    "originalImage": "/assets/rooms/24/room-3.webp",
+    "sourceFilename": "18.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/24/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/24/room-3-gallery-2048.webp",
+        "bytes": 109070,
+        "sha256": "c287d327b524cd2d398bf9c644e89f48aa63cb2a0a4640bd9e0b8ed14011a4f2"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "25-1",
+    "characterId": 25,
+    "roomNumber": 1,
+    "title": "Радужная гостиная",
+    "originalImage": "/assets/rooms/25/room-1.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/25/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-1-gallery-2048.webp",
+        "bytes": 104206,
+        "sha256": "b031f96f5f0c20ffbe28c8303361fa5ae60312b6353f4f68aabbbfd9b4ba6f04"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "25-2",
+    "characterId": 25,
+    "roomNumber": 2,
+    "title": "Зал волшебной палитры",
+    "originalImage": "/assets/rooms/25/room-2.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/25/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-2-gallery-2048.webp",
+        "bytes": 105622,
+        "sha256": "b9c9c0126a0b8175d6ab0661c69be73a8e7d62568b339c2c398e7acf6ebf9b5b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "25-3",
+    "characterId": 25,
+    "roomNumber": 3,
+    "title": "Лаборатория семи цветов",
+    "originalImage": "/assets/rooms/25/room-3.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/25/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/25/room-3-gallery-2048.webp",
+        "bytes": 106542,
+        "sha256": "41d3ccdcf54f597d3c1751c082abda2c68d26d00c179c3472a56911409f71f50"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "26-1",
+    "characterId": 26,
+    "roomNumber": 1,
+    "title": "Гостиная нежной музыки",
+    "originalImage": "/assets/rooms/26/room-1.webp",
+    "sourceFilename": "19.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/26/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-1-gallery-2048.webp",
+        "bytes": 104816,
+        "sha256": "33e47ca1de78ce73e20492adf3cacb40b76de7c13ecac0412b2148a0bbfd0e5e"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "26-2",
+    "characterId": 26,
+    "roomNumber": 2,
+    "title": "Комната колыбельных",
+    "originalImage": "/assets/rooms/26/room-2.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/26/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-2-gallery-2048.webp",
+        "bytes": 102236,
+        "sha256": "ee6d6e03758992d550428b5b396936399eca375dc79990563dc66fe7958936e4"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "26-3",
+    "characterId": 26,
+    "roomNumber": 3,
+    "title": "Мастерская музыкальных шкатулок",
+    "originalImage": "/assets/rooms/26/room-3.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/26/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/26/room-3-gallery-2048.webp",
+        "bytes": 103628,
+        "sha256": "a718500f372e6e7abbf2db5a94fbb074d0f0cd132ace50aee0a143562a715ca7"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "27-1",
+    "characterId": 27,
+    "roomNumber": 1,
+    "title": "Гостиная путешественников",
+    "originalImage": "/assets/rooms/27/room-1.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/27/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-1-gallery-2048.webp",
+        "bytes": 108658,
+        "sha256": "e09945120c7877761f189ecbadeacc9af31ad357ae6eda7d19bf89f77c5ad2fc"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "27-2",
+    "characterId": 27,
+    "roomNumber": 2,
+    "title": "Зал волшебного компаса",
+    "originalImage": "/assets/rooms/27/room-2.webp",
+    "sourceFilename": "20.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/27/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-2-gallery-2048.webp",
+        "bytes": 102642,
+        "sha256": "bf2b174995c257c5cc34ab2ee3b0d94fb9f1befb99c48472bb1e9650e67953ec"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "27-3",
+    "characterId": 27,
+    "roomNumber": 3,
+    "title": "Кабинет открытий и карт",
+    "originalImage": "/assets/rooms/27/room-3.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/27/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/27/room-3-gallery-2048.webp",
+        "bytes": 102156,
+        "sha256": "718d5ad6bcbba9ea09650537f7c7537c2812bf16c7dd2291f859f4df51d73262"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "28-1",
+    "characterId": 28,
+    "roomNumber": 1,
+    "title": "Гостиная оживших снов",
+    "originalImage": "/assets/rooms/28/room-1.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/28/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-1-gallery-2048.webp",
+        "bytes": 107126,
+        "sha256": "1a0ba89e337f3dd57bc0c61b467e632fe5db71585185672e0ef8ee753926c02b"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "28-2",
+    "characterId": 28,
+    "roomNumber": 2,
+    "title": "Комната волшебного проектора",
+    "originalImage": "/assets/rooms/28/room-2.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/28/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-2-gallery-2048.webp",
+        "bytes": 107564,
+        "sha256": "9d38046b354512145b714fed477f13b64cfda5ceb105d35cf5d27c1416588922"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "28-3",
+    "characterId": 28,
+    "roomNumber": 3,
+    "title": "Кинотеатр добрых грёз",
+    "originalImage": "/assets/rooms/28/room-3.webp",
+    "sourceFilename": "21.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/28/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/28/room-3-gallery-2048.webp",
+        "bytes": 105768,
+        "sha256": "6739a4d357fdb6ff90d06a424c3218a70daba189eb33efeafb07e7596212312f"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "29-1",
+    "characterId": 29,
+    "roomNumber": 1,
+    "title": "Гостиная заботы",
+    "originalImage": "/assets/rooms/29/room-1.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/29/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-1-gallery-2048.webp",
+        "bytes": 111222,
+        "sha256": "2c5334fbd9902a9a38cfa65d64136fe048968f979d81eadaec1742738374583d"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "29-2",
+    "characterId": 29,
+    "roomNumber": 2,
+    "title": "Комната бережных подарков",
+    "originalImage": "/assets/rooms/29/room-2.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/29/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-2-gallery-2048.webp",
+        "bytes": 111088,
+        "sha256": "04f234cf0a4580c41b9823521e14e61d3c293ba21957e011275010b75c4f6a52"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "29-3",
+    "characterId": 29,
+    "roomNumber": 3,
+    "title": "Мастерская семейных сюрпризов",
+    "originalImage": "/assets/rooms/29/room-3.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/29/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/29/room-3-gallery-2048.webp",
+        "bytes": 110682,
+        "sha256": "0ecd0c5a20fc7c35094580370cb1974c19ee655ebe40c0acdf610e5a7b734987"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "30-1",
+    "characterId": 30,
+    "roomNumber": 1,
+    "title": "Гостиная розового рассвета",
+    "originalImage": "/assets/rooms/30/room-1.webp",
+    "sourceFilename": "22.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/30/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-1-gallery-2048.webp",
+        "bytes": 105840,
+        "sha256": "829ecdf136ca66791fce18ab991121570327f00c4e144bd2690baadd5022dab0"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "30-2",
+    "characterId": 30,
+    "roomNumber": 2,
+    "title": "Балкон золотого фонаря",
+    "originalImage": "/assets/rooms/30/room-2.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/30/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-2-gallery-2048.webp",
+        "bytes": 102994,
+        "sha256": "77732224906d32ab441380c2941eaf5cd4759a6467de24aac9196cb9ce6747d2"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "30-3",
+    "characterId": 30,
+    "roomNumber": 3,
+    "title": "Мастерская рассветных витражей",
+    "originalImage": "/assets/rooms/30/room-3.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "top-right",
+    "panorama": "/assets/panoramas/30/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/30/room-3-gallery-2048.webp",
+        "bytes": 106830,
+        "sha256": "5359e4075a46102b3e21daee4ce39de9407e2857b759818baa51a280f6033ed8"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "31-1",
+    "characterId": 31,
+    "roomNumber": 1,
+    "title": "Новогодняя гостиная",
+    "originalImage": "/assets/rooms/31/room-1.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "bottom-left",
+    "panorama": "/assets/panoramas/31/room-1-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-1-gallery-2048.webp",
+        "bytes": 113438,
+        "sha256": "eb606b524b1aa3dd99088464b7bfb765f0cbcce98b07884b36a24ff02a3534e9"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "31-2",
+    "characterId": 31,
+    "roomNumber": 2,
+    "title": "Зал волшебного мешка",
+    "originalImage": "/assets/rooms/31/room-2.webp",
+    "sourceFilename": "23.jpg",
+    "sourcePosition": "bottom-right",
+    "panorama": "/assets/panoramas/31/room-2-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-2-gallery-2048.webp",
+        "bytes": 109248,
+        "sha256": "c7e71bf40bcdacb7526872a9407e560f528858c68f8b1a8dc2d3d6b7f9d1af85"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  },
+  {
+    "id": "31-3",
+    "characterId": 31,
+    "roomNumber": 3,
+    "title": "Мастерская праздничных игрушек",
+    "originalImage": "/assets/rooms/31/room-3.webp",
+    "sourceFilename": "24.jpg",
+    "sourcePosition": "top-left",
+    "panorama": "/assets/panoramas/31/room-3-gallery-2048.webp",
+    "projection": "equirectangular",
+    "variants": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "path": "/assets/panoramas/31/room-3-gallery-2048.webp",
+        "bytes": 109484,
+        "sha256": "49b66f46da1c1f6d468a19954f3cc1a9700d5f63bf73732f419a71f7c04c4ac3"
+      }
+    ],
+    "status": "ready-for-review",
+    "initial": {
+      "yaw": 0,
+      "pitch": 0,
+      "zoom": 25
+    },
+    "character": {
+      "yaw": -30,
+      "pitch": -22,
+      "distance": 2.8,
+      "width": 140,
+      "height": 180
+    },
+    "environment": [],
+    "hotspots": [],
+    "provenance": "Procedural 360-degree gallery with original room illustration as a framed magical window. Not a reconstruction of the original interior."
+  }
+]

@@ -1,0 +1,272 @@
+.cinematic-portal.enchanted-portal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: block;
+  pointer-events: auto;
+  isolation: isolate;
+  background: var(--portal-shade);
+  color: #fffaeb;
+  opacity: 1;
+  transition: opacity 0.9s ease;
+}
+.enchanted-portal.portal-departure {
+  animation: enchanted-cover 1.05s ease both;
+}
+.enchanted-portal.portal-arrival.portal-reveal {
+  opacity: 0;
+  pointer-events: none;
+}
+.enchanted-light,
+.enchanted-rays,
+.enchanted-halo,
+.enchanted-mist {
+  position: absolute;
+  pointer-events: none;
+}
+.enchanted-light {
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 46%,
+    #fffff5e6,
+    color-mix(in srgb, var(--scene-color) 60%, transparent) 26%,
+    transparent 70%
+  );
+  opacity: 0.65;
+  animation: enchanted-breathe 3.6s ease-in-out infinite alternate;
+}
+.enchanted-halo {
+  top: 47%;
+  left: 50%;
+  width: min(62vw, 60vh);
+  aspect-ratio: 1;
+  border: 1px solid #fff5c9aa;
+  border-radius: 50%;
+  box-shadow:
+    0 0 45px 9px color-mix(in srgb, var(--scene-color) 60%, transparent),
+    inset 0 0 40px 12px #fff1ce44;
+  transform: translate3d(-50%, -50%, 0);
+}
+.halo-inner {
+  width: min(53vw, 51vh);
+  border-style: dashed;
+  opacity: 0.55;
+  animation: enchanted-orbit 24s linear infinite;
+}
+.enchanted-rays {
+  inset: -50%;
+  opacity: 0.3;
+  background: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    transparent 0deg 19deg,
+    #fff4d940 21deg 22deg,
+    transparent 25deg 40deg
+  );
+  animation: enchanted-orbit 55s linear infinite;
+}
+.enchanted-mist {
+  width: 110vw;
+  height: 85vh;
+  bottom: -40vh;
+  background: radial-gradient(
+    ellipse,
+    color-mix(in srgb, var(--scene-color) 35%, #fff) 0%,
+    #f2f9ff77 30%,
+    transparent 68%
+  );
+  opacity: 0.65;
+  animation: enchanted-drift 6s ease-in-out infinite alternate;
+}
+.mist-left {
+  left: -45vw;
+}
+.mist-right {
+  right: -45vw;
+  animation-delay: -3s;
+}
+.atmosphere-clouds .enchanted-mist,
+.atmosphere-feathers .enchanted-mist {
+  height: 120vh;
+  opacity: 0.95;
+}
+.atmosphere-snow .enchanted-light {
+  background: radial-gradient(ellipse, #fff, #bfecff88 30%, transparent 70%);
+}
+.atmosphere-stars .enchanted-rays,
+.atmosphere-bells .enchanted-rays {
+  opacity: 0.65;
+}
+.atmosphere-leaves .enchanted-mist,
+.atmosphere-earth .enchanted-mist {
+  background: radial-gradient(ellipse, #d8f3ceaa, transparent 68%);
+}
+.atmosphere-water .enchanted-halo {
+  border-radius: 44% 56% 52% 48%;
+}
+.enchanted-particles i {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #fff5d2;
+  box-shadow: 0 0 10px 2px var(--scene-color);
+  animation: enchanted-float 3.8s ease-in-out infinite;
+}
+.enchanted-particles .magic-spark {
+  width: 12px;
+  height: 12px;
+  clip-path: polygon(
+    50% 0,
+    60% 40%,
+    100% 50%,
+    60% 60%,
+    50% 100%,
+    40% 60%,
+    0 50%,
+    40% 40%
+  );
+}
+.enchanted-particles .snow-dust {
+  border-radius: 50%;
+  opacity: 0.6;
+}
+.atmosphere-snow .enchanted-particles i {
+  border-radius: 50%;
+  clip-path: none;
+}
+.atmosphere-leaves .magic-spark,
+.atmosphere-flowers .magic-spark {
+  border-radius: 0 75%;
+  clip-path: none;
+}
+.atmosphere-stars .magic-spark {
+  height: 22px;
+}
+.enchanted-caption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+  padding: 24px;
+  text-shadow: 0 2px 24px var(--portal-shade);
+}
+.enchanted-caption small {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+}
+.enchanted-caption span {
+  font:
+    clamp(2.2rem, 6vw, 4.4rem) Georgia,
+    serif;
+}
+.enchanted-caption p {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+.portal-skip {
+  position: absolute;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  right: max(20px, env(safe-area-inset-right));
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid #fff6;
+  border-radius: 30px;
+  color: #fff;
+  background: #142b44cc;
+  cursor: pointer;
+}
+.portal-skip:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+.portal-reveal .enchanted-halo {
+  transform: translate3d(-50%, -50%, 0) scale(1.7);
+  opacity: 0;
+  transition:
+    transform 0.9s ease,
+    opacity 0.9s ease;
+}
+.portal-reveal .enchanted-mist {
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+.portal-lightweight .enchanted-rays {
+  animation: none;
+}
+.portal-lightweight .enchanted-halo {
+  box-shadow: 0 0 24px 4px var(--scene-color);
+}
+.portal-still,
+.portal-still * {
+  animation: none !important;
+  transition-duration: 0.12s !important;
+}
+[data-animations='off'] .cinematic-portal.enchanted-portal {
+  display: block;
+}
+@keyframes enchanted-cover {
+  from {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+  65%,
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes enchanted-breathe {
+  to {
+    transform: scale(1.12);
+    opacity: 0.9;
+  }
+}
+@keyframes enchanted-orbit {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes enchanted-drift {
+  to {
+    transform: translate3d(12vw, -8vh, 0) scale(1.08);
+  }
+}
+@keyframes enchanted-float {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 30px, 0) scale(0.5);
+  }
+  35%,
+  65% {
+    opacity: 0.9;
+  }
+  90% {
+    transform: translate3d(var(--drift), -80px, 0) scale(1.2);
+  }
+}
+@media (max-width: 600px) {
+  .enchanted-halo {
+    width: 82vw;
+  }
+  .halo-inner {
+    width: 70vw;
+  }
+  .enchanted-caption small {
+    max-width: 230px;
+    line-height: 1.8;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-portal.enchanted-portal {
+    display: block;
+  }
+  .enchanted-portal *,
+  .enchanted-portal {
+    animation: none !important;
+    transition-duration: 0.12s !important;
+  }
+}

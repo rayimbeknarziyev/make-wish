@@ -1,0 +1,406 @@
+.panorama-shell {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  background: #122b3b;
+  overflow: hidden;
+  color: #f8e6b7;
+}
+.panorama-viewer {
+  position: absolute;
+  inset: 0;
+  outline: none;
+  touch-action: none;
+}
+.panorama-viewer:focus-visible {
+  box-shadow: inset 0 0 0 3px #efc978;
+}
+.panorama-viewer canvas {
+  transition: filter 3s ease;
+}
+.pano-asleep .panorama-viewer canvas {
+  filter: brightness(0.46) saturate(0.5);
+}
+.pano-asleep .pano-world-effect {
+  opacity: 0.08;
+}
+.pano-paused * {
+  animation-play-state: paused !important;
+}
+.panorama-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #122b3b;
+  color: #f1d28c;
+}
+.panorama-toolbar {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  border: 1px solid #e6cc884a;
+  border-radius: 24px;
+  background: #102b3ae8;
+  box-shadow: 0 10px 40px #0005;
+  max-width: calc(100% - 20px);
+}
+.panorama-toolbar button,
+.panorama-toolbar summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 42px;
+  padding: 8px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.panorama-toolbar button:hover,
+.panorama-toolbar summary:hover {
+  background: #f0cc8030;
+}
+.panorama-toolbar select {
+  max-width: 105px;
+  padding: 9px;
+  border-radius: 14px;
+  font-size: 0.8rem;
+}
+.panorama-directions > div {
+  position: absolute;
+  bottom: 65px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+  background: #102b3af5;
+  border: 1px solid #dabc7680;
+  padding: 12px;
+  border-radius: 18px;
+  width: 240px;
+}
+.panorama-hint {
+  position: absolute;
+  bottom: 94px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+  color: #f4e2c2;
+  font-size: 0.78rem;
+  text-shadow: 0 1px 7px #000;
+  background: #142b3b85;
+  padding: 7px 14px;
+  border-radius: 18px;
+  white-space: nowrap;
+}
+.panorama-art-note {
+  position: absolute;
+  right: 16px;
+  top: 85px;
+  max-width: 300px;
+  z-index: 20;
+  font-size: 0.75rem;
+  border-radius: 14px;
+  background: #102b3acc;
+  padding: 8px 14px;
+}
+.panorama-art-note p {
+  margin: 9px 0;
+  line-height: 1.6;
+}
+.panorama-feedback {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 145px;
+  background: #173a4af0;
+  padding: 12px 20px;
+  border: 1px solid #dfbd76;
+  border-radius: 18px;
+  max-width: 90%;
+  z-index: 20;
+  text-align: center;
+  font-size: 0.85rem;
+}
+.pano-resident {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  filter: drop-shadow(0 9px 4px #18122366);
+}
+.pano-resident .living-character {
+  height: 100%;
+}
+.pano-speech {
+  width: 300px;
+  color: #3f3122;
+}
+.pano-speech .speech-bubble {
+  padding: 19px 22px;
+  min-height: 120px;
+  background: #fff3d5ed;
+  box-shadow: 0 8px 28px #351c2240;
+  border: 1px solid #f1d68d;
+}
+.pano-speech .speech-bubble p {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.pano-speech .speech-actions {
+  font-size: 0.75rem;
+}
+.pano-world-effect {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: opacity 3s ease;
+}
+.pano-world-effect i {
+  position: absolute;
+  display: block;
+}
+.pano-fireplace {
+  filter: blur(4px);
+  mix-blend-mode: screen;
+}
+.pano-fireplace i {
+  width: 25%;
+  height: 65%;
+  bottom: 0;
+  border-radius: 80% 30% 70% 20%;
+  background: linear-gradient(0deg, #ff6c32aa, #ffd874cc, transparent);
+  transform-origin: center bottom;
+  animation: pano-flame 1.5s ease-in-out infinite alternate;
+}
+.pano-star i {
+  width: 5px;
+  height: 5px;
+  background: #fff2bd;
+  clip-path: polygon(
+    50% 0,
+    60% 35%,
+    100% 50%,
+    60% 65%,
+    50% 100%,
+    40% 65%,
+    0 50%,
+    40% 35%
+  );
+  top: calc(var(--i) * 6%);
+  box-shadow: 0 0 12px #fff2a7;
+  animation: pano-star 3s ease-in-out infinite;
+}
+.pano-snow {
+  overflow: hidden;
+  border-radius: 45% 45% 2% 2%;
+  mask-image: radial-gradient(ellipse, #000 45%, transparent 75%);
+}
+.pano-snow i {
+  width: 3px;
+  height: 3px;
+  background: #f6fbff;
+  border-radius: 50%;
+  top: -5px;
+  animation: pano-snow 4s linear infinite;
+}
+.pano-hotspot {
+  width: 46px;
+  height: 46px;
+  background: #122b3bab;
+  color: #ffe39c;
+  border: 1px solid #ffe39c88;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  box-shadow: 0 0 15px #eec87140;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.pano-hotspot:hover,
+.pano-hotspot:focus-visible {
+  transform: scale(1.15);
+  background: #805a35;
+  outline: 2px solid #fff0c0;
+}
+.effect-touched i {
+  animation-duration: 0.6s;
+}
+.hotspot-touched {
+  box-shadow: 0 0 40px 20px #f4cf763d;
+}
+.pano-restoration-journey {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+  overflow: hidden;
+}
+.pano-restoration-journey i {
+  position: absolute;
+  inset: 20%;
+  border: 3px solid #f6da91;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 25px #f8d578);
+  animation: pano-restoration 3s ease-out both;
+}
+.pano-restoration-journey i:nth-child(2) {
+  animation-delay: 1.5s;
+}
+.pano-restoration-journey i:nth-child(3) {
+  animation-delay: 3s;
+}
+.has-panorama .scene-controls {
+  z-index: 35;
+  background: linear-gradient(#102b3ada, transparent);
+  padding: 18px;
+  inset: 0 0 auto;
+}
+.has-panorama .scene-controls > span {
+  text-shadow: 0 2px 8px #000;
+}
+.has-panorama .scene-atmosphere {
+  display: none;
+}
+.has-panorama .room-story-dialogue,
+.has-panorama .scene-bottom-controls {
+  display: none;
+}
+.room-view-switch {
+  position: absolute;
+  left: 18px;
+  top: 85px;
+  z-index: 25;
+  max-width: calc(100% - 36px);
+}
+.room-view-switch button {
+  background: #173747df;
+  border: 1px solid #e0c38566;
+  border-radius: 20px;
+  padding: 9px 15px;
+  font-size: 0.78rem;
+  color: #f5ddb1;
+}
+.room-fallback-explanation {
+  margin-top: 7px;
+  max-width: 320px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: #d3e1e6;
+}
+@keyframes pano-flame {
+  to {
+    transform: scale(0.7, 1.1) rotate(8deg);
+    opacity: 0.7;
+  }
+}
+@keyframes pano-star {
+  50% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+}
+@keyframes pano-snow {
+  to {
+    transform: translate(14px, 220px);
+    opacity: 0.15;
+  }
+}
+@keyframes pano-restoration {
+  from {
+    transform: translate(-60%, 80%) scale(0.1);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.8;
+  }
+  to {
+    transform: translate(35%, -20%) scale(4);
+    opacity: 0;
+  }
+}
+@media (max-width: 600px) {
+  .panorama-toolbar {
+    bottom: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0;
+    width: 350px;
+    border-radius: 20px;
+  }
+  .panorama-toolbar button,
+  .panorama-toolbar summary {
+    min-width: 37px;
+    min-height: 40px;
+    padding: 7px;
+  }
+  .panorama-hint {
+    bottom: 128px;
+    white-space: normal;
+    width: 90%;
+    font-size: 0.7rem;
+  }
+  .panorama-art-note {
+    top: 126px;
+    right: 12px;
+    max-width: 230px;
+    font-size: 0.67rem;
+  }
+  .panorama-feedback {
+    bottom: 170px;
+  }
+  .pano-speech .speech-bubble {
+    padding: 15px;
+  }
+  .room-view-switch {
+    top: 83px;
+    left: 12px;
+  }
+  .has-panorama .scene-controls {
+    padding: 12px;
+  }
+  .has-panorama .scene-controls > span {
+    font-size: 0.95rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panorama-shell * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Keep the application loading layer above the internal viewer loader. */
+.panorama-loading { z-index: 20; }
+.panorama-viewer { width: 100%; height: 100%; }
+
+.has-panorama { height: 100dvh; }
+.panorama-viewer .psv-loader-container { visibility: hidden; }
+
+/* mobile-panorama-upgrade-20261210 */
+.has-panorama { box-sizing: border-box; width: 100%; max-width: 100%; }
+@media (max-width: 600px) {
+ .has-panorama .scene-controls { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px; padding: 8px; }
+ .has-panorama .scene-controls > span { grid-column: 1 / -1; grid-row: 2; overflow-wrap: anywhere; }
+ .has-panorama .scene-back { min-height: 44px; padding: 8px 12px; justify-self: start; }
+ .panorama-toolbar { width: min(350px,calc(100% - 16px)); bottom: max(12px,env(safe-area-inset-bottom)); box-sizing: border-box; }
+ .panorama-toolbar button,.panorama-toolbar summary { min-width: 44px; min-height: 44px; }
+ .panorama-art-note { top: 105px; max-width: calc(100% - 24px); }
+ .panorama-hint { max-width: 90%; }
+ .cinematic-portal .portal-cloud { filter: blur(12px); }
+ .cinematic-portal .portal-particles i:nth-child(n+19) { display: none; }
+ .cinematic-portal .portal-story-label { padding: 20px; }
+ .cinematic-portal .portal-story-label > span { font-size: clamp(1.8rem,8vw,2.5rem); }
+ .cinematic-portal .portal-rays { opacity: .55; }
+}
