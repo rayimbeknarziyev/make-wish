@@ -49,7 +49,8 @@ test('first intro, personalized name, pause, skip, returning child, independent 
   await page.getByRole('button', { name: 'Пропустить', exact: true }).click()
   await page.clock.runFor(1200)
   await expect(cinema).toHaveCount(0)
-  expect(writes).toEqual(['intro'])
+  // Dismissal hides the cinema before the asynchronous persistence request lands.
+  await expect.poll(() => writes).toEqual(['intro'])
   await page.reload()
   await expect(
     page.getByRole('button', { name: 'Вспомнить начало сказки' }),

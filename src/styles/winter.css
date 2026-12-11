@@ -1,153 +1,502 @@
-/* Shared surfaces keep public, parent and child controls in the same winter palette. */
-@media screen {
-  .panel,
-  .journey-card,
-  .room-card,
-  .mission-panel,
-  .storybook-mission,
-  .dialog,
-  .magic-notification,
-  .price-calculator,
-  .gift-budget-panel,
-  .child-audio-preferences {
-    background: var(--winter-surface);
-    border-color: var(--line);
-    box-shadow: var(--winter-glow);
+/* The exact reference artwork is a single WebP; a snow-white veil keeps
+   content readable while revealing the illustrated forest at the edges. */
+.app-shell {
+  isolation: isolate;
+  background: var(--snow-white);
+}
+.fairytale-landscape {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--soft-lavender);
+}
+.fairytale-landscape img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.fairytale-landscape::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #f8f6ff, transparent 16%),
+    linear-gradient(
+      90deg,
+      #f8f6ff20,
+      #f8f6ffd9 27%,
+      #f8f6ffe6 50%,
+      #f8f6ffd9 73%,
+      #f8f6ff20
+    );
+}
+.app-shell > .sky-stars {
+  z-index: -1;
+  opacity: 0.65;
+  background-image:
+    radial-gradient(1.5px 1.5px at 10% 7%, #c8a057 98%, transparent),
+    radial-gradient(2px 2px at 70% 14%, #e4c58b 98%, transparent),
+    radial-gradient(1px 1px at 27% 37%, #fff 98%, transparent);
+  animation: winter-starlight 8s ease-in-out infinite alternate;
+}
+.app-shell > .snow {
+  z-index: 1;
+}
+.app-shell > .snow i {
+  background: #fff;
+  box-shadow: 0 0 4px #c9c5ef80;
+}
+@keyframes winter-starlight {
+  to {
+    opacity: 0.28;
   }
+}
 
-  .site-header {
-    border-bottom-color: #c2e7ef24;
+/* Independent dark islands preserve the authored cinematic/interior palette. */
+.story-cinema,
+.story-loading,
+.immersive-room,
+.panorama-shell,
+.cinematic-portal,
+.santa-cinematic {
+  color-scheme: dark;
+  color: #edf7fc;
+  --gold: #f2d598;
+  --muted: #b2ccd9;
+  --line: #b9e7ef38;
+  --winter-ice: #b8edf5;
+  --winter-surface: linear-gradient(135deg, #234c62f2, #15384ff5);
+  --winter-glow: 0 8px 30px #05172a30, inset 0 1px 0 #e3f8ff12;
+}
+.app-shell.cinema-mode {
+  background: #0b2038;
+}
+.story-cinema,
+.story-loading {
+  color: #fff5dd;
+  --gold: #ffe0a1;
+}
+
+/* Scope boundaries protect nested cinema and native top-layer room dialogs. */
+@scope (.app-shell) to (.story-cinema, .story-loading, .immersive-room, .panorama-shell, .cinematic-portal, .santa-cinematic) {
+  :scope .site-header {
+    background: linear-gradient(110deg, #fff9, #f5efffbb, #fff9);
+    border-bottom: 1px solid #b997565c;
+    backdrop-filter: blur(12px);
+    border-radius: 0 0 22px 22px;
   }
-
-  .hero-heading h1,
-  .economy-heading h1 {
-    color: #f2f8fb;
-    text-shadow: 0 3px 35px #a4dfec16;
+  :scope dialog {
+    background: linear-gradient(135deg, #fffffffa, #f2edfffa);
+    color: var(--plum);
+    border-color: #c7a46599;
+    box-shadow:
+      0 24px 90px #65508040,
+      inset 0 1px 0 #fff;
   }
-
-  .hero-heading em,
-  .mission-body h3,
-  .eyebrow {
-    color: var(--gold);
+  :scope dialog::backdrop {
+    background: #51416866;
+    backdrop-filter: blur(7px);
   }
-
-  .story-note p,
-  .how-it-works p,
-  .family-entry,
-  .brand small,
-  .mission-meta,
-  .mission-body details p,
-  .day-list span,
-  footer {
+  :scope
+    :is(
+      .stat > span,
+      .admin-toolbar label,
+      .section-toolbar label,
+      .admin-room-thumbs span,
+      .story-preview-note
+    ) {
     color: var(--muted);
   }
-
-  .gold-btn {
-    color: #183042;
-    border-color: #ffe4ab;
-    background: linear-gradient(115deg, #e5bd76, #ffe6b2 48%, #edcb8a);
+  :scope .child-audio-preferences {
+    color: var(--plum);
+  }
+  :scope .magic-notification a {
+    color: var(--gold);
+  }
+  :scope
+    :is(
+      .brand,
+      .hero-heading h1,
+      .story-note h2,
+      .how-it-works h3,
+      .mission-body h3,
+      .economy-heading h1,
+      .parent-gift-card h3,
+      .certificate h2
+    ) {
+    color: var(--plum);
+  }
+  :scope .brand-mark {
+    color: #c4a061;
+    filter: drop-shadow(0 0 10px #e4c58b50);
+  }
+  :scope :is(.hero-heading h1, .economy-heading h1) {
+    text-shadow:
+      0 2px 1px #fff,
+      0 6px 24px #b8a1d125;
+  }
+  :scope .hero-heading {
+    padding-top: 42px;
+  }
+  :scope :is(em, .hero-heading em) {
+    color: #816398;
+  }
+  :scope
+    :is(
+      .eyebrow,
+      .gold,
+      .handwritten,
+      .text-link,
+      .text-btn,
+      .back-link,
+      .family-entry a,
+      .auth-page a,
+      legend
+    ) {
+    color: var(--gold);
+  }
+  :scope
+    :is(
+      .hero-heading p,
+      .story-note p,
+      .how-it-works p,
+      .family-entry,
+      .brand small,
+      .parent-link,
+      .mission-meta,
+      .mission-body details p,
+      .day-list span,
+      .ornament-legend,
+      .journey-card > p,
+      .next-adventure,
+      .star-count span,
+      .tree-caption,
+      .asset-note,
+      .empty-state p,
+      .loading,
+      .room-card > span,
+      .room-portal-caption > span,
+      .pairing-result p,
+      .device-row small,
+      .certificate p,
+      .certificate time,
+      .story-replay-controls small,
+      .economy-child-picker,
+      .santa-workshop-welcome p,
+      .magical-gift > p,
+      .magical-gift > span,
+      .wallet-stats > span,
+      .candy-history-row small,
+      .gift-budget-panel > p,
+      .calculator-values dt,
+      .price-suggestions span,
+      .parent-ledger small,
+      .reward-form-summary > span,
+      .child-audio-preferences small,
+      footer
+    ) {
+    color: var(--muted);
+  }
+  :scope
+    :is(
+      .mission-body > p,
+      .form-stack label,
+      summary,
+      .next-adventure strong,
+      .stat strong,
+      .star-count,
+      .wallet-stats strong,
+      .calculator-values dd,
+      .parent-ledger strong,
+      .reward-form-summary strong,
+      .price-calculator h4,
+      .price-suggestions strong,
+      .candy-balance,
+      .gift-price,
+      .gift-price-large,
+      .gift-safe-status,
+      .candy-history-row strong
+    ) {
+    color: var(--plum);
+  }
+  :scope
+    :is(
+      .panel,
+      .journey-card,
+      .mission-card,
+      .storybook-mission,
+      .room-card,
+      .speech-bubble,
+      .magic-notification,
+      .price-calculator,
+      .gift-budget-panel,
+      .child-audio-preferences,
+      .selected-present,
+      .magic-wallet-bag
+    ) {
+    background: var(--winter-surface);
+    border-color: #c7a46570;
+    box-shadow: var(--winter-glow);
+  }
+  :scope :is(.panel, .journey-card, .selected-present, .magic-wallet-bag) {
+    border-radius: 22px;
+  }
+  :scope .journey-card {
+    backdrop-filter: blur(8px);
+    outline: 1px solid #e4c58b40;
+    outline-offset: -7px;
+  }
+  :scope .story-note {
+    padding: 24px;
+    background: linear-gradient(135deg, #fff9, #f8f6ffb3);
+    border: 1px solid #e4c58b66;
+    border-radius: 24px 24px 10px 24px;
+    box-shadow: 0 12px 36px #79659f0c;
+  }
+  :scope .tree-original {
     box-shadow:
-      0 4px 20px #efc98726,
-      inset 0 1px 0 #fff6dc9c;
+      0 15px 45px #79659f26,
+      0 0 0 1px #e4c58b88,
+      0 0 45px #fff;
+    border-radius: 24px;
   }
-
-  .outline-btn,
-  .icon-btn {
-    background: #a1e2ef0a;
-    color: #d5f1f7;
-    border-color: #b9e7ef50;
+  :scope .tree-halo {
+    background: radial-gradient(
+      ellipse,
+      #e4c58b33,
+      #c9c5ef26 45%,
+      transparent 72%
+    );
   }
-
-  .gold-btn,
-  .outline-btn,
-  .icon-btn,
-  .admin-nav a,
-  .text-btn,
-  .text-link {
+  :scope .tree-caption {
+    text-shadow: 0 1px 5px #fff;
+  }
+  :scope :is(.big-star, .certificate-stars, .note-spark) {
+    color: #b18a48;
+  }
+  :scope .gold-btn {
+    color: #49371f;
+    border: 1px solid #ba9557;
+    background: linear-gradient(115deg, #dfbc7b, #f9e6bf 48%, #e4c58b);
+    box-shadow:
+      0 5px 16px #9a784222,
+      inset 0 1px 0 #fff9;
+  }
+  :scope
+    :is(
+      .outline-btn,
+      .icon-btn,
+      .child-magic-nav > a,
+      .pairing-result button,
+      .price-suggestions button
+    ) {
+    background: linear-gradient(135deg, #ffffffd9, #eee7facf);
+    color: #584872;
+    border-color: #ba9f6e88;
+    box-shadow: 0 3px 10px #79659f0d;
+  }
+  :scope
+    :is(
+      .gold-btn,
+      .outline-btn,
+      .icon-btn,
+      .admin-nav a,
+      .text-btn,
+      .text-link,
+      .child-magic-nav > a
+    ) {
     transition:
       background-color 180ms ease,
       border-color 180ms ease,
       box-shadow 180ms ease;
   }
-
-  .gold-btn:hover:not(:disabled) {
-    box-shadow: 0 5px 24px #efc98742;
-    filter: brightness(1.05);
+  :scope .gold-btn:hover:not(:disabled) {
+    box-shadow: 0 6px 22px #ae844239;
+    filter: brightness(1.035);
   }
-
-  .outline-btn:hover:not(:disabled),
-  .icon-btn:hover:not(:disabled),
-  .admin-nav a:hover {
-    background: #9de6ef1c;
-    border-color: #b8edf59c;
+  :scope
+    :is(.outline-btn, .icon-btn, .child-magic-nav > a):hover:not(:disabled) {
+    background: #e8e1fa;
+    border-color: #947c55;
+    box-shadow: 0 5px 16px #79659f20;
   }
-
-  .text-btn:hover:not(:disabled),
-  .text-link:hover {
-    color: var(--winter-ice);
+  :scope :is(.text-btn, .text-link, .back-link):hover:not(:disabled) {
+    color: #604179;
   }
-
-  .admin-nav a.active {
-    background: linear-gradient(115deg, #37677875, #b8edf514);
-    color: #ffe5ad;
-    border-color: #f2d59866;
+  :scope :is(button, a, input, select, textarea, summary):focus-visible {
+    outline: 3px solid #816398;
+    outline-offset: 4px;
   }
-
-  input:not([type='checkbox']):not([type='range']),
-  select,
-  textarea {
-    background: #102f46;
-    color: #edf7fc;
-    border-color: #acdbe54a;
+  :scope .danger-btn {
+    background: #fff0f2;
+    color: #963b55;
+    border-color: #bf718980;
   }
-
-  input::placeholder,
-  textarea::placeholder {
-    color: #acc5d2;
+  :scope button:disabled {
+    opacity: 0.65;
+  }
+  :scope .admin-nav {
+    scrollbar-color: #c9c5ef transparent;
+  }
+  :scope .admin-nav a {
+    color: #655d80;
+    border: 1px solid transparent;
+  }
+  :scope .admin-nav a:hover {
+    background: #ffffffad;
+    border-color: #c9c5ef;
+  }
+  :scope .admin-nav a.active {
+    background: linear-gradient(115deg, #fff8df, #e8e1fa);
+    color: #554063;
+    border-color: #bd9c63;
+    box-shadow: inset 0 1px 0 #fff;
+  }
+  :scope
+    :is(input:not([type='checkbox']):not([type='range']), select, textarea) {
+    background: #fffcff;
+    color: var(--plum);
+    border-color: #a99ac980;
+    box-shadow: inset 0 1px 3px #79659f0a;
+  }
+  :scope :is(input, textarea)::placeholder {
+    color: #776b8c;
     opacity: 1;
   }
-
-  input[type='checkbox'],
-  input[type='range'] {
-    accent-color: var(--gold);
+  :scope :is(input[type='checkbox'], input[type='range']) {
+    accent-color: #816398;
   }
-
-  .notice,
-  .pairing-result {
-    background: #2853658c;
-    border-color: #f2d59852;
-    color: #edf7fc;
+  :scope :is(.notice, .pairing-result, .reward-form-summary) {
+    background: linear-gradient(120deg, #fffbf1ed, #f3edffed);
+    color: #544660;
+    border-color: #c5a26680;
   }
-
-  .status-pill.completed {
-    color: #bdf1df;
-    border-color: #8de0c56b;
-    background: #27756825;
+  :scope :is(.error-text, .price-advice.unattainable) {
+    color: #963b55;
   }
-
-  .status-pill.pending {
-    color: #ffe0ae;
-    border-color: #f2c88766;
-    background: #b2763020;
+  :scope :is(.status-pill, .status-pill.not_started) {
+    color: #635778;
+    border-color: #a99ac980;
+    background: #f3effb;
   }
-
-  .progress-track {
-    background: #0b283c;
+  :scope :is(.status-pill.completed, .success-line, .price-advice) {
+    color: #326350;
+    border-color: #6eab9266;
+    background: #edf7f0;
   }
-
-  .progress-track > div {
-    background: linear-gradient(90deg, #64bfc9, #f2d598);
+  :scope .status-pill.pending {
+    color: #805b23;
+    border-color: #c79e5877;
+    background: #fff5de;
   }
-
-  .room-card:hover {
-    border-color: #b8edf580;
+  :scope .manual-unlock-label {
+    color: #70608d;
+  }
+  :scope .progress-track,
+  :scope .gift-saving-track {
+    background: #dfd7ef;
+    border-color: #c9c5ef;
+  }
+  :scope .progress-track > div,
+  :scope .gift-saving-track > i {
+    background: linear-gradient(90deg, #9e8ac7, #e4c58b);
+  }
+  :scope .certificate {
+    background: radial-gradient(ellipse at top, #fff, #f0e9fc);
+    box-shadow: 0 16px 55px #79659f1a;
+  }
+  :scope .certificate-score {
+    color: #88612b;
+  }
+  :scope .storybook-conversation .speech-bubble {
+    background: linear-gradient(130deg, #fffdf9f5, #f2edfff5);
+    color: var(--plum);
+    border-color: #c7a46570;
+  }
+  :scope .storybook-conversation .speech-bubble::before {
+    border-right-color: #fbf8ff;
+  }
+  :scope .adventure-world-backdrop {
+    opacity: 0.28;
+  }
+  :scope .adventure-world-haze {
+    background: radial-gradient(ellipse at 45% 30%, #f8f6ff80, #f8f6ffdd 65%);
+  }
+  :scope .room-card.room-portal {
+    background: #ffffffb3;
+    border: 1px solid #c7a46570;
+    padding: 12px;
+  }
+  :scope .room-portal-art {
+    background: #e8e1fa;
+    box-shadow: 0 6px 24px #79659f25;
+  }
+  :scope .room-portal-caption h3 {
+    color: var(--plum);
+  }
+  :scope .room-portal.dimmed {
+    filter: saturate(0.7);
+  }
+  :scope .room-portal:hover {
+    border-color: #a88a55;
+  }
+  :scope .economy-scene-background {
+    opacity: 0.04;
+  }
+  :scope .economy-heading .candy-balance {
+    background: #fff9;
+    color: var(--plum);
+    border-color: #c7a46570;
+    box-shadow: var(--winter-glow);
+  }
+  :scope .wrapped-gift-art {
+    background: radial-gradient(
+      ellipse at 30% 20%,
+      #fff9fc,
+      #e8d5ed 65%,
+      #c9c5ef
+    );
+    color: #88612b;
     box-shadow:
-      var(--winter-glow),
-      0 0 22px #8edce614;
+      inset 0 0 0 2px #e4c58b99,
+      inset 0 0 35px #fff9;
   }
-
-  .story-cinema {
-    background: radial-gradient(ellipse at 50% 20%, #326579, #0b2038 75%);
+  :scope .wooden-gift-shelf {
+    background: linear-gradient(#e9cfaa, #ccb18e);
+    border-color: #b59466;
+    box-shadow: 0 10px 18px #79659f20;
+  }
+  :scope .gift-art-spark {
+    color: #9c7637;
+  }
+  :scope .favorite-heart {
+    color: #a94d79;
+    filter: drop-shadow(0 1px 3px #fff);
+  }
+  :scope .price-advice.unattainable {
+    background: #fff1f2;
+    border-color: #bf718966;
+  }
+  :scope .magical-gift {
+    padding-top: 18px;
+    border: 1px solid #e4c58b66;
+    border-radius: 24px;
+    background: linear-gradient(145deg, #ffffffb8, #f2edffa3);
+    box-shadow: 0 12px 30px #79659f10;
+  }
+  :scope .child-audio-preferences {
+    border: 1px solid #c7a46570;
+    border-radius: 14px;
+    padding: 12px 16px;
+  }
+  :scope footer {
+    background: #f8f6ffbd;
+    border-top-color: #c7a46570;
+    border-radius: 20px 20px 0 0;
   }
 }
 
@@ -180,8 +529,6 @@
   color: var(--winter-ice);
   margin-top: 8px;
 }
-
-/* Inset the artwork from rounded clipping edges; never zoom or stretch portraits. */
 .ornament-portrait img {
   object-position: center top;
   padding: 5%;
@@ -196,18 +543,42 @@
 }
 
 @media (max-width: 700px) {
+  .fairytale-landscape img {
+    object-position: 52% top;
+  }
+  .fairytale-landscape::after {
+    background: linear-gradient(
+      180deg,
+      #f8f6ff20,
+      #f8f6ffbc 22%,
+      #f8f6ffdb 65%,
+      #f8f6ff99
+    );
+  }
   .mission-unlocks {
     grid-template-columns: minmax(0, 1fr);
     gap: 16px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .gold-btn,
-  .outline-btn,
-  .icon-btn,
-  .admin-nav a,
-  .text-btn,
-  .text-link {
+  .app-shell > .sky-stars {
+    animation: none;
+  }
+  .app-shell
+    :is(
+      .gold-btn,
+      .outline-btn,
+      .icon-btn,
+      .admin-nav a,
+      .text-btn,
+      .text-link,
+      .child-magic-nav > a
+    ) {
     transition: none;
+  }
+}
+@media print {
+  .fairytale-landscape {
+    display: none;
   }
 }

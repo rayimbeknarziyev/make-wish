@@ -31,7 +31,9 @@ export function useEconomy(explicitChild?: string) {
         void cache.invalidateQueries({ queryKey: ['economy'] })
       }, 120)
     }
-    const channel = supabase.channel(`economy:${id}`)
+    // Supabase reuses channels by topic. Each mounted consumer owns its listener
+    // so a cinematic preview cannot modify or remove the dashboard's channel.
+    const channel = supabase.channel(`economy:${id}:${crypto.randomUUID()}`)
     for (const table of [
       'candy_transactions',
       'candy_reward_settings',

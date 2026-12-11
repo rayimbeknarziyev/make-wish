@@ -67,7 +67,11 @@ export function useAdventure(childId?: string) {
         void cache.invalidateQueries({ queryKey: ['economy'] })
       }, 100)
     }
-    const channel = supabase.channel(`adventure:${currentChild}`)
+    // Independent consumers and StrictMode remounts must not share a channel
+    // that has already subscribed or is still completing asynchronous cleanup.
+    const channel = supabase.channel(
+      `adventure:${currentChild}:${crypto.randomUUID()}`,
+    )
     for (const table of [
       'mission_progress',
       'daily_missions',

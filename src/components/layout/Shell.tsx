@@ -137,6 +137,18 @@ export default function Shell() {
   }
   return (
     <div className={`app-shell ${immersive ? 'cinema-mode' : ''}`}>
+      {!immersive && (
+        <div className="fairytale-landscape" aria-hidden="true">
+          <img
+            src="/assets/backgrounds/winter-fairytale.webp"
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+            width="1448"
+            height="1086"
+          />
+        </div>
+      )}
       <div className="sky-stars" aria-hidden="true" />
       <div className="snow" aria-hidden="true">
         {Array.from({ length: 22 }, (_, i) => (
