@@ -1,0 +1,213 @@
+/* Shared surfaces keep public, parent and child controls in the same winter palette. */
+@media screen {
+  .panel,
+  .journey-card,
+  .room-card,
+  .mission-panel,
+  .storybook-mission,
+  .dialog,
+  .magic-notification,
+  .price-calculator,
+  .gift-budget-panel,
+  .child-audio-preferences {
+    background: var(--winter-surface);
+    border-color: var(--line);
+    box-shadow: var(--winter-glow);
+  }
+
+  .site-header {
+    border-bottom-color: #c2e7ef24;
+  }
+
+  .hero-heading h1,
+  .economy-heading h1 {
+    color: #f2f8fb;
+    text-shadow: 0 3px 35px #a4dfec16;
+  }
+
+  .hero-heading em,
+  .mission-body h3,
+  .eyebrow {
+    color: var(--gold);
+  }
+
+  .story-note p,
+  .how-it-works p,
+  .family-entry,
+  .brand small,
+  .mission-meta,
+  .mission-body details p,
+  .day-list span,
+  footer {
+    color: var(--muted);
+  }
+
+  .gold-btn {
+    color: #183042;
+    border-color: #ffe4ab;
+    background: linear-gradient(115deg, #e5bd76, #ffe6b2 48%, #edcb8a);
+    box-shadow:
+      0 4px 20px #efc98726,
+      inset 0 1px 0 #fff6dc9c;
+  }
+
+  .outline-btn,
+  .icon-btn {
+    background: #a1e2ef0a;
+    color: #d5f1f7;
+    border-color: #b9e7ef50;
+  }
+
+  .gold-btn,
+  .outline-btn,
+  .icon-btn,
+  .admin-nav a,
+  .text-btn,
+  .text-link {
+    transition:
+      background-color 180ms ease,
+      border-color 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .gold-btn:hover:not(:disabled) {
+    box-shadow: 0 5px 24px #efc98742;
+    filter: brightness(1.05);
+  }
+
+  .outline-btn:hover:not(:disabled),
+  .icon-btn:hover:not(:disabled),
+  .admin-nav a:hover {
+    background: #9de6ef1c;
+    border-color: #b8edf59c;
+  }
+
+  .text-btn:hover:not(:disabled),
+  .text-link:hover {
+    color: var(--winter-ice);
+  }
+
+  .admin-nav a.active {
+    background: linear-gradient(115deg, #37677875, #b8edf514);
+    color: #ffe5ad;
+    border-color: #f2d59866;
+  }
+
+  input:not([type='checkbox']):not([type='range']),
+  select,
+  textarea {
+    background: #102f46;
+    color: #edf7fc;
+    border-color: #acdbe54a;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #acc5d2;
+    opacity: 1;
+  }
+
+  input[type='checkbox'],
+  input[type='range'] {
+    accent-color: var(--gold);
+  }
+
+  .notice,
+  .pairing-result {
+    background: #2853658c;
+    border-color: #f2d59852;
+    color: #edf7fc;
+  }
+
+  .status-pill.completed {
+    color: #bdf1df;
+    border-color: #8de0c56b;
+    background: #27756825;
+  }
+
+  .status-pill.pending {
+    color: #ffe0ae;
+    border-color: #f2c88766;
+    background: #b2763020;
+  }
+
+  .progress-track {
+    background: #0b283c;
+  }
+
+  .progress-track > div {
+    background: linear-gradient(90deg, #64bfc9, #f2d598);
+  }
+
+  .room-card:hover {
+    border-color: #b8edf580;
+    box-shadow:
+      var(--winter-glow),
+      0 0 22px #8edce614;
+  }
+
+  .story-cinema {
+    background: radial-gradient(ellipse at 50% 20%, #326579, #0b2038 75%);
+  }
+}
+
+.mission-unlocks {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.55fr);
+  gap: 24px;
+  align-items: center;
+  margin: 24px 0;
+}
+.mission-unlocks h2 {
+  margin: 12px 0;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+.mission-unlocks p {
+  margin-bottom: 10px;
+}
+.unlock-next {
+  display: grid;
+  gap: 12px;
+}
+.unlock-next .gold-btn {
+  width: 100%;
+  white-space: normal;
+}
+.manual-unlock-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--winter-ice);
+  margin-top: 8px;
+}
+
+/* Inset the artwork from rounded clipping edges; never zoom or stretch portraits. */
+.ornament-portrait img {
+  object-position: center top;
+  padding: 5%;
+}
+.character-full-art > img {
+  mask-image: radial-gradient(
+    ellipse at 50% 48%,
+    #000 62%,
+    #000c 82%,
+    transparent 100%
+  );
+}
+
+@media (max-width: 700px) {
+  .mission-unlocks {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gold-btn,
+  .outline-btn,
+  .icon-btn,
+  .admin-nav a,
+  .text-btn,
+  .text-link {
+    transition: none;
+  }
+}

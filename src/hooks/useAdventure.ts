@@ -64,6 +64,7 @@ export function useAdventure(childId?: string) {
         void cache.invalidateQueries({ queryKey: ['adventure'] })
         void cache.invalidateQueries({ queryKey: ['devices'] })
         void cache.invalidateQueries({ queryKey: ['children'] })
+        void cache.invalidateQueries({ queryKey: ['economy'] })
       }, 100)
     }
     const channel = supabase.channel(`adventure:${currentChild}`)

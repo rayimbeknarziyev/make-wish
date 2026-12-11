@@ -49,7 +49,7 @@ export default function CharacterSprite({
           }
   return (
     <motion.div
-      className={`living-character mood-${mood} ${fallback ? 'sprite-feathered-fallback' : ''} ${className}`}
+      className={`living-character mood-${mood} ${fallback || day === 3 ? 'sprite-feathered-fallback' : ''} ${day === 3 ? 'character-full-art' : ''} ${className}`}
       data-character-state={mood}
       initial={
         animate
@@ -74,7 +74,7 @@ export default function CharacterSprite({
       <span className="character-contact-shadow" />
       <EnhancedImage
         src={
-          fallback
+          fallback || day === 3
             ? c.portrait
             : `/assets/characters/transparent/${String(day).padStart(2, '0')}-${c.slug}.webp`
         }

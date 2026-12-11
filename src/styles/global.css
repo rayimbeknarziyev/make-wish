@@ -1,18 +1,23 @@
 @import 'tailwindcss';
 @theme {
-  --color-gold: #eac77e;
+  --color-gold: #f2d598;
   --font-sans: 'Trebuchet MS', 'Segoe UI', sans-serif;
 }
 :root {
   font-family: var(--font-sans);
-  color: #e8edf0;
-  background: #071b2a;
+  color: #edf7fc;
+  background: #0b2038;
   font-synthesis: none;
   line-height: 1.65;
   color-scheme: dark;
-  --gold: #eac77e;
-  --muted: #9cb2c2;
-  --line: #b3d2de29;
+  --gold: #f2d598;
+  --muted: #b2ccd9;
+  --line: #b9e7ef38;
+  --winter-night: #0b2038;
+  --winter-teal: #205563;
+  --winter-ice: #b8edf5;
+  --winter-surface: linear-gradient(135deg, #234c62f2, #15384ff5);
+  --winter-glow: 0 8px 30px #05172a30, inset 0 1px 0 #e3f8ff12;
 }
 * {
   box-sizing: border-box;
@@ -101,9 +106,10 @@ small {
   overflow: hidden;
   position: relative;
   background:
-    radial-gradient(ellipse at 50% 38%, #173d49, transparent 47%),
-    radial-gradient(ellipse at 10% 10%, #12303e, transparent 44%),
-    linear-gradient(#0a2233, #071a29 80%);
+    radial-gradient(ellipse at 80% 8%, #75ccd226, transparent 40%),
+    radial-gradient(ellipse at 15% 35%, #2c868b38, transparent 48%),
+    radial-gradient(ellipse at 50% 72%, #c9a36512, transparent 42%),
+    linear-gradient(155deg, #122e4c, #10364a 48%, #0b2038);
 }
 .sky-stars {
   pointer-events: none;
@@ -177,7 +183,7 @@ small {
   display: block;
   font: 600 0.63rem var(--font-sans);
   letter-spacing: 0.14em;
-  color: #90a9b8;
+  color: var(--muted);
   margin-top: 6px;
 }
 .site-header nav {
@@ -1292,7 +1298,9 @@ hr {
 .admin-portrait img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center top;
+  padding: 6%;
 }
 .mission-body {
   flex: 1;
@@ -1467,7 +1475,9 @@ hr {
   height: 90px;
   width: 90px;
   border-radius: 50%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center top;
+  padding: 6px;
 }
 .print-controls {
   display: flex;

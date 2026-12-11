@@ -137,3 +137,15 @@ test('reduced motion disables snow', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('.snow')).toBeHidden()
 })
+
+test('restored hero 3 loads with full framing and contained portraits', async ({ page }) => {
+  await page.goto('/')
+  const portrait = page.locator('img[src="/assets/characters/03-zvenka-full.svg"]')
+  await portrait.scrollIntoViewIfNeeded()
+  await expect(portrait).toHaveJSProperty('naturalWidth', 133)
+  await expect(portrait).toHaveJSProperty('naturalHeight', 158)
+  for (const img of await page.locator('.ornament-portrait img').all()) {
+    await expect(img).toHaveCSS('object-fit', 'contain')
+    await expect(img).toHaveCSS('object-position', '50% 0%')
+  }
+})

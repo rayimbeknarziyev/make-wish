@@ -321,12 +321,72 @@ await check('progress reset only affects selected child', async () => {
     (await one('child', 'select public.adventure_state()')).completed,
     0,
   )
+  assert.deepEqual(
+    (await one('child', 'select public.adventure_state()')).unlocked_days,
+    [1],
+  )
   assert.equal(
     (await one('other', 'select public.adventure_state($1)', [other])).missions
       .length,
     31,
   )
 })
+await check(
+  'multiple same-day overrides are immediate, idempotent and reward-safe',
+  async () => {
+    const before = await one('child', 'select public.adventure_state()')
+    await one('child', 'select public.submit_mission($1,1)', [child])
+    await one('parent', 'select public.approve_mission($1,1)', [child])
+    for (const day of [2, 3, 4]) {
+      await one('parent', 'select public.unlock_day($1,$2)', [child, day])
+      const first = (
+        await db.query(
+          'select updated_at from public.daily_missions where child_id=$1 and day=$2',
+          [child, day],
+        )
+      ).rows[0].updated_at
+      await one('parent', 'select public.unlock_day($1,$2)', [child, day])
+      const duplicate = (
+        await db.query(
+          'select updated_at from public.daily_missions where child_id=$1 and day=$2',
+          [child, day],
+        )
+      ).rows[0].updated_at
+      assert.equal(String(duplicate), String(first))
+      const s = await one('child', 'select public.adventure_state()')
+      assert.equal(s.current_day, before.current_day)
+      assert.equal(
+        s.completed,
+        day - 1,
+        'unlock itself must not complete or award a star',
+      )
+      assert.ok(s.unlocked_days.includes(day))
+      assert.equal(s.missions.find((m) => m.day === day).manual_unlock, true)
+      await one('child', 'select public.submit_mission($1,$2)', [child, day])
+      await one('parent', 'select public.approve_mission($1,$2)', [child, day])
+    }
+    const after = await one('child', 'select public.adventure_state()')
+    assert.deepEqual(after.unlocked_days, [1, 2, 3, 4])
+    assert.equal(after.completed, 4)
+    assert.equal(
+      new Set(after.missions.map((m) => m.completion_event_id)).size,
+      4,
+    )
+    assert.ok(after.next_unlock_at, 'normal calendar must continue')
+    await assert.rejects(() =>
+      one('child', 'select public.submit_mission($1,5)', [child]),
+    )
+    for (const invalid of [0, 32, null])
+      await assert.rejects(() =>
+        one('parent', 'select public.unlock_day($1,$2)', [child, invalid]),
+      )
+    await one('parent', 'select public.reset_progress($1)', [child])
+    assert.deepEqual(
+      (await one('child', 'select public.adventure_state()')).unlocked_days,
+      [1],
+    )
+  },
+)
 await check(
   'paired device revocation removes RPC and table access',
   async () => {

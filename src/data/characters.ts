@@ -28,7 +28,7 @@ export const characters: Character[] = [
     primary: '#ebacb8',
     secondary: '#183b4d',
     particle: 'bells',
-    portrait: '/assets/characters/03-zvenka.webp',
+    portrait: '/assets/characters/03-zvenka-full.svg',
   },
   {
     day: 4,

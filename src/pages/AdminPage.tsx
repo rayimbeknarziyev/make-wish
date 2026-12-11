@@ -15,6 +15,7 @@ import {
   Settings2,
   ShieldCheck,
   Smartphone,
+  UnlockKeyhole,
   Star,
   Users,
   X,
@@ -62,10 +63,11 @@ export default function AdminPage() {
       cache.invalidateQueries({ queryKey: ['children'] }),
       cache.invalidateQueries({ queryKey: ['adventure'] }),
       cache.invalidateQueries({ queryKey: ['devices'] }),
+      cache.invalidateQueries({ queryKey: ['economy'] }),
     ])
   }
   async function act(action: Action, day?: number) {
-    if (!childId) return
+    if (!childId || busy) return
     setBusy(true)
     try {
       if (action === 'reset_progress') await rpc(action, { p_child: childId })
@@ -73,7 +75,9 @@ export default function AdminPage() {
       setNotification(
         action === 'approve_mission'
           ? 'Готово! Звезда и свет в комнатах уже отправились к ребёнку.'
-          : 'Изменения сохранены.',
+          : action === 'unlock_day'
+            ? `${characters[day! - 1].name}: миссия открыта для ${state?.child.name}. Можно выполнить сегодня.`
+            : 'Изменения сохранены.',
       )
       setConfirm(null)
       await refresh()
@@ -132,6 +136,13 @@ export default function AdminPage() {
   const tab = pathname.split('/')[2] || 'overview'
   const pending =
     state?.missions.filter((m) => m.status === 'pending').length ?? 0
+  const locked =
+    state?.missions.filter((m) => !state.unlocked_days.includes(m.day)) ?? []
+  const available =
+    state?.missions.filter(
+      (m) => state.unlocked_days.includes(m.day) && m.status !== 'completed',
+    ) ?? []
+  const nextLocked = locked[0]
   const visible =
     state?.missions.filter(
       (m) =>
@@ -429,6 +440,56 @@ export default function AdminPage() {
                   </div>
                 ))}
               </div>
+              <section
+                className="panel mission-unlocks"
+                aria-labelledby="mission-unlocks-title"
+              >
+                <div>
+                  <div className="eyebrow">
+                    <UnlockKeyhole size={16} /> БОЛЬШЕ ВОЛШЕБСТВА СЕГОДНЯ
+                  </div>
+                  <h2 id="mission-unlocks-title">
+                    Открывайте героев в своём темпе
+                  </h2>
+                  <p>
+                    По календарю открывается один герой в день. Вы можете
+                    открыть несколько дополнительных миссий сегодня — по одной
+                    или выбрать героя в списке ниже.
+                  </p>
+                  <p className="muted">
+                    Доступны:{' '}
+                    {available.length
+                      ? available
+                          .map((m) => characters[m.day - 1].name)
+                          .join(', ')
+                      : 'нет незавершённых миссий'}{' '}
+                    · Закрыто: {locked.length}
+                  </p>
+                </div>
+                <div className="unlock-next">
+                  {nextLocked ? (
+                    <>
+                      <span>
+                        Следующий: {characters[nextLocked.day - 1].name} · День{' '}
+                        {nextLocked.day}
+                      </span>
+                      <button
+                        className="gold-btn"
+                        disabled={busy || query.isFetching}
+                        onClick={() => void act('unlock_day', nextLocked.day)}
+                      >
+                        <UnlockKeyhole size={17} /> Открыть следующего героя
+                      </button>
+                      <small className="muted">
+                        Миссия станет доступна сразу. Выполнение подтверждается
+                        отдельно.
+                      </small>
+                    </>
+                  ) : (
+                    <strong className="gold">Все герои уже открыты</strong>
+                  )}
+                </div>
+              </section>
               <div className="section-toolbar">
                 <h2>
                   {tab === 'overview'
@@ -491,6 +552,11 @@ export default function AdminPage() {
                                   : 'Закрыто'}
                           </span>
                         </div>
+                        {m.manual_unlock && (
+                          <small className="manual-unlock-label">
+                            <UnlockKeyhole size={13} /> Открыто родителем
+                          </small>
+                        )}
                         <h3>{c.name}</h3>
                         <p>{m.mission_text}</p>
                         <details>
@@ -551,10 +617,10 @@ export default function AdminPage() {
                           ) : (
                             <button
                               className="outline-btn"
-                              disabled={busy}
+                              disabled={busy || query.isFetching}
                               onClick={() => void act('unlock_day', m.day)}
                             >
-                              Открыть этот день
+                              Открыть миссию
                             </button>
                           )}
                         </div>
